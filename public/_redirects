@@ -1,0 +1,11 @@
+# Intentionally empty of routing rules.
+#
+# Pre-rendered pages are emitted as `<route>.html` (see scripts/prerender.js), so Cloudflare Pages natively:
+#   - serves   /services/gst-services       -> 200
+#   - redirects /services/gst-services/      -> /services/gst-services      (308)
+#   - redirects /services/gst-services.html  -> /services/gst-services      (308)
+#   - redirects /index.html                  -> /                            (308)
+# Unknown paths fall back to the SPA shell (index.html), as before.
+#
+# Do NOT re-add rules like `/x/ /x 301!` (the `!` force flag is Netlify-only and is rejected by Cloudflare Pages),
+# or `/ /index.html 200` / `/* /index.html 200` (Pages rejects these as infinite redirect loops).
