@@ -20,14 +20,12 @@ export default function Footer() {
     { name: "What We Import", href: '#import-categories' },
     { name: "Landed Cost Breakdown", href: '#landed-cost-teardown' },
     { name: "How It Works", href: '#how-it-works' },
-    { name: "Pricing", href: '#pricing' },
     { name: "FAQs", href: '#faqs' },
     { name: "Main Website", href: 'https://byalance.in' },
   ] : [
     { name: t.nav.home, href: '/' },
     { name: t.nav.about, href: '/#about' },
     { name: t.nav.services, href: '/#services' },
-    { name: t.nav.pricing, href: '/#pricing' },
     { name: t.nav.contact, href: '/#contact' },
   ];
 

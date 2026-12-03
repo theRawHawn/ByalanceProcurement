@@ -9,18 +9,18 @@ export default function Features() {
 
   return (
     <section id="features" className="py-10 sm:py-24 bg-white relative overflow-hidden">
-      {/* Features Section — Full Background Doodles */}
+      {/* Features Section - Full Background Doodles */}
       <div className="absolute inset-0 pointer-events-none select-none z-0 overflow-hidden">
 
         {/* ── ROW 1: TOP ── */}
-        {/* Shield — edge left */}
+        {/* Shield - edge left */}
         <div className="absolute left-[2%] sm:left-[3%] top-[4%] sm:top-[6%] block animate-float-2 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="Compliance & Security">
           <svg viewBox="0 0 100 100" className="w-10 h-10 md:w-16 md:h-16 text-slate-700 fill-none">
             <path d="M50,14 L80,27 L80,56 C80,71 65,82 50,88 C35,82 20,71 20,56 L20,27 Z" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" fill="white" />
             <path d="M35,51 L44,60 L65,39" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
-        {/* Rupee Coin — inner left top */}
+        {/* Rupee Coin - inner left top */}
         <div className="absolute left-[22%] top-[4%] hidden sm:block animate-float-4 opacity-[0.08]" style={{animationDelay:'1.2s'}}>
           <svg viewBox="0 0 100 100" className="w-10 h-10 md:w-14 md:h-14 text-slate-700 fill-none">
             <circle cx="50" cy="50" r="38" stroke="currentColor" strokeWidth="2.5" />
@@ -28,7 +28,7 @@ export default function Features() {
             <text x="35" y="60" fontFamily="sans-serif" fontWeight="900" fontSize="28" fill="currentColor">₹</text>
           </svg>
         </div>
-        {/* Currency Note — center top */}
+        {/* Currency Note - center top */}
         <div className="absolute left-[44%] top-[3%] hidden sm:block animate-float-3 opacity-[0.07] -rotate-6" style={{animationDelay:'0.8s'}}>
           <svg viewBox="0 0 120 68" className="w-16 h-10 md:w-24 md:h-14 text-slate-700 fill-none">
             <rect x="3" y="3" width="114" height="62" rx="4" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -39,7 +39,7 @@ export default function Features() {
             <line x1="34" y1="52" x2="110" y2="52" stroke="currentColor" strokeWidth="1.5" />
           </svg>
         </div>
-        {/* Bar chart — inner right top */}
+        {/* Bar chart - inner right top */}
         <div className="absolute right-[20%] top-[5%] hidden sm:block animate-float-5 opacity-[0.08]" style={{animationDelay:'2s'}}>
           <svg viewBox="0 0 100 100" className="w-10 h-10 md:w-14 md:h-14 text-slate-700 fill-none">
             <line x1="18" y1="82" x2="82" y2="82" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
@@ -50,7 +50,7 @@ export default function Features() {
             <path d="M24,52 L40,38 L58,44 L74,24" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="3 2" />
           </svg>
         </div>
-        {/* Globe — edge right */}
+        {/* Globe - edge right */}
         <div className="absolute right-[2%] sm:right-[3%] top-[5%] sm:top-[7%] block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="Multilingual Support">
           <svg viewBox="0 0 100 100" className="w-10 h-10 md:w-16 md:h-16 text-slate-700 fill-none">
             <circle cx="50" cy="50" r="32" stroke="currentColor" strokeWidth="2.5" />
@@ -62,7 +62,7 @@ export default function Features() {
         </div>
 
         {/* ── ROW 2: MIDDLE ── */}
-        {/* Abacus — edge left */}
+        {/* Abacus - edge left */}
         <div className="absolute left-[2%] sm:left-[3%] top-[39%] sm:top-[40%] block animate-float-3 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="Precise Calculations">
           <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-14 md:h-14 text-slate-700 fill-none">
             <rect x="12" y="12" width="76" height="76" rx="4" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -78,7 +78,7 @@ export default function Features() {
             <circle cx="70" cy="62" r="7" stroke="currentColor" strokeWidth="2" fill="white" />
           </svg>
         </div>
-        {/* Percentage % — inner left mid */}
+        {/* Percentage % - inner left mid */}
         <div className="absolute left-[24%] top-[42%] hidden sm:block animate-float-2 opacity-[0.08]" style={{animationDelay:'1.6s'}}>
           <svg viewBox="0 0 100 100" className="w-8 h-8 md:w-12 md:h-12 text-slate-700 fill-none">
             <circle cx="30" cy="32" r="14" stroke="currentColor" strokeWidth="2.5" />
@@ -86,7 +86,7 @@ export default function Features() {
             <circle cx="70" cy="68" r="14" stroke="currentColor" strokeWidth="2.5" />
           </svg>
         </div>
-        {/* PAN Card — center mid */}
+        {/* PAN Card - center mid */}
         <div className="absolute left-[44%] top-[44%] hidden sm:block animate-float-4 opacity-[0.07] rotate-3" style={{animationDelay:'0.5s'}}>
           <svg viewBox="0 0 100 65" className="w-14 h-9 md:w-20 md:h-14 text-slate-700 fill-none">
             <rect x="4" y="4" width="92" height="57" rx="4" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -96,7 +96,7 @@ export default function Features() {
             <line x1="14" y1="50" x2="55" y2="50" stroke="currentColor" strokeWidth="1.5" />
           </svg>
         </div>
-        {/* Approval stamp — inner right mid */}
+        {/* Approval stamp - inner right mid */}
         <div className="absolute right-[22%] top-[40%] hidden sm:block animate-float-1 opacity-[0.08]" style={{animationDelay:'3s'}}>
           <svg viewBox="0 0 100 100" className="w-8 h-8 md:w-12 md:h-12 text-slate-700 fill-none">
             <circle cx="50" cy="44" r="22" stroke="currentColor" strokeWidth="2.5" />
@@ -105,7 +105,7 @@ export default function Features() {
             <rect x="26" y="72" width="48" height="8" rx="3" stroke="currentColor" strokeWidth="2" />
           </svg>
         </div>
-        {/* Magnifying glass — edge right mid */}
+        {/* Magnifying glass - edge right mid */}
         <div className="absolute right-[2%] sm:right-[3%] top-[37%] sm:top-[38%] block animate-float-5 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="Accurate Reviews">
           <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-14 md:h-14 text-slate-700 fill-none">
             <rect x="18" y="18" width="46" height="58" rx="4" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -118,7 +118,7 @@ export default function Features() {
         </div>
 
         {/* ── ROW 3: BOTTOM ── */}
-        {/* Lightbulb — edge left */}
+        {/* Lightbulb - edge left */}
         <div className="absolute left-[2%] sm:left-[3%] bottom-[4%] sm:bottom-[6%] block animate-float-4 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="Smart Solutions">
           <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-14 md:h-14 text-slate-700 fill-none">
             <path d="M50,14 C36,14 26,24 26,38 C26,48 32,56 40,60 L40,68 L60,68 L60,60 C68,56 74,48 74,38 C74,24 64,14 50,14 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
@@ -128,7 +128,7 @@ export default function Features() {
             <path d="M43,44 L50,38 L57,44" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
-        {/* Cheque — inner left bottom */}
+        {/* Cheque - inner left bottom */}
         <div className="absolute left-[22%] bottom-[5%] hidden sm:block animate-float-2 opacity-[0.08] -rotate-3" style={{animationDelay:'2.2s'}}>
           <svg viewBox="0 0 130 78" className="w-20 h-12 md:w-28 md:h-16 text-slate-700 fill-none">
             <rect x="3" y="3" width="124" height="72" rx="3" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -140,7 +140,7 @@ export default function Features() {
             <path d="M96,62 C99,58 104,58 108,62 C112,66 116,66 120,62" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
           </svg>
         </div>
-        {/* ATM card — inner right bottom */}
+        {/* ATM card - inner right bottom */}
         <div className="absolute right-[20%] bottom-[5%] hidden sm:block animate-float-3 opacity-[0.08] rotate-6" style={{animationDelay:'1s'}}>
           <svg viewBox="0 0 110 72" className="w-14 h-9 md:w-20 md:h-14 text-slate-700 fill-none">
             <rect x="3" y="3" width="104" height="66" rx="8" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -151,7 +151,7 @@ export default function Features() {
             <circle cx="94" cy="40" r="10" stroke="currentColor" strokeWidth="2" />
           </svg>
         </div>
-        {/* Bank Building — edge right */}
+        {/* Bank Building - edge right */}
         <div className="absolute right-[2%] sm:right-[3%] bottom-[5%] sm:bottom-[7%] block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="Reliable as a Bank">
           <svg viewBox="0 0 100 100" className="w-10 h-10 md:w-16 md:h-16 text-slate-700 fill-none">
             <path d="M8,36 L50,10 L92,36 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />

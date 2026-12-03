@@ -298,7 +298,7 @@ export default function LandedCostTeardown() {
               <TrendingDown className="w-5 h-5" strokeWidth={2.5} />
             </div>
             <p className="text-sm sm:text-base font-semibold text-emerald-900">
-              You save <span className="font-black">{t.savingsUnit} · {t.savingsPct}</span> — <span className="font-black">{totalSaving} ({t.savingsTotal})</span> on this batch.
+              You save <span className="font-black">{t.savingsUnit} ({t.savingsPct})</span>: <span className="font-black">{totalSaving} ({t.savingsTotal})</span> on this batch.
             </p>
           </div>
           <a

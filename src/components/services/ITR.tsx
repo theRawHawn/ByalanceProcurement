@@ -348,7 +348,7 @@ const ITR = () => {
           </div>
         </div>
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
-          <FAQSchema faqs={itrFAQs} title="ITR Filing — Frequently Asked Questions" />
+          <FAQSchema faqs={itrFAQs} title="ITR Filing: Frequently Asked Questions" />
         </div>
       </div>
     </>

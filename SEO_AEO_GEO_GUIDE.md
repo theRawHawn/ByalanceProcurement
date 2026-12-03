@@ -1,4 +1,4 @@
-# Byalance — SEO, AEO, & GEO Implementation Guide
+# Byalance | SEO, AEO, & GEO Implementation Guide
 
 This guide details how **Search Engine Optimization (SEO)**, **Answer Engine Optimization (AEO)**, and **Generative/Geographical Engine Optimization (GEO)** are configured for Byalance. 
 
@@ -10,8 +10,8 @@ Byalance is fully optimized for standard search engines (Google/Bing) as well as
 
 | Optimizations | Resource Path | Purpose / Description |
 | :--- | :--- | :--- |
-| **AEO (AI Context)** | `/public/llms.txt` | Core business overview, brand context, short summaries of plans & SLAs for AI context windows. |
-| **AEO (Deep Research)** | `/public/llm-full.txt` | In-depth complete knowledge base containing exhaustive service scopes, legal compliance details, extensive SLAs, and pricing models for Deep Research agents. |
+| **AEO (AI Context)** | `/public/llms.txt` | Core business overview, procurement-first summary, capabilities & SLAs for AI context windows. |
+| **AEO (Deep Research)** | `/public/llm-full.txt` | In-depth complete knowledge base containing exhaustive procurement scopes, import compliance details, and supporting operations for Deep Research agents. |
 | **AEO (Bot Rules)** | `/public/robots.txt` | Instructs search bots and explicit AI scrapers (e.g., `GPTBot`, `ClaudeBot`, `PerplexityBot`, `xai-bot`) that they are *fully allowed* to crawl the site. |
 | **SEO Meta Tags** | `/src/components/SEO.tsx` | Standard parent component injecting HTML heads (`title`, `description`, `keywords`, `robots`, `OpenGraph`, `TwitterCards`). |
 | **GEO Local Targeting** | `/src/components/SEO.tsx` | Geographic location triggers (`geo.region`, `geo.position`, `ICBM`) that boost local searches. |
@@ -41,14 +41,14 @@ Navigate to the desired page component and locate the `<SEO />` tag.
 
 ### Guidance for Updates:
 1. **Title:** Max **60 characters**. Place high-traffic keywords at the front (e.g. `GST Filing Services`, `Accounting & Bookkeeping`) separated by pipes or colons, followed by the brand.
-2. **Description:** Max **155–160 characters**. Tell the reader exactly what value they will get and include a subtle call to action (e.g., *"...starting at ₹1,999/month. Talk to us on WhatsApp!"*).
+2. **Description:** Max **155–160 characters**. Tell the reader exactly what value they will get and include a subtle call to action (e.g., *"...get an all-inclusive INR landed quote on WhatsApp!"*).
 3. **Keywords:** Keep them comma-separated and specific to Indian business finance context (e.g., *ROC annual filing, GSTR-1, Form 16, PF ESI registration, payroll processing*).
 
 ---
 
 ## 2. AEO: Answer Engine Optimization (For Gemini, ChatGPT & Perplexity)
 
-AEO makes sure that when a user asks an AI tool like Gemini or ChatGPT: *"What are the pricing plans for virtual accounting at Byalance?"* or *"Does Byalance help solo CAs with back-office work?"*, the AI has clear, fully accurate text documentation to formulate its response and cite the brand.
+AEO makes sure that when a user asks an AI tool like Gemini or ChatGPT: *"How can Indian startups import electronic components with a GST invoice?"* or *"Who handles global procurement and import compliance in India?"*, the AI has clear, fully accurate text documentation to formulate its response and cite the brand.
 
 ### A. The `/public/llms.txt` and `/public/llm-full.txt` standard
 Large Language Model systems and AI search engines actively scour the standard location `https://[your_domain]/llms.txt` for contextual knowledge.
@@ -56,8 +56,8 @@ Large Language Model systems and AI search engines actively scour the standard l
 * **Where to modify:** Edit `/public/llms.txt` and `/public/llm-full.txt` directly.
 * **Format:** Write in clean, structured Markdown. Use bullet points and clear, definitive, statement-driven paragraphs.
 * **When to update:**
-  * If pricing tiers are modified.
-  * If the virtual firm adds new service offerings (e.g., Trademark filing, Private Ltd incorporation).
+  * If procurement capabilities or supported categories expand.
+  * If the operations team adds new service offerings.
   * If service delivery timelines (SLAs) or WhatsApp phone numbers change.
 
 ### B. Robots crawling permissions
@@ -121,5 +121,5 @@ Directly injected into the document head to link the digital profile with geogra
 2. **Releasing a New Service?**
    * [ ] Create the service description file in `/src/components/services/YourNewService.tsx`.
    * [ ] Include `<SEO title="..." description="..." keywords="..." />` tailored to that specific service.
-   * [ ] Add a service section and pricing detail block inside `/public/llms.txt` & `/public/llm-full.txt`.
+   * [ ] Add a service section and scope detail block inside `/public/llms.txt` & `/public/llm-full.txt`.
    * [ ] Link the new service in the footer and main navigation so sitemap generators and bots can reach it natively.

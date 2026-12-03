@@ -17,39 +17,34 @@ export const translations = {
       home: 'Home',
       about: 'About',
       services: 'Services',
-      pricing: 'Pricing',
       contact: 'Contact',
     },
     hero: {
       subtitle: 'Simplifying Compliance, Powering Growth.',
-      description: 'End-to-end Procurement, Accounting, Tax, Payroll & EOR Compliance for modern startups and global enterprises.',
+      description: 'End-to-end Global Procurement & Import Compliance backed by accounting, tax, payroll, and EOR compliance.',
       bookConsultation: 'Book Free Consultation',
       whatsappNow: 'WhatsApp Now',
     },
-    sections: {
-      pricing: 'Simple, Transparent Pricing',
-      pricingSubtitle: 'Choose the plan that fits your business needs. Simple, clear, and effective.',
-    },
     about: {
-      badge: 'Corporate Excellence',
+      badge: 'Operational Excellence',
       title: 'The Byalance Standard',
-      p1: 'Byalance is a modern compliance, procurement, and accounting executive purpose-built for entrepreneurs, startups, and enterprises driving India\'s next wave of global growth — from metro innovation hubs to rising commercial corridors.',
-      p2: 'We bridge the gap between complex regulatory mandates and rapid operational execution. From global hardware procurement & import compliance to domestic bookkeeping, GST, TDS, payroll, and Employer of Record (EOR India), Byalance delivers end-to-end operational precision without legacy overhead.',
+      p1: 'Byalance is a modern global procurement, import compliance, and business operations partner purpose-built for hardware startups, R&D labs, manufacturers, and growing businesses driving India\'s next wave of innovation across metro hubs and rising commercial corridors.',
+      p2: 'We bridge the gap between complex customs & regulatory mandates and rapid operational execution. From global hardware procurement & import compliance to supporting bookkeeping, GST, TDS, payroll, and Employer of Record (EOR India), Byalance delivers end-to-end operational precision without legacy overhead.',
       missionBadge: 'Our Mission',
       missionTitle: 'Bridging Growth & Compliance',
-      missionText: '"Simplifying compliance and powering growth for every forward-thinking enterprise in India and globally."',
+      missionText: '"Simplifying compliance and powering growth for every forward-thinking business in India and globally."',
       stats: {
         trusted: 'Trusted Partner',
         trustedText: 'Building long-term operational partnerships based on transparency and absolute compliance.',
         growth: 'Growth Focused',
-        growthText: 'Supporting ventures through every scale phase, from seed prototype to multi-state enterprise.',
+        growthText: 'Supporting ventures through every scale phase, from first hardware prototype sourcing to multi-state commercial operations.',
         timely: 'Timely Execution',
-        timelyText: 'Meeting strict regulatory deadlines and customs clearances with zero operational friction.',
+        timelyText: 'Meeting strict customs clearances and statutory regulatory deadlines with zero operational friction.',
       }
     },
     services: {
       title: 'Our Executive Operations & Services',
-      description: 'End-to-end compliance, global procurement, and financial operations tailored for modern business.',
+      description: 'Global procurement & import compliance at the core, backed by GST, accounting, tax, payroll, and EOR compliance.',
       items: [
         { 
           title: 'Procurement & Import Compliance', 
@@ -63,7 +58,7 @@ export const translations = {
             'Doorstep Domestic Delivery with GST Tax Invoice'
           ],
           details: {
-            desc: "Byalance is NOT an electronics distributor. Byalance is a business operations company that helps Indian startups, R&D labs, manufacturers and SMEs procure products from anywhere in the world while handling the complete import process. Customers don't deal with suppliers, couriers, Customs or import paperwork. They simply send us a product link — we handle everything.",
+            desc: "Byalance procures and imports products from outside India using our own business entity, clears customs, and delivers to Indian startups, R&D labs, manufacturers, and SMEs for a transparent fee. Customers don't deal with suppliers, couriers, Customs or import paperwork. They simply send us a product link, and we handle everything.",
             whyTitle: "Why Outsource Global Procurement?",
             whyDesc: "Importing electronics, components, or specialized equipment into India involves complex customs declarations, HSN classification, forex payments, Bill of Entry filings, and logistics friction with carriers like DHL or FedEx. Byalance operates as your dedicated import and procurement operations team, ensuring seamless clearance and delivering directly to your door with a compliant GST Tax Invoice for Input Tax Credit.",
             whoTitle: "Who Is This For?",
@@ -93,9 +88,9 @@ export const translations = {
             'Month-End & Year-End Closing Support'
           ],
           details: {
-            desc: "Accurate, timely books are the foundation of every healthy business. We manage your entire accounting lifecycle — from day-to-day entries to year-end closing — so you always have a clear financial picture.",
+            desc: "Accurate, timely books are the foundation of every healthy business. We manage your entire accounting lifecycle, from day-to-day entries to year-end closing, so you always have a clear financial picture.",
             whyTitle: "Why It Matters",
-            whyDesc: "Without accurate books, you're flying blind. Delayed or incorrect accounts mean missed tax deductions, incorrect GST filings, and no visibility into cash flow. Byalance keeps your records clean on a monthly cadence so nothing falls through the cracks.\n\nWe work with Tally, Zoho Books, QuickBooks, and Excel — whatever your team already uses. No disruption to your workflow.",
+            whyDesc: "Without accurate books, you're flying blind. Delayed or incorrect accounts mean missed tax deductions, incorrect GST filings, and no visibility into cash flow. Byalance keeps your records clean on a monthly cadence so nothing falls through the cracks.\n\nWe work with Tally, Zoho Books, QuickBooks, and Excel, adapting to whatever your team already uses. No disruption to your workflow.",
             whoTitle: "Who Is This For?",
             whoItems: [
               "Retail & trading businesses",
@@ -118,7 +113,7 @@ export const translations = {
             'Notice & Scrutiny Support'
           ],
           details: {
-            desc: "Filing your income tax return on time and accurately is not just a legal requirement — it unlocks loans, visas, and government tenders. Byalance handles everything from document collection to notice responses, ensuring zero-stress compliance.",
+            desc: "Filing your income tax return on time and accurately is not just a legal requirement; it unlocks loans, visas, and government tenders. Byalance handles everything from document collection to notice responses, ensuring zero-stress compliance.",
             whyTitle: "Why Accurate ITR Filing Matters",
             whyDesc: "An incorrect ITR form or missed schedule can trigger a defective return notice under Section 139(9), leading to penalties and even prosecution in extreme cases. Our team matches your income across Form 26AS, AIS, and bank statements before filing so your return is bulletproof.\n\nWe also advise on legal deductions under Sections 80C, 80D, 80G, HRA, and LTA to minimise your tax outgo every year.",
             whoTitle: "Who Is This For?",
@@ -145,7 +140,7 @@ export const translations = {
           details: {
             desc: "Stay fully compliant with Goods & Services Tax regulations. From registration to monthly/annual filings and reconciliation, we handle every aspect of your GST lifecycle so you never miss a deadline or lose input credit.",
             whyTitle: "Why Timely GST Filing Matters",
-            whyDesc: "Late or incorrect GST filings attract penalties of up to ₹200/day per return and can block your clients from claiming input tax credit — damaging business relationships. Byalance files your returns accurately before every deadline and reconciles your GSTR-2B against purchase records monthly.\n\nWe also track GSTN portal notices and advisory communications so nothing slips through.",
+            whyDesc: "Late or incorrect GST filings attract penalties of up to ₹200/day per return and can block your clients from claiming input tax credit, damaging business relationships. Byalance files your returns accurately before every deadline and reconciles your GSTR-2B against purchase records monthly.\n\nWe also track GSTN portal notices and advisory communications so nothing slips through.",
             whoTitle: "Who Is This For?",
             whoItems: [
               "Businesses with annual turnover above ₹40 lakh",
@@ -228,55 +223,24 @@ export const translations = {
           }
         }
       ],
-      ctaTitle: 'Custom Compliance & Frameworks',
-      ctaText: 'Need a tailored accounting, payroll, or compliance framework designed for your specific business requirements? Reach out to us directly for bespoke enterprise solutions.',
+      ctaTitle: 'Custom Procurement & Compliance Workflows',
+      ctaText: 'Need a tailored global sourcing, customs import, or supporting accounting and compliance workflow for your specific business requirements? Reach out to us directly for bespoke business solutions.',
       ctaButton: 'Contact Us Directly',
     },
     features: {
       title: 'Why Choose BYALANCE?',
-      description: 'Professional accounting services tailored for growing businesses across India.',
+      description: 'End-to-end global procurement, import clearance, and GST-compliant delivery tailored for startups, labs, and growing businesses across India.',
       items: [
-        { title: 'Transparent Pricing', text: 'Clear, upfront pricing with no hidden costs. Know exactly what you pay for.' },
+        { title: 'Transparent Pricing', text: 'Clear, upfront INR landed cost quotes with no hidden customs duties or forex markups.' },
         { title: 'Local Language Support', text: 'Communicate in your preferred language. We understand local business needs.' },
-        { title: 'End-to-End Compliance', text: 'Complete compliance management from registration to filing and beyond.' },
-        { title: 'Micro Business Friendly', text: 'Services available even for the smallest businesses. Grow with confidence.' }
+        { title: 'End-to-End Compliance', text: 'Complete import and statutory compliance from supplier sourcing and Bill of Entry to GST tax invoices.' },
+        { title: 'Startup & MSME Friendly', text: 'Flexible sourcing from single R&D prototypes to recurring commercial shipments. Scale with confidence.' }
       ]
-    },
-    pricing: {
-      title: 'Transparent Pricing',
-      description: 'Choose the plan that fits your business needs. Simple, clear, and effective.',
-      starter: 'Starter Plan',
-      starterPrice: '₹1,999 – ₹6,999',
-      perMonth: '/month',
-      starterFeatures: ['GSTR-1 & GSTR-3B Filing', 'Bookkeeping', 'Sales & Purchase Entries', 'Monthly GST Summary & Liability Report'],
-      recommended: 'Recommended',
-      growth: 'Growth Plan',
-      growthPrice: '₹7,499 – ₹14,999',
-      growthFeatures: ['GST Returns & Compliance', 'TDS Returns & Filing', 'Full Accounting & Bookkeeping', 'Bank Reconciliation', 'Financial Reports (P&L, Balance Sheet)'],
-      pro: 'Pro Plan',
-      proPrice: '₹15,499 – ₹20,000+',
-      proFeatures: ['GST & TDS Complete Management', 'Payroll Processing', 'Complete Accounting Services', 'Advanced Financial Reports', 'Priority Support'],
-      notIdeal: 'Not an Ideal Pricing?',
-      notIdealDesc: "Need a custom solution? Let's discuss your specific requirements.",
-      plans: [
-        { name: 'Starter Plan', price: '₹1,999 – ₹6,999', period: '/month', features: ['GST Returns', 'Basic Bookkeeping', 'Sales & Purchase Entries', 'Monthly Financial Reports'] },
-        { name: 'Growth Plan', price: '₹7,499 – ₹14,999', period: '/month', features: ['GST Returns & Compliance', 'TDS Returns & Filing', 'Full Accounting & Bookkeeping', 'Bank Reconciliation', 'Financial Reports (P&L, Balance Sheet)'] },
-        { name: 'Pro Plan', price: '₹15,499 – ₹20,000+', period: '/month', features: ['GST & TDS Complete Management', 'Payroll Processing', 'Complete Accounting Services', 'Advanced Financial Reports', 'Priority Support'] }
-      ],
-      button: 'Choose Plan',
-      customButton: 'Contact Us',
-    },
-    cta: {
-      choosePlan: 'Choose',
-      chooseStarter: 'Choose Starter',
-      chooseGrowth: 'Choose Growth',
-      choosePro: 'Choose Pro',
-      contactCustom: 'Contact for Custom Pricing',
     },
     contact: {
       badge: 'Expert Consultation',
-      title: 'Ready to fortify your financial compliance?',
-      description: 'Speak with our senior accountants today. We provide clear paths to regulatory clarity and business growth.',
+      title: 'Ready to streamline your global procurement & compliance?',
+      description: 'Speak with our procurement and compliance specialists today. Send a BOM or enquiry for clear landed costs and seamless execution.',
       phone: 'Call Us',
       email: 'Email Us',
       location: 'Visit Us',
@@ -285,9 +249,12 @@ export const translations = {
       emailLabel: 'Email Address',
       message: 'Your Message',
       send: 'Send Message',
+      dpdpConsentBefore: 'I consent under the DPDP Act, 2023 for Byalance to process my data for this enquiry per the ',
+      dpdpPrivacyLink: 'Privacy Policy',
+      dpdpConsentAfter: '.',
     },
     footer: {
-      about: 'End-to-end Procurement, Accounting, Tax, Payroll & EOR Compliance for modern startups and global enterprises.',
+      about: 'End-to-end Global Procurement & Import Compliance backed by accounting, tax, payroll, and EOR compliance.',
       resources: 'Resources',
       expertise: 'Key Expertise',
       headquarters: 'Headquarters',
@@ -297,14 +264,14 @@ export const translations = {
       rights: '© 2026 Byalance. All rights reserved.',
     },
     faqs: {
-      title: 'Frequently Asked Questions — Byalance Accounting & Compliances',
+      title: 'Frequently Asked Questions: Byalance Compliances',
       items: homeFAQs
     },
     common: {
       learnMore: 'Learn More',
       businessHours: 'Business Hours',
       instantResponse: 'Instant Response',
-      whatsappDesk: 'Our WhatsApp desk is manned by certified accountants for rapid policy guidance.',
+      whatsappDesk: 'Our WhatsApp desk is manned by procurement and compliance specialists for rapid landed quotes and guidance.',
       messageNow: 'Message Now',
       enterName: 'Enter your name',
       mobileNumber: 'Mobile Number',
@@ -322,7 +289,7 @@ export const translations = {
         'Service Provider',
         'Other'
       ],
-      accountingNeeds: 'Tell us about your needs...',
+      accountingNeeds: 'Share your product link, BOM, or compliance needs...',
       gstinPending: 'GSTIN: PENDING',
       whatsIncluded: "What's Included",
       getStartedToday: 'Get Started Today',
@@ -333,7 +300,7 @@ export const translations = {
     servicePage: {
       badge: 'Service Excellence',
       framework: 'Compliance Framework',
-      description: 'We provide enterprise-grade {{title}} solutions tailored for modern businesses. Our methodology combines rigorous compliance standards with technology-driven efficiency.',
+      description: 'We provide specialized {{title}} solutions tailored for modern businesses. Our methodology combines rigorous compliance standards with technology-driven efficiency.',
       features: [
         { t: 'Expert Audit', d: 'Peer-reviewed filings by senior specialists.' },
         { t: 'Deadline Seal', d: 'Guaranteed compliance with statutory timelines.' },
@@ -341,13 +308,13 @@ export const translations = {
         { t: 'Strategic Counsel', d: 'Direct access to senior tax consultants.' },
       ],
       ctaTitle: 'Initiate Onboarding',
-      ctaText: 'Join 200+ businesses that trust Byalance for their financial integrity. Speak with an onboarding specialist to customize your service levels.',
+      ctaText: 'Join 200+ businesses that trust Byalance for their operational integrity. Speak with an onboarding specialist to customize your service levels.',
       ctaButton: 'Connect via WhatsApp',
     },
     serviceDetail: {
       accounting: {
         title: "Accounting & Bookkeeping",
-        desc: "Accurate, timely books are the foundation of every healthy business. We manage your entire accounting lifecycle — from day-to-day entries to year-end closing — so you always have a clear financial picture.",
+        desc: "Accurate, timely books are the foundation of every healthy business. We manage your entire accounting lifecycle, from day-to-day entries to year-end closing, so you always have a clear financial picture.",
         ctaDesc: "Book a free consultation. We'll review your current setup and recommend the right plan.",
         features: [
           "Sales, Purchase & Expense Entries",
@@ -361,7 +328,7 @@ export const translations = {
           "Month-End & Year-End Closing Support",
         ],
         whyTitle: "Why It Matters",
-        whyDesc: "Without accurate books, you're flying blind. Delayed or incorrect accounts mean missed tax deductions, incorrect GST filings, and no visibility into cash flow. Byalance keeps your records clean on a monthly cadence so nothing falls through the cracks.\n\nWe work with Tally, Zoho Books, QuickBooks, and Excel — whatever your team already uses. No disruption to your workflow.",
+        whyDesc: "Without accurate books, you're flying blind. Delayed or incorrect accounts mean missed tax deductions, incorrect GST filings, and no visibility into cash flow. Byalance keeps your records clean on a monthly cadence so nothing falls through the cracks.\n\nWe work with Tally, Zoho Books, QuickBooks, and Excel, adapting to whatever your team already uses. No disruption to your workflow.",
         whoTitle: "Who Is This For?",
         whoItems: [
           "Retail & trading businesses",
@@ -386,7 +353,7 @@ export const translations = {
           "Late Fee & Penalty Resolution",
         ],
         whyTitle: "Why Timely GST Filing Matters",
-        whyDesc: "Late or incorrect GST filings attract penalties of up to ₹200/day per return and can block your clients from claiming input tax credit — damaging business relationships. Byalance files your returns accurately before every deadline and reconciles your GSTR-2B against purchase records monthly.\n\nWe also track GSTN portal notices and advisory communications so nothing slips through.",
+        whyDesc: "Late or incorrect GST filings attract penalties of up to ₹200/day per return and can block your clients from claiming input tax credit, damaging business relationships. Byalance files your returns accurately before every deadline and reconciles your GSTR-2B against purchase records monthly.\n\nWe also track GSTN portal notices and advisory communications so nothing slips through.",
         whoTitle: "Who Is This For?",
         whoItems: [
           "Businesses with annual turnover above ₹40 lakh",
@@ -398,7 +365,7 @@ export const translations = {
       },
       itr: {
         title: "ITR Services",
-        desc: "Filing your income tax return on time and accurately is not just a legal requirement — it unlocks loans, visas, and government tenders. Byalance handles everything from document collection to notice responses, ensuring zero-stress compliance.",
+        desc: "Filing your income tax return on time and accurately is not just a legal requirement; it unlocks loans, visas, and government tenders. Byalance handles everything from document collection to notice responses, ensuring zero-stress compliance.",
         ctaDesc: "Share your Form 16 or income details. We'll handle the rest and file before the deadline.",
         features: [
           "Applicability Check (Mandatory vs Voluntary Filing)",
@@ -490,7 +457,7 @@ export const translations = {
       },
       procurement: {
         title: "Procurement & Import Compliance",
-        desc: "Your Outsourced Global Procurement & Import Team. Byalance is NOT an electronics distributor — we are a business operations company that helps Indian startups, R&D labs, manufacturers and SMEs procure products from anywhere in the world while handling the complete import process.",
+        desc: "Byalance procures and imports products from outside India using our own business entity, handles customs clearance, and delivers to Indian startups, R&D labs, manufacturers, and SMEs for a transparent service fee.",
         ctaDesc: "Share your product link, BOM, or part number on WhatsApp. We'll send you a complete landed cost quote in INR.",
         features: [
           "Global Supplier Sourcing & RFQ Management",
@@ -522,39 +489,34 @@ export const translations = {
       home: 'होम',
       about: 'हमारे बारे में',
       services: 'सेवाएं',
-      pricing: 'मूल्य निर्धारण',
       contact: 'संपर्क',
     },
     hero: {
       subtitle: 'अनुपालन को सरल बनाना, विकास को सशक्त बनाना।',
-      description: 'आधुनिक स्टार्टअप्स और वैश्विक उद्यमों के लिए एंड-टू-एंड प्रोक्योरमेंट, अकाउंटिंग, टैक्स, पेरोल और ईओआर अनुपालन।',
+      description: 'अकाउंटिंग, टैक्स, पेरोल और EOR अनुपालन के साथ एंड-टू-एंड ग्लोबल प्रोक्योरमेंट और इम्पोर्ट अनुपालन।',
       bookConsultation: 'नि:शुल्क परामर्श बुक करें',
       whatsappNow: 'व्हाट्सएप करें',
     },
-    sections: {
-      pricing: 'साधारण, पारदर्शी मूल्य निर्धारण',
-      pricingSubtitle: 'अपने व्यवसाय की जरूरतों के अनुसार योजना चुनें। सरल, स्पष्ट और प्रभावी।',
-    },
     about: {
-      badge: 'कॉर्पोरेट उत्कृष्टता',
+      badge: 'परिचालन उत्कृष्टता',
       title: 'Byalance मानक',
-      p1: 'Byalance एक आधुनिक अनुपालन, वैश्विक खरीद (Procurement) और लेखांकन कार्यकारी है, जो भारत की विकास लहर को आगे बढ़ाने वाले उद्यमियों, स्टार्टअप्स और उद्यमों के लिए निर्मित है।',
-      p2: 'हम जटिल विनियामक नियमों और त्वरित परिचालन निष्पादन के बीच के अंतर को पाटते हैं। वैश्विक हार्डवेयर खरीद और आयात अनुपालन से लेकर घरेलू बहीखाता पद्धति, जीएसटी, टीडीएस, पेरोल और एम्प्लॉयर ऑफ रिकॉर्ड (EOR India) तक — Byalance बिना किसी अतिरिक्त लागत के संपूर्ण परिचालन सटीकता प्रदान करता है।',
+      p1: 'Byalance एक आधुनिक ग्लोबल प्रोक्योरमेंट, आयात अनुपालन और व्यवसाय संचालन भागीदार है, जो भारत में नवाचार की नई लहर को आगे बढ़ाने वाले हार्डवेयर स्टार्टअप्स, R&D लैब्स, निर्माताओं और बढ़ते व्यवसायों के लिए निर्मित है।',
+      p2: 'हम जटिल विनियामक नियमों और त्वरित परिचालन निष्पादन के बीच के अंतर को पाटते हैं। वैश्विक हार्डवेयर खरीद और आयात अनुपालन से लेकर सहायक बहीखाता पद्धति, जीएसटी, टीडीएस, पेरोल और एम्प्लॉयर ऑफ रिकॉर्ड (EOR India) तक, Byalance बिना किसी अतिरिक्त लागत के संपूर्ण परिचालन सटीकता प्रदान करता है।',
       missionBadge: 'हमारा मिशन',
       missionTitle: 'विकास और अनुपालन को जोड़ना',
-      missionText: '"भारत और विश्व स्तर पर हर दूरदर्शी उद्यम के लिए अनुपालन को सरल बनाना और विकास को सशक्त बनाना। "',
+      missionText: '"भारत और विश्व स्तर पर हर दूरदर्शी व्यवसाय के लिए अनुपालन को सरल बनाना और विकास को सशक्त बनाना।"',
       stats: {
         trusted: 'विश्वसनीय भागीदार',
         trustedText: 'विश्वास और पारदर्शिता के आधार पर अपने ग्राहकों के साथ दीर्घकालिक परिचालन साझेदारी का निर्माण करना।',
         growth: 'विकास केंद्रित',
-        growthText: 'प्रारंभिक प्रोटोटाइप से लेकर बहु-राज्य उद्यमों तक, विकास के हर चरण में व्यवसायों का समर्थन करना।',
+        growthText: 'पहले हार्डवेयर प्रोटोटाइप की सोर्सिंग से लेकर बहु-राज्य व्यावसायिक संचालन तक, विकास के हर चरण में व्यवसायों का समर्थन करना।',
         timely: 'समय पर निष्पादन',
         timelyText: 'शून्य परिचालन बाधाओं के साथ सख्त विनियामक समय सीमा और सीमा शुल्क निकासी को पूरा करना।',
       }
     },
     services: {
       title: 'हमारी सेवाएं',
-      description: 'आपके व्यवसाय के लिए विशेष रूप से तैयार पूर्ण लेखांकन समाधान',
+      description: 'मुख्य रूप से ग्लोबल प्रोक्योरमेंट और आयात अनुपालन, जीएसटी, अकाउंटिंग, टैक्स, पेरोल और EOR अनुपालन सेवाओं के साथ',
       items: [
         { 
           title: 'खरीद एवं आयात अनुपालन (Procurement & Import Compliance)', 
@@ -642,55 +604,24 @@ export const translations = {
           ]
         }
       ],
-      ctaTitle: 'कस्टम अनुपालन और फ्रेमवर्क',
-      ctaText: 'क्या आपको अपनी विशिष्ट व्यावसायिक आवश्यकताओं के लिए तैयार एक कस्टम अकाउंटिंग, पेरोल या अनुपालन फ्रेमवर्क की आवश्यकता है? विशेष उद्यम समाधानों के लिए सीधे हमसे संपर्क करें।',
+      ctaTitle: 'कस्टम प्रोक्योरमेंट और अनुपालन वर्कफ़्लो',
+      ctaText: 'क्या आपको अपनी विशिष्ट व्यावसायिक आवश्यकताओं के लिए तैयार कस्टम ग्लोबल सोर्सिंग, इम्पोर्ट क्लियरेंस या सहायक अकाउंटिंग और अनुपालन ढांचे की आवश्यकता है? विशेष व्यावसायिक समाधानों के लिए सीधे हमसे संपर्क करें।',
       ctaButton: 'सीधे हमसे संपर्क करें',
     },
     features: {
       title: 'BYALANCE क्यों चुनें?',
-      description: 'पूरे भारत में बढ़ते व्यवसायों के लिए तैयार पेशेवर लेखा सेवाएं।',
+      description: 'पूरे भारत में स्टार्टअप्स, लैब्स और बढ़ते व्यवसायों के लिए तैयार एंड-टू-एंड ग्लोबल प्रोक्योरमेंट, कस्टम्स क्लियरेंस और जीएसटी-अनुपालित डिलीवरी सेवाएं।',
       items: [
-        { title: 'पारदर्शी मूल्य निर्धारण', text: 'बिना किसी छिपी लागत के स्पष्ट और अग्रिम मूल्य निर्धारण। जानें कि आप किस लिए भुगतान करते हैं।' },
+        { title: 'पारदर्शी मूल्य निर्धारण', text: 'बिना किसी छिपे कस्टम शुल्क या फॉरेक्स मार्कअप के स्पष्ट और अग्रिम INR लैंडेड लागत कोटेशन।' },
         { title: 'स्थानीय भाषा समर्थन', text: 'अपनी पसंदीदा भाषा में संवाद करें। हम स्थानीय व्यावसायिक जरूरतों को समझते हैं।' },
-        { title: 'शुरू से अंत तक अनुपालन', text: 'पंजीकरण से लेकर फाइलिंग और उससे आगे तक पूर्ण अनुपालन प्रबंधन।' },
-        { title: 'सूक्ष्म व्यवसाय अनुकूल', text: 'सबसे छोटे व्यवसायों के लिए भी सेवाएं उपलब्ध। आत्मविश्वास के साथ बढ़ें।' }
+        { title: 'शुरू से अंत तक अनुपालन', text: 'सप्लायर सोर्सिंग और बिल ऑफ एंट्री से लेकर जीएसटी टैक्स चालान तक पूर्ण आयात और वैधानिक अनुपालन प्रबंधन।' },
+        { title: 'स्टार्टअप और MSME अनुकूल', text: 'सिंगल R&D प्रोटोटाइप से लेकर नियमित व्यावसायिक शिपमेंट तक लचीली सोर्सिंग। आत्मविश्वास के साथ बढ़ें।' }
       ]
-    },
-    pricing: {
-      title: 'पारदर्शी मूल्य निर्धारण',
-      description: 'वह योजना चुनें जो आपके व्यवसाय की आवश्यकताओं के अनुरूप हो। सरल, स्पष्ट और प्रभावी।',
-      starter: 'स्टार्टर प्लान',
-      starterPrice: '₹1,999 – ₹6,999',
-      perMonth: '/महीना',
-      starterFeatures: ['जीएसटी रिटर्न', 'बेसिक बुककीपिंग', 'बिक्री और खरीद प्रविष्टियां', 'मासिक वित्तीय रिपोर्ट'],
-      recommended: 'अनुशंसित',
-      growth: 'ग्रोथ प्लान',
-      growthPrice: '₹7,499 – ₹14,999',
-      growthFeatures: ['जीएसटी रिटर्न और अनुपालन', 'टीडीएस रिटर्न और फाइलिंग', 'पूर्ण अकॉउंटिंग और बुककीपिंग', 'बैंक समाधान', 'वित्तीय रिपोर्ट (P&L, बैलेंस शीट)'],
-      pro: 'प्रो प्लान',
-      proPrice: '₹15,499 – ₹20,000+',
-      proFeatures: ['जीएसटी और टीडीएस पूर्ण प्रबंधन', 'पेरोल प्रोसेसिंग', 'पूर्ण अकॉउंटिंग सेवाएं', 'उन्नत वित्तीय रिपोर्ट', 'प्राथमिकता सहायता'],
-      notIdeal: 'आदर्श मूल्य निर्धारण नहीं?',
-      notIdealDesc: "एक कस्टम समाधान की आवश्यकता है? आइए अपनी विशिष्ट आवश्यकताओं पर चर्चा करें।",
-      plans: [
-        { name: 'स्टार्टर प्लान', price: '₹1,999 – ₹6,999', period: '/महीना', features: ['जीएसटी रिटर्न', 'बेसिक बुककीपिंग', 'बिक्री और खरीद प्रविष्टियां', 'मासिक वित्तीय रिपोर्ट'] },
-        { name: 'ग्रोथ प्लान', price: '₹7,499 – ₹14,999', period: '/महीना', features: ['जीएसटी रिटर्न और अनुपालन', 'टीडीएस रिटर्न और फाइलिंग', 'पूर्ण अकॉउंटिंग और बुककीपिंग', 'बैंक समाधान', 'वित्तीय रिपोर्ट (P&L, बैलेंस शीट)'] },
-        { name: 'प्रो प्लान', price: '₹15,499 – ₹20,000+', period: '/महीना', features: ['जीएसटी और टीडीएस पूर्ण प्रबंधन', 'पेरोल प्रोसेसिंग', 'पूर्ण अकॉउंटिंग सेवाएं', 'उन्नत वित्तीय रिपोर्ट', 'प्राथमिकता सहायता'] }
-      ],
-      button: 'योजना चुनें',
-      customButton: 'संपर्क करें',
-    },
-    cta: {
-      choosePlan: 'चुनें',
-      chooseStarter: 'स्टार्टर चुनें',
-      chooseGrowth: 'ग्रोथ चुनें',
-      choosePro: 'प्रो चुनें',
-      contactCustom: 'कस्टम मूल्य निर्धारण के लिए संपर्क करें',
     },
     contact: {
       badge: 'विशेषज्ञ परामर्श',
-      title: 'अपने वित्तीय अनुपालन को मजबूत करने के लिए तैयार हैं?',
-      description: 'आज ही हमारे वरिष्ठ लेखाकारों से बात करें। हम नियामक स्पष्टता और व्यावसायिक विकास के लिए स्पष्ट मार्ग प्रदान करते।',
+      title: 'अपनी ग्लोबल प्रोक्योरमेंट और अनुपालन प्रक्रिया को सरल बनाने के लिए तैयार हैं?',
+      description: 'आज ही हमारे प्रोक्योरमेंट और अनुपालन विशेषज्ञों से बात करें। स्पष्ट लैंडेड लागत और सुचारू निष्पादन के लिए अपना BOM या पूछताछ साझा करें।',
       phone: 'हमें कॉल करें',
       email: 'हमें ईमेल करें',
       location: 'हमसे मिलने आएं',
@@ -699,9 +630,12 @@ export const translations = {
       emailLabel: 'ईमेल पता',
       message: 'आपका संदेश',
       send: 'संदेश भेजें',
+      dpdpConsentBefore: 'मैं DPDP Act, 2023 के तहत ',
+      dpdpPrivacyLink: 'गोपनीयता नीति',
+      dpdpConsentAfter: ' के अनुसार इस पूछताछ हेतु Byalance द्वारा मेरे डेटा के प्रसंस्करण की सहमति देता/देती हूं।',
     },
     footer: {
-      about: 'आधुनिक स्टार्टअप्स और वैश्विक उद्यमों के लिए एंड-टू-एंड प्रोक्योरमेंट, अकाउंटिंग, टैक्स, पेरोल और ईओआर अनुपालन।',
+      about: 'अकाउंटिंग, टैक्स, पेरोल और EOR अनुपालन के साथ एंड-टू-एंड ग्लोबल प्रोक्योरमेंट और इम्पोर्ट अनुपालन।',
       resources: 'संसाधन',
       expertise: 'प्रमुख विशेषज्ञता',
       headquarters: 'मुख्यालय',
@@ -714,7 +648,7 @@ export const translations = {
       learnMore: 'और जानें',
       businessHours: 'कामकाज के घंटे',
       instantResponse: 'त्वरित प्रतिक्रिया',
-      whatsappDesk: 'हमारा व्हाट्सएप डेस्क नीति मार्गदर्शन के लिए प्रमाणित लेखाकारों द्वारा संचालित है।',
+      whatsappDesk: 'हमारा व्हाट्सएप डेस्क त्वरित लैंडेड कोटेशन और मार्गदर्शन के लिए प्रोक्योरमेंट और अनुपालन विशेषज्ञों द्वारा संचालित है।',
       messageNow: 'अभी संदेश भेजें',
       enterName: 'अपना नाम दर्ज करें',
       mobileNumber: 'मोबाइल नंबर',
@@ -732,7 +666,7 @@ export const translations = {
         'सेवा प्रदाता',
         'अन्य'
       ],
-      accountingNeeds: 'हमें अपनी आवश्यकताओं के बारे में बताएं...',
+      accountingNeeds: 'अपना प्रोडक्ट लिंक, BOM या आवश्यकताएं साझा करें...',
       gstinPending: 'GSTIN: लंबित',
       whatsIncluded: "क्या शामिल है",
       getStartedToday: 'आज ही शुरू करें',
@@ -743,15 +677,15 @@ export const translations = {
     servicePage: {
       badge: 'उत्कृष्ट सेवा',
       framework: 'अनुपालन ढांचा',
-      description: 'हम आधुनिक व्यवसायों के लिए तैयार किए गए एंटरप्राइज-ग्रेड {{title}} समाधान प्रदान करते हैं। हमारी पद्धति तकनीक-संचालित दक्षता کے ساتھ سخت अनुपालन मानकों को जोड़ती है।',
+      description: 'हम आधुनिक व्यवसायों के लिए तैयार किए गए विशेषज्ञ {{title}} समाधान प्रदान करते हैं। हमारी पद्धति तकनीक-संचालित दक्षता के साथ सख्त अनुपालन मानकों को जोड़ती है।',
       features: [
-        { t: 'विशेषज्ञ ऑडिट', d: 'वरिष्ठ विशेषज्ञों द्वारा सहकर्मी-समीक्षित फाइलिंग।़' },
+        { t: 'विशेषज्ञ ऑडिट', d: 'वरिष्ठ विशेषज्ञों द्वारा सहकर्मी-समीक्षित फाइलिंग।' },
         { t: 'समय सीमा की मुहर', d: 'वैधानिक समय सीमा के साथ सुनिश्चित अनुपालन।' },
         { t: 'डिजिटल वॉल्ट', d: 'सभी वित्तीय रिकॉर्ड का सुरक्षित, एन्क्रिप्टेड स्टोरेज।' },
         { t: 'रणनीतिक परामर्श', d: 'वरिष्ठ कर सलाहकारों तक सीधी पहुंच।' },
       ],
       ctaTitle: 'ऑनबोर्डिंग शुरू करें',
-      ctaText: 'उन 200+ व्यवसायों में शामिल हों जो अपनी वित्तीय अखंडता के लिए Byalance पर भरोसा करते हैं। अपने सेवा स्तर को अनुकूलित करने के लिए ऑनबोर्डिंग विशेषज्ञ से बात करें।',
+      ctaText: 'उन 200+ व्यवसायों में शामिल हों जो अपने परिचालन और अनुपालन के लिए Byalance पर भरोसा करते हैं। अपने सेवा स्तर को अनुकूलित करने के लिए ऑनबोर्डिंग विशेषज्ञ से बात करें।',
       ctaButton: 'व्हाट्सएप के माध्यम से जुड़ें',
     },
     serviceDetail: {
@@ -895,7 +829,7 @@ export const translations = {
       },
       procurement: {
         title: "खरीद एवं आयात अनुपालन (Procurement & Import Compliance)",
-        desc: "आपकी आउटसोर्स की गई वैश्विक खरीद और आयात टीम। बायलेंस इलेक्ट्रॉनिक्स डिस्ट्रीब्यूटर नहीं है — हम एक व्यवसाय संचालन कंपनी हैं जो भारतीय स्टार्टअप, आरएंडडी प्रयोगशालाओं, निर्माताओं और एमएसएमई को आयात प्रक्रिया संभालते हुए दुनिया भर से उत्पाद खरीदने में मदद करती है।",
+        desc: "Byalance अपने स्वयं के व्यवसाय के माध्यम से भारत के बाहर से उत्पाद खरीदता और आयात करता है, कस्टम्स निकासी संभालता है, और पारदर्शी शुल्क लेकर भारतीय स्टार्टअप्स, आरएंडडी प्रयोगशालाओं, निर्माताओं और एमएसएमई को डिलीवर करता है।",
         ctaDesc: "व्हाट्सएप पर अपना उत्पाद लिंक, बीओएम या पार्ट नंबर साझा करें। हम आपको आईएनआर में एक संपूर्ण लैंडेड लागत उद्धरण भेजेंगे।",
         features: [
           "वैश्विक आपूर्तिकर्ता सोर्सिंग और आरएफक्यू प्रबंधन",
@@ -927,24 +861,19 @@ export const translations = {
       home: 'ಮುಖಪುಟ',
       about: 'ನಮ್ಮ ಬಗ್ಗೆ',
       services: 'ಸೇವೆಗಳು',
-      pricing: 'ದರ ಪಟ್ಟಿ',
       contact: 'ಸಂಪರ್ಕಿಸಿ',
     },
     hero: {
       subtitle: 'ಅನುಸರಣೆಯನ್ನು ಸರಳಗೊಳಿಸುವುದು, ಬೆಳವಣಿಗೆಗೆ ಶಕ್ತಿ ನೀಡುವುದು.',
-      description: 'ಆಧುನಿಕ ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳು ಮತ್ತು ಜಾಗತಿಕ ಉದ್ಯಮಗಳಿಗೆ ಎಂಡ್-ಟು-ಎಂಡ್ ಖರೀದಿ, ಅಕೌಂಟಿಂಗ್, ತೆರಿಗೆ, ಪೇರೋಲ್ ಮತ್ತು EOR ಅನುಸರಣೆ.',
+      description: 'ಅಕೌಂಟಿಂಗ್, ತೆರಿಗೆ, ಪೇರೋಲ್ ಮತ್ತು EOR ಅನುಸರಣೆಯ ಬೆಂಬಲದೊಂದಿಗೆ ಎಂಡ್-ಟು-ಎಂಡ್ ಜಾಗತಿಕ ಖರೀದಿ ಮತ್ತು ಆಮದು ಅನುಸರಣೆ.',
       bookConsultation: 'ಉಚಿತ ಸಮಾಲೋಚನೆ ಪಡೆಯಿರಿ',
       whatsappNow: 'ಈಗಲೇ ವಾಟ್ಸಾಪ್ ಮಾಡಿ',
     },
-    sections: {
-      pricing: 'ಸರಳ, ಪಾರದರ್ಶಕ ದರ ಪಟ್ಟಿ',
-      pricingSubtitle: 'ನಿಮ್ಮ ವ್ಯವಹಾರದ ಅಗತ್ಯಗಳಿಗೆ ಸರಿಹೊಂದುವ ಯೋಜನೆಯನ್ನು ಆರಿಸಿ. ಸರಳ, ಸ್ಪಷ್ಟ ಮತ್ತು ಪರಿಣಾಮಕಾರಿ.',
-    },
     about: {
-      badge: 'ಕಾರ್ಪೊರೇಟ್ ಶ್ರೇಷ್ಠತೆ',
+      badge: 'ಕಾರ್ಯಾಚರಣೆಯ ಶ್ರೇಷ್ಠತೆ',
       title: 'Byalance ಮಾನದಂಡ',
-      p1: 'Byalance ಎಂಬುದು ಭಾರತದ ಜಾಗತಿಕ ಬೆಳವಣಿಗೆಯ ಹೊಸ ಅಲೆಯನ್ನು ಮುನ್ನಡೆಸುತ್ತಿರುವ ಉದ್ಯಮಿಗಳು, ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳು ಮತ್ತು ಉದ್ಯಮಗಳಿಗಾಗಿ ನಿರ್ಮಿಸಲಾದ ಆಧುನಿಕ ಕಂಪ್ಲೈಯನ್ಸ್, ಗ್ಲೋಬಲ್ ಪ್ರೊಕ್ಯೂರ್‌ಮೆಂಟ್ ಮತ್ತು ಅಕೌಂಟಿಂಗ್ ಸಂಸ್ಥೆಯಾಗಿದೆ.',
-      p2: 'ನಾವು ಸಂಕೀರ್ಣ ನಿಯಂತ್ರಕ ನಿಯಮಗಳು ಮತ್ತು ಹರಿತವಾದ ಕಾರ್ಯಾಚರಣೆಯ ನಡುವಿನ ಅಂತರವನ್ನು ಸೇತುವೆಯಂತೆ ಬೆಸೆಯುತ್ತೇವೆ. ಜಾಗತಿಕ ಹಾರ್ಡ್‌ವೇರ್ ಖರೀದಿ ಮತ್ತು ಆಮದು ಅನುಸರಣೆಯಿಂದ ಹಿಡಿದು ಬುಕ್‌ಕೀಪಿಂಗ್, ಜಿಎಸ್‌ಟಿ, ಟಿಡಿಎಸ್, ಪೇರೋಲ್ ಮತ್ತು ಎಂಪ್ಲಾಯರ್ ಆಫ್ ರೆಕಾರ್ಡ್ (EOR India) ವರೆಗೆ, Byalance ಸಂಪೂರ್ಣ ಕಾರ್ಯಾಚರಣೆಯ ನಿಖರತೆಯನ್ನು ನೀಡುತ್ತದೆ.',
+      p1: 'Byalance ಎಂಬುದು ಭಾರತದ ನಾವೀನ್ಯತೆಯ ಹೊಸ ಅಲೆಯನ್ನು ಮುನ್ನಡೆಸುತ್ತಿರುವ ಹಾರ್ಡ್‌ವೇರ್ ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳು, R&D ಲ್ಯಾಬ್‌ಗಳು, ತಯಾರಕರು ಮತ್ತು ಬೆಳೆಯುತ್ತಿರುವ ವ್ಯವಹಾರಗಳಿಗಾಗಿ ನಿರ್ಮಿಸಲಾದ ಆಧುನಿಕ ಜಾಗತಿಕ ಖರೀದಿ (Procurement), ಆಮದು ಅನುಸರಣೆ ಮತ್ತು ಕಾರ್ಯಾಚರಣೆಯ ಪಾಲುದಾರ ಸಂಸ್ಥೆಯಾಗಿದೆ.',
+      p2: 'ನಾವು ಸಂಕೀರ್ಣ ನಿಯಂತ್ರಕ ನಿಯಮಗಳು ಮತ್ತು ಹರಿತವಾದ ಕಾರ್ಯಾಚರಣೆಯ ನಡುವಿನ ಅಂತರವನ್ನು ಸೇತುವೆಯಂತೆ ಬೆಸೆಯುತ್ತೇವೆ. ಜಾಗತಿಕ ಹಾರ್ಡ್‌ವೇರ್ ಖರೀದಿ ಮತ್ತು ಆಮದು ಅನುಸರಣೆಯಿಂದ ಹಿಡಿದು ಪೂರಕ ಬುಕ್‌ಕೀಪಿಂಗ್, ಜಿಎಸ್‌ಟಿ, ಟಿಡಿಎಸ್, ಪೇರೋಲ್ ಮತ್ತು ಎಂಪ್ಲಾಯರ್ ಆಫ್ ರೆಕಾರ್ಡ್ (EOR India) ವರೆಗೆ, Byalance ಸಂಪೂರ್ಣ ಕಾರ್ಯಾಚರಣೆಯ ನಿಖರತೆಯನ್ನು ನೀಡುತ್ತದೆ.',
       missionBadge: 'ನಮ್ಮ ಮಿಷನ್',
       missionTitle: 'ಬೆಳವಣಿಗೆ ಮತ್ತು ಅನುಸರಣೆಯನ್ನು ಬೆಸೆಯುವುದು',
       missionText: '"ಭಾರತದಲ್ಲಿ ಮತ್ತು ಜಾಗತಿಕವಾಗಿ ಪ್ರತಿಯೊಂದು ಉದ್ಯಮಕ್ಕೂ ನಿಯಮಗಳ ಪಾಲನೆಯನ್ನು ಸರಳಗೊಳಿಸುವುದು ಮತ್ತು ಬೆಳವಣಿಗೆಗೆ ಶಕ್ತಿ ನೀಡುವುದು."',
@@ -952,18 +881,18 @@ export const translations = {
         trusted: 'ವಿಶ್ವಾಸಾರ್ಹ ಪಾಲುದಾರ',
         trustedText: 'ಪಾರದರ್ಶಕತೆ ಮತ್ತು ಪೂರ್ಣ ಶಾಸನಬದ್ಧ ಅನುಸರಣೆಯ ಆಧಾರದ ಮೇಲೆ ನಮ್ಮ ಗ್ರಾಹಕರೊಂದಿಗೆ ದೀರ್ಘಕಾಲದ ಕಾರ್ಯಾಚರಣೆಯ ಪಾಲುದಾರಿಕೆಯನ್ನು ನಿರ್ಮಿಸುವುದು.',
         growth: 'ಬೆಳವಣಿಗೆ ಕೇಂದ್ರಿತ',
-        growthText: 'ಪ್ರಾರಂಭಿಕ ಪ್ರೊಟೊಟೈಪ್‌ನಿಂದ ಹಿಡಿದು ಬಹು-ರಾಜ್ಯ ಉದ್ಯಮಗಳವರೆಗೆ, ವ್ಯವಹಾರಗಳ ಬೆಳವಣಿಗೆಯ ಪ್ರತಿ ಹಂತದಲ್ಲೂ ಬೆಂಬಲ ನೀಡುವುದು.',
+        growthText: 'ಮೊದಲ ಹಾರ್ಡ್‌ವೇರ್ ಪ್ರೊಟೊಟೈಪ್ ಖರೀದಿಯಿಂದ ಹಿಡಿದು ಬಹು-ರಾಜ್ಯ ವಾಣಿಜ್ಯ ಕಾರ್ಯಾಚರಣೆಗಳವರೆಗೆ, ವ್ಯವಹಾರಗಳ ಬೆಳವಣಿಗೆಯ ಪ್ರತಿ ಹಂತದಲ್ಲೂ ಬೆಂಬಲ ನೀಡುವುದು.',
         timely: 'ಸಮಯೋಚಿತ ಕಾರ್ಯಗತಗೊಳಿಸುವಿಕೆ',
         timelyText: 'ಯಾವುದೇ ಕಾರ್ಯಾಚರಣೆಯ ಅಡೆತಡೆಗಳಿಲ್ಲದೆ ಎಲ್ಲಾ ಕಡ್ಡಾಯ ಗಡುವುಗಳನ್ನು ಮತ್ತು ಕಸ್ಟಮ್ಸ್ ಕ್ಲಿಯರೆನ್ಸ್‌ಗಳನ್ನು ಪೂರೈಸುವುದು.',
       }
     },
     services: {
       title: 'ನಮ್ಮ ಸೇವೆಗಳು',
-      description: 'ನಿಮ್ಮ ವ್ಯವಹಾರಕ್ಕಾಗಿ ವಿಶೇಷವಾಗಿ ವಿನ್ಯಾಸಗೊಳಿಸಲಾದ ಸಂಪೂರ್ಣ ಅಕೌಂಟಿಂಗ್ ಪರಿಹಾರಗಳು',
+      description: 'ಪ್ರಮುಖವಾಗಿ ಜಾಗತಿಕ ಖರೀದಿ ಮತ್ತು ಆಮದು ಅನುಸರಣೆ, ಜಿಎಸ್‌ಟಿ, ಅಕೌಂಟಿಂಗ್, ತೆರಿಗೆ, ಪೇರೋಲ್ ಮತ್ತು EOR ಸೇವೆಗಳ ಬೆಂಬಲದೊಂದಿಗೆ',
       items: [
         { 
           title: 'ಖರೀದಿ ಮತ್ತು ಆಮದು ಅನುಸರಣೆ (Procurement & Import Compliance)', 
-          text: 'ನಿಮ್ಮ ಜಾಗತಿಕ ಖರೀದಿ ಮತ್ತು ಆಮದು ಕಾರ್ಯಾಚರಣೆಯ ತಂಡ. ಎಂಡ್-ಟು-ಎಂಡ್ ಆಮದು ಅನುಸರಣೆ ಮತ್ತು ಜಿಎಸ್‌ಟಿ ತೆರಿಗೆ ಇನ್‌ವಾಯ್ಸ್‌ನೊಂದಿಗೆ ಪ್ರಪಂಚದಾದ್ಯಂತ ಉತ್ಪನ್ನಗಳನ್ನು ಖರೀದಿಸಲು ನಾವು ಭಾರತೀಯ ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳು, ಆರ್‌ಎಂಡಿ ಲ್ಯಾಬ್‌ಗಳು ಮತ್ತು ಸಣ್ಣ ಉದ್ಯಮಗಳಿಗೆ ಸಹಾಯ ಮಾಡುತ್ತೇವೆ.',
+          text: 'ನಿಮ್ಮ ಜಾಗತಿಕ ಖರೀದಿ ಮತ್ತು ಆಮದು ಕಾರ್ಯಾಚರಣೆಯ ತಂಡ. ಎಂಡ್-ಟು-ಎಂಡ್ ಆಮದು ಅನುಸರಣೆ ಮತ್ತು ಜಿಎಸ್‌ಟಿ ತೆರಿಗೆ ಇನ್‌ವಾಯ್ಸ್‌ನೊಂದಿಗೆ ಪ್ರಪಂಚದಾದ್ಯಂತ ಉತ್ಪನ್ನಗಳನ್ನು ಖರೀದಿಸಲು ನಾವು ಭಾರತೀಯ ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳು, ಆರ್‌ಎಂಡಿ ಲ್ಯಾಬ್‌ಗಳು ಮತ್ತು ಸಣ್ಣ ವ್ಯವಹಾರಗಳಿಗೆ ಸಹಾಯ ಮಾಡುತ್ತೇವೆ.',
           features: [
             'ಜಾಗತಿಕ ಪೂರೈಕೆದಾರರ ಮೂಲ ಮತ್ತು RFQ ನಿರ್ವಹಣೆ',
             'ಅಂತರರಾಷ್ಟ್ರೀಯ ಪೂರೈಕೆದಾರರ ವಿದೇಶಿ ವಿನಿಮಯ (Forex) ಪಾವತಿಗಳು',
@@ -1047,55 +976,24 @@ export const translations = {
           ]
         }
       ],
-      ctaTitle: 'ಕಸ್ಟಮ್ ಅನುಸರಣೆ ಮತ್ತು ಫ್ರೇಮ್‌ವರ್ಕ್‌ಗಳು',
-      ctaText: 'ನಿಮ್ಮ ನಿರ್ದಿಷ್ಟ ವ್ಯವಹಾರದ ಅಗತ್ಯಗಳಿಗಾಗಿ ವಿನ್ಯಾಸಗೊಳಿಸಲಾದ ಕಸ್ಟಮ್ ಅಕೌಂಟಿಂಗ್, ಪೇರೋಲ್ ಅಥವಾ ನಿಯಮಗಳ ಪಾಲನೆ ಚೌಕಟ್ಟಿನ ಅಗತ್ಯವಿದೆಯೇ? ಕಸ್ಟಮೈಸ್ ಮಾಡಿದ ಎಂಟರ್‌ಪ್ರೈಸ್ ಪರಿಹಾರಗಳಿಗಾಗಿ ನೇರವಾಗಿ ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ.',
+      ctaTitle: 'ಕಸ್ಟಮ್ ಖರೀದಿ ಮತ್ತು ಅನುಸರಣೆ ಕಾರ್ಯವಿಧಾನ',
+      ctaText: 'ನಿಮ್ಮ ನಿರ್ದಿಷ್ಟ ವ್ಯವಹಾರದ ಅಗತ್ಯಗಳಿಗಾಗಿ ಕಸ್ಟಮ್ ಜಾಗತಿಕ ಸೋರ್ಸಿಂಗ್, ಆಮದು ಕ್ಲಿಯರೆನ್ಸ್ ಅಥವಾ ಪೂರಕ ಅಕೌಂಟಿಂಗ್ ಮತ್ತು ಅನುಸರಣೆ ಚೌಕಟ್ಟಿನ ಅಗತ್ಯವಿದೆಯೇ? ವಿಶೇಷ ವ್ಯಾಪಾರ ಪರಿಹಾರಗಳಿಗಾಗಿ ನೇರವಾಗಿ ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ.',
       ctaButton: 'ನೇರವಾಗಿ ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ',
     },
     features: {
       title: 'BYALANCE ಅನ್ನು ಏಕೆ ಆರಿಸಬೇಕು?',
-      description: 'ಭಾರತದಾದ್ಯಂತ ಬೆಳೆಯುತ್ತಿರುವ ವ್ಯವಹಾರಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ವೃತ್ತಿಪರ ಅಕೌಂಟಿಂಗ್ ಸೇವೆಗಳು.',
+      description: 'ಭಾರತದಾದ್ಯಂತ ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳು, ಲ್ಯಾಬ್‌ಗಳು ಮತ್ತು ಬೆಳೆಯುತ್ತಿರುವ ವ್ಯವಹಾರಗಳಿಗಾಗಿ ವಿಶೇಷವಾಗಿ ರೂಪಿಸಲಾದ ಜಾಗತಿಕ ಖರೀದಿ, ಕಸ್ಟಮ್ಸ್ ಕ್ಲಿಯರೆನ್ಸ್ ಮತ್ತು ಜಿಎಸ್‌ಟಿ ವಿತರಣಾ ಸೇವೆಗಳು.',
       items: [
-        { title: 'ಪಾರದರ್ಶಕ ಬೆಲೆ', text: 'ಯಾವುದೇ ಗುಪ್ತ ವೆಚ್ಚಗಳಿಲ್ಲದೆ ಸ್ಪಷ್ಟ ಬೆಲೆ. ನೀವು ಯಾವುದಕ್ಕಾಗಿ ಪಾವತಿಸುತ್ತೀರಿ ಎಂದು ತಿಳಿಯಿರಿ.' },
+        { title: 'ಪಾರದರ್ಶಕ ಬೆಲೆ', text: 'ಯಾವುದೇ ಗುಪ್ತ ಕಸ್ಟಮ್ಸ್ ಸುಂಕ ಅಥವಾ ಫೊರೆಕ್ಸ್ ವೆಚ್ಚವಿಲ್ಲದೆ ಸ್ಪಷ್ಟ, ಮುಂಗಡ INR ಲ್ಯಾಂಡೆಡ್ ವೆಚ್ಚದ ಕೋಟ್.' },
         { title: 'ಸ್ಥಳೀಯ ಭಾಷಾ ಬೆಂಬಲ', text: 'ನಿಮ್ಮ ಆದ್ಯತೆಯ ಭಾಷೆಯಲ್ಲಿ ಸಂವಹನ ನಡೆಸಿ. ನಾವು ಸ್ಥಳೀಯ ವ್ಯವಹಾರ ಅಗತ್ಯಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುತ್ತೇವೆ.' },
-        { title: 'ಸಂಪೂರ್ಣ ನಿಯಮಗಳ ಪಾಲನೆ', text: 'ನೋಂದಣಿಯಿಂದ ಫೈಲಿಂಗ್ ಮತ್ತು ಅದಕ್ಕೂ ಮೀರಿ ಸಂಪೂರ್ಣ ಅನುಸರಣೆ ನಿರ್ವಹಣೆ.' },
-        { title: 'ಸೂಕ್ಷ್ಮ ವ್ಯವಹಾರ ಸ್ನೇಹಿ', text: 'ಅತ್ಯಂತ ಸಣ್ಣ ವ್ಯವಹಾರಗಳಿಗೂ ಸೇವೆಗಳು ಲಭ್ಯವಿದೆ. ಆತ್ಮವಿಶ್ವಾಸದಿಂದ ಬೆಳೆಯಿರಿ.' }
+        { title: 'ಸಂಪೂರ್ಣ ನಿಯಮಗಳ ಪಾಲನೆ', text: 'ಪೂರೈಕೆದಾರರ ಸೋರ್ಸಿಂಗ್ ಮತ್ತು ಬಿಲ್ ಆಫ್ ಎಂಟ್ರಿಯಿಂದ ಜಿಎಸ್‌ಟಿ ತೆರಿಗೆ ಇನ್‌ವಾಯ್ಸ್‌ವರೆಗೆ ಸಂಪೂರ್ಣ ಆಮದು ಮತ್ತು ಶಾಸನಬದ್ಧ ಅನುಸರಣೆ.' },
+        { title: 'ಸ್ಟಾರ್ಟ್‌ಅಪ್ ಮತ್ತು MSME ಸ್ನೇಹಿ', text: 'ಒಂದು R&D ಪ್ರೊಟೊಟೈಪ್‌ನಿಂದ ನಿಯಮಿತ ವಾಣಿಜ್ಯ ಸಾಗಣೆಯವರೆಗೆ ಸುಲಭ ಖರೀದಿ. ಆತ್ಮವಿಶ್ವಾಸದಿಂದ ಬೆಳೆಯಿರಿ.' }
       ]
-    },
-    pricing: {
-      title: 'ಪಾರದರ್ಶಕ ದರಗಳು',
-      description: 'ನಿಮ್ಮ ವ್ಯವಹಾರದ ಅಗತ್ಯಗಳಿಗೆ ಸರಿಹೊಂದುವ ಯೋಜನೆಯನ್ನು ಆರಿಸಿ. ಸರಳ, ಸ್ಪಷ್ಟ ಮತ್ತು ಪರಿಣಾಮಕಾರಿ.',
-      starter: 'ಸ್ಟಾರ್ಟರ್ ಪ್ಲಾನ್',
-      starterPrice: '₹1,999 – ₹6,999',
-      perMonth: '/ತಿಂಗಳು',
-      starterFeatures: ['ಜಿಎಸ್‌ಟಿ ರಿಟರ್ನ್ಸ್‌', 'ಮೂಲ ಲೆಕ್ಕಪತ್ರ ನಿರ್ವಹಣೆ', 'ಮಾರಾಟ ಮತ್ತು ಖರೀದಿ ದಾಖಲೆಗಳು', 'ಮಾಸಿಕ ಜಿಎಸ್‌ಟಿ ಸಾರಾಂಶ ಮತ್ತು ಹೊಣೆಗಾರಿಕೆ ವರದಿ'],
-      recommended: 'ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ',
-      growth: 'ಗ್ರೋತ್ ಪ್ಲಾನ್',
-      growthPrice: '₹7,499 – ₹14,999',
-      growthFeatures: ['ಜಿಎಸ್‌ಟಿ ರಿಟರ್ನ್ಸ್‌ ಮತ್ತು ಕಂಪ್ಲೈಯನ್ಸ್', 'ಟಿಡಿಎಸ್ ರಿಟರ್ನ್ಸ್‌ ಮತ್ತು ಫೈಲಿಂಗ್', 'ಪೂರ್ಣ ಅಕೌಂಟಿಂಗ್ ಮತ್ತು ಬುಕ್ಕೀಪಿಂಗ್', 'ಬ್ಯಾಂಕ್ ಸಮನ್ವಯ', 'ಹಣಕಾಸು ವರದಿಗಳು (P&L, ಬ್ಯಾಲೆನ್ಸ್ ಶೀಟ್)'],
-      pro: 'ಪ್ರೊ ಪ್ಲಾನ್',
-      proPrice: '₹15,499 – ₹20,000+',
-      proFeatures: ['ಜಿಎಸ್‌ಟಿ ಮತ್ತು ಟಿಡಿಎಸ್ ಪೂರ್ಣ ನಿರ್ವಹಣೆ', 'ಪೇರೋಲ್ ಪ್ರಕ್ರಿಯೆ', 'ಸಂಪೂರ್ಣ ಅಕೌಂಟಿಂಗ್ ಸೇವೆಗಳು', 'ಸುಧಾರಿತ ಹಣಕಾಸು ವರದಿಗಳು', 'ಆದ್ಯತೆಯ ಬೆಂಬಲ'],
-      notIdeal: 'ಸೂಕ್ತ ಬೆಲೆ ಅಲ್ಲವೇ?',
-      notIdealDesc: 'ಕಸ್ಟಮ್ ಪರಿಹಾರ ಬೇಕೇ? ನಿಮ್ಮ ನಿರ್ದಿಷ್ಟ ಅವಶ್ಯಕತೆಗಳನ್ನು ಚರ್ಚಿಸೋಣ.',
-      plans: [
-        { name: 'ಸ್ಟಾರ್ಟರ್ ಪ್ಲಾನ್', price: '₹1,999 – ₹6,999', period: '/ತಿಂಗಳು', features: ['ಜಿಎಸ್‌ಟಿ ರಿಟರ್ನ್ಸ್‌', 'ಬೇಸಿಕ್ ಬುಕ್ಕೀಪಿಂಗ್', 'ಸೇಲ್ಸ್ ಮತ್ತು ಪರ್ಚೇಸ್ ಎಂಟ್ರಿಗಳು', 'ಮಾಸಿಕ ಹಣಕಾಸು ವರದಿಗಳು'] },
-        { name: 'ಗ್ರೋತ್ ಪ್ಲಾನ್', price: '₹7,499 – ₹14,999', period: '/ತಿಂಗಳು', features: ['ಜಿಎಸ್‌ಟಿ ರಿಟರ್ನ್ಸ್‌ ಮತ್ತು ಕಂಪ್ಲೈಯನ್ಸ್', 'ಟಿಡಿಎಸ್ ರಿಟರ್ನ್ಸ್‌ ಮತ್ತು ಫೈಲಿಂಗ್', 'ಪೂರ್ಣ ಅಕೌಂಟಿಂಗ್ ಮತ್ತು ಬುಕ್ಕೀಪಿಂಗ್', 'ಬ್ಯಾಂಕ್ ಸಮನ್ವಯ', 'ಹಣಕಾಸು ವರದಿಗಳು (P&L, ಬ್ಯಾಲೆನ್ಸ್ ಶೀಟ್)'] },
-        { name: 'ಪ್ರೊ ಪ್ಲಾನ್', price: '₹15,499 – ₹20,000+', period: '/ತಿಂಗಳು', features: ['ಜಿಎಸ್‌ಟಿ ಮತ್ತು ಟಿಡಿಎಸ್ ಪೂರ್ಣ ನಿರ್ವಹಣೆ', 'ಪೇರೋಲ್ ಪ್ರಕ್ರಿಯೆ', 'ಸಂಪೂರ್ಣ ಅಕೌಂಟಿಂಗ್ ಸೇವೆಗಳು', 'ಸುಧಾರಿತ ಹಣಕಾಸು ವರದಿಗಳು', 'ಆದ್ಯತೆಯ ಬೆಂಬಲ'] }
-      ],
-      button: 'ಯೋಜನೆಯನ್ನು ಆರಿಸಿ',
-      customButton: 'ಸಂಪರ್ಕಿಸಿ',
-    },
-    cta: {
-      choosePlan: 'ಆರಿಸಿ',
-      chooseStarter: 'ಸ್ಟಾರ್ಟರ್ ಆಯ್ಕೆಮಾಡಿ',
-      chooseGrowth: 'ಗ್ರೋತ್ ಆಯ್ಕೆಮಾಡಿ',
-      choosePro: 'ಪ್ರೊ ಆಯ್ಕೆಮಾಡಿ',
-      contactCustom: 'ಕಸ್ಟಮ್ ಬೆಲೆಗಾಗಿ ಸಂಪರ್ಕಿಸಿ',
     },
     contact: {
       badge: 'ತಜ್ಞರ ಸಮಾಲೋಚನೆ',
-      title: 'ನಿಮ್ಮ ಹಣಕಾಸಿನ ಅನುಸರಣೆಯನ್ನು ಬಲಪಡಿಸಲು ನೀವು ಸಿದ್ಧರಿದ್ದೀರಾ?',
-      description: 'ಇಂದೇ ನಮ್ಮ ಹಿರಿಯ ಅಕೌಂಟೆಂಟ್‌ಗಳೊಂದಿಗೆ ಮಾತನಾಡಿ. ನಾವು ನಿಯಂತ್ರಕ ಸ್ಪಷ್ಟತೆ ಮತ್ತು ವ್ಯವಹಾರದ ಬೆಳವಣಿಗೆಗೆ ಸ್ಪಷ್ಟ ದಾರಿಗಳನ್ನು ಒದಗಿಸುತ್ತೇವೆ.',
+      title: 'ನಿಮ್ಮ ಜಾಗತಿಕ ಖರೀದಿ ಮತ್ತು ಅನುಸರಣೆಯನ್ನು ಸರಳಗೊಳಿಸಲು ನೀವು ಸಿದ್ಧರಿದ್ದೀರಾ?',
+      description: 'ಇಂದೇ ನಮ್ಮ ಖರೀದಿ ಮತ್ತು ಅನುಸರಣೆ ತಜ್ಞರೊಂದಿಗೆ ಮಾತನಾಡಿ. ಸ್ಪಷ್ಟ ಲ್ಯಾಂಡೆಡ್ ವೆಚ್ಚ ಮತ್ತು ಸುಗಮ ಕಾರ್ಯನಿರ್ವಹಣೆಗಾಗಿ ನಿಮ್ಮ BOM ಅಥವಾ ವಿಚಾರಣೆಯನ್ನು ಹಂಚಿಕೊಳ್ಳಿ.',
       phone: 'ನಮಗೆ ಕರೆ ಮಾಡಿ',
       email: 'ನಮಗೆ ಇಮೇಲ್ ಮಾಡಿ',
       location: 'ನಮ್ಮನ್ನು ಭೇಟಿ ಮಾಡಿ',
@@ -1104,9 +1002,12 @@ export const translations = {
       emailLabel: 'ಇಮೇಲ್ ವಿಳಾಸ',
       message: 'ನಿಮ್ಮ ಸಂದೇಶ',
       send: 'ಸಂದೇಶ ಕಳುಹಿಸಿ',
+      dpdpConsentBefore: 'DPDP Act, 2023 ಅಡಿಯಲ್ಲಿ, ',
+      dpdpPrivacyLink: 'ಗೌಪ್ಯತಾ ನೀತಿ',
+      dpdpConsentAfter: 'ಯ ಪ್ರಕಾರ ಈ ವಿಚಾರಣೆಗಾಗಿ Byalance ನನ್ನ ಡೇಟಾವನ್ನು ಸಂಸ್ಕರಿಸಲು ನಾನು ಒಪ್ಪುತ್ತೇನೆ.',
     },
     footer: {
-      about: 'ಆಧುನಿಕ ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳು ಮತ್ತು ಜಾಗತಿಕ ಉದ್ಯಮಗಳಿಗೆ ಎಂಡ್-ಟು-ಎಂಡ್ ಖರೀದಿ, ಅಕೌಂಟಿಂಗ್, ತೆರಿಗೆ, ಪೇರೋಲ್ ಮತ್ತು EOR ಅನುಸರಣೆ.',
+      about: 'ಅಕೌಂಟಿಂಗ್, ತೆರಿಗೆ, ಪೇರೋಲ್ ಮತ್ತು EOR ಅನುಸರಣೆಯ ಬೆಂಬಲದೊಂದಿಗೆ ಎಂಡ್-ಟು-ಎಂಡ್ ಜಾಗತಿಕ ಖರೀದಿ ಮತ್ತು ಆಮದು ಅನುಸರಣೆ.',
       resources: 'ಸಂಪನ್ಮೂಲಗಳು',
       expertise: 'ನಮ್ಮ ಪರಿಣತಿ',
       headquarters: 'ಪ್ರಧಾನ ಕಚೇರಿ',
@@ -1119,7 +1020,7 @@ export const translations = {
       learnMore: 'ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ',
       businessHours: 'ಕೆಲಸದ ಸಮಯ',
       instantResponse: 'ತ್ವರಿತ ಪ್ರತಿಕ್ರಿಯೆ',
-      whatsappDesk: 'ನಮ್ಮ ವಾಟ್ಸಾಪ್ ಡೆಸ್ಕ್ ನೀತಿ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಪ್ರಮಾಣೀಕೃತ ಅಕೌಂಟೆಂಟ್‌ಗಳಿಂದ ನಿರ್ವಹಿಸಲ್ಪಡುತ್ತದೆ.',
+      whatsappDesk: 'ತ್ವರಿತ ಲ್ಯಾಂಡೆಡ್ ಕೋಟ್‌ಗಳು ಮತ್ತು ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ನಮ್ಮ ವಾಟ್ಸಾಪ್ ಡೆಸ್ಕ್ ಖರೀದಿ ಮತ್ತು ಅನುಸರಣೆ ತಜ್ಞರಿಂದ ನಿರ್ವಹಿಸಲ್ಪಡುತ್ತದೆ.',
       messageNow: 'ಈಗಲೇ ಸಂದೇಶ ಕಳುಹಿಸಿ',
       enterName: 'ನಿಮ್ಮ ಹೆಸರನ್ನು ನಮೂದಿಸಿ',
       mobileNumber: 'ಮೊಬೈಲ್ ಸಂಖ್ಯೆ',
@@ -1137,7 +1038,7 @@ export const translations = {
         'ಸೇವಾ ಪೂರೈಕೆದಾರ',
         'ಇತರ'
       ],
-      accountingNeeds: 'ನಿಮ್ಮ ಅಗತ್ಯಗಳ ಬಗ್ಗೆ ನಮಗೆ ತಿಳಿಸಿ...',
+      accountingNeeds: 'ನಿಮ್ಮ ಉತ್ಪನ್ನದ ಲಿಂಕ್, BOM ಅಥವಾ ಅಗತ್ಯಗಳ ಬಗ್ಗೆ ತಿಳಿಸಿ...',
       gstinPending: 'GSTIN: ಬಾಕಿ ಇದೆ',
       whatsIncluded: "ಏನು ಒಳಗೊಂಡಿದೆ",
       getStartedToday: 'ಇಂದೇ ಪ್ರಾರಂಭಿಸಿ',
@@ -1148,7 +1049,7 @@ export const translations = {
     servicePage: {
       badge: 'ಸೇವಾ ಶ್ರೇಷ್ಠತೆ',
       framework: 'ಅನುಸರಣೆ ಚೌಕಟ್ಟು',
-      description: 'ನಾವು ಆಧುನಿಕ ವ್ಯವಹಾರಗಳಿಗಾಗಿ ವಿನ್ಯಾಸಗೊಳಿಸಲಾದ ಎಂಟರ್‌ಪ್ರೈಸ್-ದರ್ಜೆಯ {{title}} ಪರಿಹಾರಗಳನ್ನು ಒದಗಿಸುತ್ತೇವೆ. ನಮ್ಮ ಕಾರ್ಯವಿಧಾನವು ತಂತ್ರಜ್ಞಾನ-ಚಾಲಿತ ದಕ್ಷತೆಯೊಂದಿಗೆ ಕಟ್ಟುನಿಟ್ಟಾದ ಅನುಸರಣೆ ಮಾನದಂಡಗಳನ್ನು ಸಂಯೋಜಿಸುತ್ತದೆ.',
+      description: 'ನಾವು ಆಧುನಿಕ ವ್ಯವಹಾರಗಳಿಗಾಗಿ ವಿನ್ಯಾಸಗೊಳಿಸಲಾದ ವಿಶೇಷ {{title}} ಪರಿಹಾರಗಳನ್ನು ಒದಗಿಸುತ್ತೇವೆ. ನಮ್ಮ ಕಾರ್ಯವಿಧಾನವು ತಂತ್ರಜ್ಞಾನ-ಚಾಲಿತ ದಕ್ಷತೆಯೊಂದಿಗೆ ಕಟ್ಟುನಿಟ್ಟಾದ ಅನುಸರಣೆ ಮಾನದಂಡಗಳನ್ನು ಸಂಯೋಜಿಸುತ್ತದೆ.',
       features: [
         { t: 'ತಜ್ಞರ ಆಡಿಟ್', d: 'ಹಿರಿಯ ತಜ್ಞರಿಂದ ಪರಿಶೀಲಿಸಲ್ಪಟ್ಟ ಫೈಲಿಂಗ್‌ಗಳು.' },
         { t: 'ಗಡುವು ಗ್ಯಾರಂಟಿ', d: 'ಶಾಸನಬದ್ಧ ಗಡುವುಗಳೊಂದಿಗೆ ಖಚಿತವಾದ ಅನುಸರಣೆ.' },
@@ -1156,13 +1057,13 @@ export const translations = {
         { t: 'ಕಾರ್ಯತಂತ್ರದ ಸಲಹೆ', d: 'ಹಿರಿಯ ತೆರಿಗೆ ಸಲಹೆಗಾರರಿಗೆ ನೇರ ಪ್ರವೇಶ.' },
       ],
       ctaTitle: 'ಆನ್‌ಬೋರ್ಡಿಂಗ್ ಪ್ರಾರಂಭಿಸಿ',
-      ctaText: 'ತಮ್ಮ ಹಣಕಾಸಿನ ಸಮಗ್ರತೆಗಾಗಿ Byalance ಅನ್ನು ನಂಬುವ 200+ ವ್ಯವಹಾರಗಳೊಂದಿಗೆ ಸೇರಿ.',
+      ctaText: 'ತಮ್ಮ ಕಾರ್ಯಾಚರಣೆ ಮತ್ತು ಅನುಸರಣೆಗಾಗಿ Byalance ಅನ್ನು ನಂಬುವ 200+ ವ್ಯವಹಾರಗಳೊಂದಿಗೆ ಸೇರಿ.',
       ctaButton: 'ವಾಟ್ಸಾಪ್ ಮೂಲಕ ಸಂಪರ್ಕಿಸಿ',
     },
     serviceDetail: {
       accounting: {
         title: "ಅಕೌಂಟಿಂಗ್ ಮತ್ತು ಬುಕ್ಕೀಪಿಂಗ್",
-        desc: "ನಿಖರವಾದ ಮತ್ತು ಸಮಯೋಚಿತ ಪುಸ್ತಕಗಳು ಪ್ರತಿಯೊಂದು ಆರೋಗ್ಯಕರ ವ್ಯವಹಾರದ ಅಡಿಪಾಯವಾಗಿದೆ. ನಾವು ನಿಮ್ಮ ಸಂಪೂರ್ಣ ಅಕೌಂಟಿಂಗ್ ಜೀವನಚಕ್ರವನ್ನು ನಿರ್ವಹಿಸುತ್ತೇವೆ — ದೈನಂದಿನ ನಮೂದುಗಳಿಂದ ಹಿಡಿದು ವರ್ಷದ ಅಂತ್ಯದ ಮುಕ್ತಾಯದವರೆಗೆ — ಇದರಿಂದ ನೀವು ಯಾವಾಗಲೂ ಸ್ಪಷ್ಟ ಹಣಕಾಸಿನ ಚಿತ್ರಣವನ್ನು ಹೊಂದಿರುತ್ತೀರಿ.",
+        desc: "ನಿಖರವಾದ ಮತ್ತು ಸಮಯೋಚಿತ ಪುಸ್ತಕಗಳು ಪ್ರತಿಯೊಂದು ಆರೋಗ್ಯಕರ ವ್ಯವಹಾರದ ಅಡಿಪಾಯವಾಗಿದೆ. ನಾವು ನಿಮ್ಮ ಸಂಪೂರ್ಣ ಅಕೌಂಟಿಂಗ್ ಜೀವನಚಕ್ರವನ್ನು ದೈನಂದಿನ ನಮೂದುಗಳಿಂದ ಹಿಡಿದು ವರ್ಷದ ಅಂತ್ಯದ ಮುಕ್ತಾಯದವರೆಗೆ ನಿರ್ವಹಿಸುತ್ತೇವೆ, ಇದರಿಂದ ನೀವು ಯಾವಾಗಲೂ ಸ್ಪಷ್ಟ ಹಣಕಾಸಿನ ಚಿತ್ರಣವನ್ನು ಹೊಂದಿರುತ್ತೀರಿ.",
         features: [
           "ಮಾರಾಟ, ಖರೀದಿ ಮತ್ತು ವೆಚ್ಚದ ನಮೂದುಗಳು",
           "ಬ್ಯಾಂಕ್ ಸಮನ್ವಯ (ಮಾಸಿಕ)",
@@ -1175,7 +1076,7 @@ export const translations = {
           "ತಿಂಗಳ ಅಂತ್ಯದ ಮತ್ತು ವರ್ಷದ ಅಂತ್ಯದ ಮುಕ್ತಾಯ ಬೆಂಬಲ",
         ],
         whyTitle: "ಇದು ಏಕೆ ಮುಖ್ಯ?",
-        whyDesc: "ನಿಖರವಾದ ಪುಸ್ತಕಗಳಿಲ್ಲದೆ, ನೀವು ಸರಿಯಾದ ನಿರ್ಧಾರ ತೆಗೆದುಕೊಳ್ಳಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ. ವಿಳಂಬವಾದ ಅಥವಾ ತಪ್ಪಾದ ಖಾತೆಗಳು ಎಂದರೆ ತೆರಿಗೆ ಕಡಿತಗಳು ಕೈತಪ್ಪುವುದು, ತಪ್ಪಾದ ಜಿಎಸ್‌ಟಿ ಫೈಲಿಂಗ್‌ಗಳು ಮತ್ತು ನಗದು ಹರಿವಿನ ಬಗ್ಗೆ ಅಸ್ಪಷ್ಟತೆ ಎಂದರ್ಥ. Byalance ನಿಮ್ಮ ದಾಖಲೆಗಳನ್ನು ಪ್ರತಿ ತಿಂಗಳು ವ್ಯವಸ್ಥಿತವಾಗಿ ಇರಿಸುತ್ತದೆ.\n\nನಾವು Tally, Zoho Books, QuickBooks ಮತ್ತು Excel ಜೊತೆ ಕೆಲಸ ಮಾಡುತ್ತೇವೆ — ನಿಮ್ಮ ತಂಡ ಈಗಾಗಲೇ ಏನನ್ನು ಬಳಸುತ್ತದೆಯೋ ಅದರ ಜೊತೆಗೆ. ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಯಾವುದೇ ಅಡ್ಡಿಯಾಗುವುದಿಲ್ಲ.",
+        whyDesc: "ನಿಖರವಾದ ಪುಸ್ತಕಗಳಿಲ್ಲದೆ, ನೀವು ಸರಿಯಾದ ನಿರ್ಧಾರ ತೆಗೆದುಕೊಳ್ಳಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ. ವಿಳಂಬವಾದ ಅಥವಾ ತಪ್ಪಾದ ಖಾತೆಗಳು ಎಂದರೆ ತೆರಿಗೆ ಕಡಿತಗಳು ಕೈತಪ್ಪುವುದು, ತಪ್ಪಾದ ಜಿಎಸ್‌ಟಿ ಫೈಲಿಂಗ್‌ಗಳು ಮತ್ತು ನಗದು ಹರಿವಿನ ಬಗ್ಗೆ ಅಸ್ಪಷ್ಟತೆ ಎಂದರ್ಥ. Byalance ನಿಮ್ಮ ದಾಖಲೆಗಳನ್ನು ಪ್ರತಿ ತಿಂಗಳು ವ್ಯವಸ್ಥಿತವಾಗಿ ಇರಿಸುತ್ತದೆ.\n\nನಾವು Tally, Zoho Books, QuickBooks ಮತ್ತು Excel ಜೊತೆ ಕೆಲಸ ಮಾಡುತ್ತೇವೆ, ನಿಮ್ಮ ತಂಡ ಈಗಾಗಲೇ ಬಳಸುವ ಸಾಫ್ಟ್‌ವೇರ್‌ಗೆ ಹೊಂದಿಕೊಳ್ಳುತ್ತೇವೆ. ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಯಾವುದೇ ಅಡ್ಡಿಯಾಗುವುದಿಲ್ಲ.",
         whoTitle: "ಇದು ಯಾರಿಗೆ?",
         whoItems: [
           "ಚಿಲ್ಲರೆ ಮತ್ತು ವ್ಯಾಪಾರ ಸಂಸ್ಥೆಗಳು",
@@ -1211,7 +1112,7 @@ export const translations = {
       },
       itr: {
         title: "ಐಟಿಆರ್ ಸೇವೆಗಳು",
-        desc: "ನಿಮ್ಮ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್ ಅನ್ನು ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಫೈಲ್ ಮಾಡುವುದು ಕೇವಲ ಕಾನೂನು ಅವಶ್ಯಕತೆಯಲ್ಲ — ಇದು ಸಾಲಗಳು, ವೀಸಾಗಳು ಮತ್ತು ಸರ್ಕಾರಿ ಟೆಂಡರ್‌ಗಳಿಗೆ ದಾರಿ ಮಾಡಿಕೊಡುತ್ತದೆ. ಡಾಕ್ಯುಮೆಂಟ್ ಸಂಗ್ರಹಣೆಯಿಂದ ನೋಟಿಸ್ ಪ್ರತಿಕ್ರಿಯೆಗಳವರೆಗೆ ನಾವು ಎಲ್ಲವನ್ನೂ ನಿರ್ವಹಿಸುತ್ತೇವೆ.",
+        desc: "ನಿಮ್ಮ ಆದಾಯ ತೆರಿಗೆ ರಿಟರ್ನ್ ಅನ್ನು ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಫೈಲ್ ಮಾಡುವುದು ಕೇವಲ ಕಾನೂನು ಅವಶ್ಯಕತೆಯಲ್ಲ; ಇದು ಸಾಲಗಳು, ವೀಸಾಗಳು ಮತ್ತು ಸರ್ಕಾರಿ ಟೆಂಡರ್‌ಗಳಿಗೆ ದಾರಿ ಮಾಡಿಕೊಡುತ್ತದೆ. ಡಾಕ್ಯುಮೆಂಟ್ ಸಂಗ್ರಹಣೆಯಿಂದ ನೋಟಿಸ್ ಪ್ರತಿಕ್ರಿಯೆಗಳವರೆಗೆ ನಾವು ಎಲ್ಲವನ್ನೂ ನಿರ್ವಹಿಸುತ್ತೇವೆ.",
         features: [
           "ಅನ್ವಯಿಸುವಿಕೆ ಪರಿಶೀಲನೆ (ಕಡ್ಡಾಯ ವರ್ಸಸ್ ಸ್ವಯಂಪ್ರೇರಿತ)",
           "ಪಾನ್-ಆಧಾರ್ ಲಿಂಕ್ ಮಾಡುವ ಪರಿಶೀಲನೆ",
@@ -1275,7 +1176,7 @@ export const translations = {
           "ಪೂರ್ಣ ಮತ್ತು ಅಂತಿಮ ಸೆಟಲ್ಮೆಂಟ್ ಪ್ರಕ್ರಿಯೆ",
         ],
         whyTitle: "ಪೇರೋಲ್ ಔಟ್‌ಸೋರ್ಸ್ ಏಕೆ ಮಾಡಬೇಕು?",
-        whyDesc: "ಪೇರೋಲ್ ತಪ್ಪುಗಳು ದುಬಾರಿಯಾಗಬಹುದು — ತಡವಾದ PF ಠೇವಣಿಗಳು 12% ದಂಡದ ಬಡ್ಡಿಯನ್ನು ಆಕರ್ಷಿಸುತ್ತವೆ. Byalance ನಿಖರತೆಯನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು ಬಹು-ಪದರದ ಪರಿಶೀಲನೆಯೊಂದಿಗೆ ಪೇರೋಲ್ ಪ್ರಕ್ರಿಯೆಗೊಳಿಸುತ್ತದೆ.\n\nನಾವು ಪ್ರತಿ ವರ್ಷ ಜೂನ್ ಒಳಗೆ ನಿಮ್ಮ ಎಲ್ಲಾ ಉದ್ಯೋಗಿಗಳಿಗೆ ಫಾರ್ಮ್ 16 ಅನ್ನು ಸಹ ಒದಗಿಸುತ್ತೇವೆ.",
+        whyDesc: "ಪೇರೋಲ್ ತಪ್ಪುಗಳು ದುಬಾರಿಯಾಗಬಹುದು, ಏಕೆಂದರೆ ತಡವಾದ PF ಠೇವಣಿಗಳು 12% ದಂಡದ ಬಡ್ಡಿಯನ್ನು ಆಕರ್ಷಿಸುತ್ತವೆ. Byalance ನಿಖರತೆಯನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು ಬಹು-ಪದರದ ಪರಿಶೀಲನೆಯೊಂದಿಗೆ ಪೇರೋಲ್ ಪ್ರಕ್ರಿಯೆಗೊಳಿಸುತ್ತದೆ.\n\nನಾವು ಪ್ರತಿ ವರ್ಷ ಜೂನ್ ಒಳಗೆ ನಿಮ್ಮ ಎಲ್ಲಾ ಉದ್ಯೋಗಿಗಳಿಗೆ ಫಾರ್ಮ್ 16 ಅನ್ನು ಸಹ ಒದಗಿಸುತ್ತೇವೆ.",
         whoTitle: "ಇದು ಯಾರಿಗೆ?",
         whoItems: [
           "ಮೊದಲ ಉದ್ಯೋಗಿಗಳನ್ನು ನೇಮಿಸಿಕೊಳ್ಳುವ ಸ್ಟಾರ್ಟ್ಅಪ್‌ಗಳು",
@@ -1294,7 +1195,7 @@ export const translations = {
           "ತಿಂಗಳಿಗೆ $89/ಉದ್ಯೋಗಿ ನಿಗದಿತ ಪಾರದರ್ಶಕ ಶುಲ್ಕ (USD ನಲ್ಲಿ)",
           "ಮಾಸಿಕ ಪೇರೋಲ್ ಲೆಕ್ಕಾಚಾರಗಳು ಮತ್ತು INR ನಲ್ಲಿ ಬ್ಯಾಂಕ್ ವರ್ಗಾವಣೆ",
           "ಶಾಸನಬದ್ಧ PF, ESI ಮತ್ತು ವೃತ್ತಿಪರ ತೆರಿಗೆ ಮಾಸಿಕ ಫೈಲಿಂಗ್‌ಗಳು",
-          "ನಿಮ್ಮ ವಿದೇಶಿ ಉದ್ಯಮವನ್ನು ತೆರಿಗೆ ಅಪಾಯಗಳಿಂದ ರಕ್ಷಿಸಿ",
+          "ನಿಮ್ಮ ವಿದೇಶಿ ವ್ಯವಹಾರವನ್ನು ತೆರಿಗೆ ಅಪಾಯಗಳಿಂದ ರಕ್ಷಿಸಿ",
           "ಗ್ರಾಹಕರು ಮತ್ತು ಉದ್ಯೋಗಿಗಳಿಗೆ ವಾಟ್ಸಾಪ್ ಬೆಂಬಲ"
         ],
         whyTitle: "ಭಾರತೀಯ ನೇಮಕಾತಿಯನ್ನು ಹೊರಗುತ್ತಿಗೆ ಏಕೆ ನೀಡಬೇಕು?",
@@ -1309,7 +1210,7 @@ export const translations = {
       },
       procurement: {
         title: "ಖರೀದಿ ಮತ್ತು ಆಮದು ಅನುಸರಣೆ (Procurement & Import Compliance)",
-        desc: "ನಿಮ್ಮ ಜಾಗತಿಕ ಖರೀದಿ ಮತ್ತು ಆಮದು ಕಾರ್ಯಾಚರಣೆಯ ತಂಡ. Byalance ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ವಿತರಕರಲ್ಲ — ಸಂಪೂರ್ಣ ಆಮದು ಪ್ರಕ್ರಿಯೆಯನ್ನು ನಿರ್ವಹಿಸುವಾಗ ಪ್ರಪಂಚದಾದ್ಯಂತ ಉತ್ಪನ್ನಗಳನ್ನು ಖರೀದಿಸಲು ಭಾರತೀಯ ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳು, ಆರ್‌ಎಂಡಿ ಲ್ಯಾಬ್‌ಗಳು ಮತ್ತು ಸಣ್ಣ ಉದ್ಯಮಗಳಿಗೆ ಸಹಾಯ ಮಾಡುವ ಕಾರ್ಯಾಚರಣೆಯ ಸಂಸ್ಥೆಯಾಗಿದೆ.",
+        desc: "Byalance ತನ್ನದೇ ಆದ ವ್ಯಾಪಾರ ಸಂಸ್ಥೆಯ ಮೂಲಕ ಭಾರತದ ಹೊರಗಿನಿಂದ ಉತ್ಪನ್ನಗಳನ್ನು ಖರೀದಿಸಿ ಆಮದು ಮಾಡಿಕೊಳ್ಳುತ್ತದೆ, ಕಸ್ಟಮ್ಸ್ ಪ್ರಕ್ರಿಯೆಯನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ ಮತ್ತು ಪಾರದರ್ಶಕ ಶುಲ್ಕದೊಂದಿಗೆ ಭಾರತೀಯ ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳು, ಆರ್‌ಎಂಡಿ ಲ್ಯಾಬ್‌ಗಳು ಮತ್ತು ಸಣ್ಣ ವ್ಯವಹಾರಗಳಿಗೆ ತಲುಪಿಸುತ್ತದೆ.",
         ctaDesc: "ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಉತ್ಪನ್ನದ ಲಿಂಕ್ ಅಥವಾ BOM ಅನ್ನು ಹಂಚಿಕೊಳ್ಳಿ. ನಾವು ನಿಮಗೆ INR ನಲ್ಲಿ ಸಂಪೂರ್ಣ ಲ್ಯಾಂಡೆಡ್ ವೆಚ್ಚದ ಕೋಟ್ ಕಳುಹಿಸುತ್ತೇವೆ.",
         features: [
           "ಜಾಗತಿಕ ಪೂರೈಕೆದಾರರ ಮೂಲ ಮತ್ತು RFQ ನಿರ್ವಹಣೆ",
@@ -1331,7 +1232,7 @@ export const translations = {
           "ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ತಯಾರಕರು ಮತ್ತು ಅಸೆಂಬ್ಲರ್‌ಗಳು",
           "ಔದ್ಯೋಗಿಕ ಆಟೊಮೇಷನ್ ಕಂಪನಿಗಳು",
           "ವಿಶ್ವವಿದ್ಯಾನಿಲಯಗಳು ಮತ್ತು ಎಂಜಿನಿಯರಿಂಗ್ ತಂಡಗಳು",
-          "ಸಣ್ಣ ಮತ್ತು ಮಧ್ಯಮ ಉದ್ಯಮಗಳು (MSMEs)"
+          "ಸಣ್ಣ ಮತ್ತು ಮಧ್ಯಮ ವ್ಯವಹಾರಗಳು (MSMEs)"
         ]
       }
     }
@@ -1341,39 +1242,34 @@ export const translations = {
       home: 'హోమ్',
       about: 'మా గురించి',
       services: 'సేవలు',
-      pricing: 'ధరలు',
       contact: 'సంప్రదించండి',
     },
     hero: {
       subtitle: 'సమ్మతిని సరళీకృతం చేయడం, వృద్ధిని పెంచడం.',
-      description: 'ఆధునిక స్టార్టప్‌లు మరియు గ్లోబల్ ఎంటర్‌ప్రైజెస్‌ల కోసం ఎండ్-టు-ఎండ్ ప్రొక్యూర్మెంట్, అకౌంటింగ్, టాక్స్, పేరోల్ మరియు EOR సమ్మతి.',
+      description: 'అకౌంటింగ్, ట్యాక్స్, పేరోల్ మరియు EOR సమ్మతి మద్దతుతో ఎండ్-టు-ఎండ్ గ్లోబల్ ప్రొక్యూర్మెంట్ & దిగుమతి సమ్మతి.',
       bookConsultation: 'ఉచిత సంప్రదింపు బుక్ చేయండి',
       whatsappNow: 'వాట్సాప్ చేయండి',
     },
-    sections: {
-      pricing: 'సాధారణ, పారదర్శక ధరలు',
-      pricingSubtitle: 'మీ వ్యాపార అవసరాలకు సరిపోయే ప్లాన్‌ను ఎంచుకోండి. సరళమైనది, స్పష్టమైనది మరియు సమర్థవంతమైనది.',
-    },
     about: {
-      badge: 'కార్పొరేట్ ఎక్సలెన్స్',
+      badge: 'ఆపరేషనల్ ఎక్సలెన్స్',
       title: 'Byalance ప్రమాణం',
-      p1: 'Byalance అనేది భారతదేశపు తదుపరి గ్లోబల్ వృద్ధి తరంగాలను నడిపించే వ్యవస్థాపకులు, స్టార్టప్‌లు మరియు ఎంటర్‌ప్రైజెస్ కోసం నిర్మించబడిన ఆధునిక కంప్లైయన్స్, గ్లోబల్ ప్రోక్యూర్మెంట్ మరియు అకౌంటింగ్ ఎగ్జిక్యూటివ్.',
-      p2: 'మేము సంక్లిష్టమైన నియంత్రణ నిబంధనలు మరియు వేగవంతమైన ఆపరేషన్ల మధ్య అంతరాన్ని తొలగిస్తాము. గ్లోబల్ హార్డ్‌వేర్ ప్రోక్యూర్మెంట్ & దిగుమతి కంప్లైయన్స్ నుండి బుక్ కీపింగ్, జీఎస్టీ, టీడీఎస్, పేరోల్ మరియు ఎంప్లాయర్ ఆఫ్ రికార్డ్ (EOR India) వరకు — Byalance పూర్తి కార్యాచరణ ఖచ్చితత్వాన్ని అందిస్తుంది.',
+      p1: 'Byalance అనేది భారతదేశపు నూతన ఆవిష్కరణలను నడిపించే హార్డ్‌వేర్ స్టార్టప్‌లు, R&D ల్యాబ్‌లు, తయారీదారులు మరియు అభివృద్ధి చెందుతున్న వ్యాపారాల కోసం నిర్మించబడిన ఆధునిక గ్లోబల్ ప్రోక్యూర్మెంట్, దిగుమతి సమ్మతి మరియు ఆపరేషన్స్ భాగస్వామి.',
+      p2: 'మేము సంక్లిష్టమైన నియంత్రణ నిబంధనలు మరియు వేగవంతమైన ఆపరేషన్ల మధ్య అంతరాన్ని తొలగిస్తాము. గ్లోబల్ హార్డ్‌వేర్ ప్రోక్యూర్మెంట్ & దిగుమతి కంప్లైయన్స్ నుండి సహాయక బుక్ కీపింగ్, జీఎస్టీ, టీడీఎస్, పేరోల్ మరియు ఎంప్లాయర్ ఆఫ్ రికార్డ్ (EOR India) వరకు, Byalance పూర్తి కార్యాచరణ ఖచ్చితత్వాన్ని అందిస్తుంది.',
       missionBadge: 'మా మిషన్',
       missionTitle: 'వృద్ధి మరియు కంప్లైన్స్‌ను అనుసంధానించడం',
       missionText: '"భారతదేశంలో మరియు ప్రపంచవ్యాప్తంగా ప్రతి వ్యాపారానికి కంప్లైన్స్‌ను సరళీకృతం చేయడం మరియు వృద్ధికి శక్తినివ్వడం."',
       stats: {
         trusted: 'నమ్మకమైన భాగస్వామి',
-        trustedText: 'పారదర్శకత మరియు సంపూర్ణ నియంత్రణ కంప్లైయన్స్ ఆధారంగా మా క్లయింట్లతో దీర్ఘకాలిక భాగస్వామ్యాలను నిర్మించడం.',
+        trustedText: 'పారదర్శకత మరియు సంపూర్ణ నియంత్రణ కంప్లైన్స్ ఆధారంగా మా క్లయింట్లతో దీర్ఘకాలిక భాగస్వామ్యాలను నిర్మించడం.',
         growth: 'వృద్ధి కేంద్రిత',
-        growthText: 'ప్రారంభ ప్రోటోటైప్ నుండి బహుళ-రాష్ట్ర ఎంటర్‌ప్రైజెస్ వరకు ప్రతి దశలోనూ వ్యాపారాలకు మద్దతు ఇవ్వడం.',
+        growthText: 'మొదటి హార్డ్‌వేర్ ప్రోటోటైప్ సోర్సింగ్ నుండి బహుళ-రాష్ట్ర వాణిజ్య కార్యకలాపాల వరకు ప్రతి దశలోనూ వ్యాపారాలకు మద్దతు ఇవ్వడం.',
         timely: 'సమయానుకూల నిర్వహణ',
         timelyText: 'ఎలాంటి ఆపరేషనల్ అంతరాయాలు లేకుండా కస్టమ్స్ క్లియరెన్స్‌లు మరియు అన్ని రకాల నిబంధనల గడువులను పూర్తి చేయడం.',
       }
     },
     services: {
       title: 'మా సేవలు',
-      description: 'మీ వ్యాపారం కోసం ప్రత్యేకంగా రూపొందించబడిన పూర్తి అకౌంటింగ్ పరిష్కారాలు',
+      description: 'ప్రధానంగా గ్లోబల్ ప్రోక్యూర్మెంట్ & దిగుమతి సమ్మతి, జీఎస్టీ, అకౌంటింగ్, ట్యాక్స్, పేరోల్ మరియు EOR సేవల మద్దతుతో',
       items: [
         { 
           title: 'కొనుగోలు & దిగుమతి నిబంధనల పాటింపు (Procurement & Import Compliance)', 
@@ -1461,55 +1357,24 @@ export const translations = {
           ]
         }
       ],
-      ctaTitle: 'కస్టమ్ కంప్లైయన్స్ & ఫ్రేమ్‌వర్క్స్',
-      ctaText: 'మీ నిర్దిష్ట వ్యాపార అవసరాల కోసం రూపొందించిన కస్టమ్ అకౌంటింగ్, పేరోల్ లేదా కంప్లైయన్స్ ఫ్రేమ్‌వర్క్ అవసరమా? తగిన ఎంటర్‌ప్రైజ్ సొల్యూషన్స్ కోసం నేరుగా మమ్మల్ని సంప్రదించండి.',
+      ctaTitle: 'కస్టమ్ ప్రొక్యూర్మెంట్ & సమ్మతి వర్క్‌ఫ్లోలు',
+      ctaText: 'మీ నిర్దిష్ట వ్యాపార అవసరాల కోసం రూపొందించిన గ్లోబల్ సోర్సింగ్, దిగుమతి క్లియరెన్స్ లేదా సహాయక అకౌంటింగ్ మరియు సమ్మతి ఫ్రేమ్‌వర్క్ అవసరమా? ప్రత్యేక వ్యాపార పరిష్కారాల కోసం నేరుగా మమ్మల్ని సంప్రదించండి.',
       ctaButton: 'నేరుగా సంప్రదించండి',
     },
     features: {
       title: 'BYALANCE ను ఎందుకు ఎంచుకోవాలి?',
-      description: 'భారతదేశవ్యాప్తంగా అభివృద్ధి చెందుతున్న వ్యాపారాలకు అనుగుణంగా వృత్తిపరమైన అకౌంటింగ్ సేవలు.',
+      description: 'భారతదేశవ్యాప్తంగా ఉన్న స్టార్టప్‌లు, ల్యాబ్‌లు మరియు అభివృద్ధి చెందుతున్న వ్యాపారాల కోసం ప్రత్యేకంగా రూపొందించిన గ్లోబల్ ప్రొక్యూర్మెంట్, కస్టమ్స్ క్లియరెన్స్ మరియు GST డెలివరీ సేవలు.',
       items: [
-        { title: 'పారదర్శక ధరలు', text: 'దాచిన ఖర్చులు లేకుండా స్పష్టమైన, ముందస్తు ధరలు. మీరు దేనికి చెల్లిస్తున్నారో ఖచ్చితంగా తెలుసుకోండి.' },
+        { title: 'పారదర్శక ధరలు', text: 'దాచిన కస్టమ్స్ సుంకాలు లేదా ఫారెక్స్ ఛార్జీలు లేకుండా స్పష్టమైన, ముందస్తు INR ల్యాండెడ్ ధర కోట్‌లు.' },
         { title: 'స్థానిక భాషా మద్దతు', text: 'మీకు నచ్చిన భాషలో సంభాషించండి. మేము స్థానిక వ్యాపార అవసరాలను అర్థం చేసుకుంటాము.' },
-        { title: 'సంపూర్ణ నిబంధనల పాలన', text: 'నమోదు నుండి దాఖలు మరియు అంతకు మించి సంపూర్ణ నిబంధనల నిర్వహణ.' },
-        { title: 'చిన్న వ్యాపారాలకు అనుకూలం', text: 'అతి చిన్న వ్యాపారాలకు కూడా సేవలు అందుబాటులో ఉన్నాయి. నమ్మకంగా వృద్ధి చెందండి.' }
+        { title: 'సంపూర్ణ నిబంధనల పాలన', text: 'సప్లయర్ సోర్సింగ్ మరియు బిల్ ఆఫ్ ఎంట్రీ నుండి GST టాక్స్ ఇన్వాయిస్ వరకు సంపూర్ణ దిగుమతి మరియు చట్టబద్ధమైన నిర్వహణ.' },
+        { title: 'స్టార్టప్ & MSME అనుకూలం', text: 'ఒక్క R&D ప్రోటోటైప్ నుండి నిరంతర వాణిజ్య షిప్‌మెంట్‌ల వరకు సౌకర్యవంతమైన కొనుగోలు సేవలు. నమ్మకంగా వృద్ధి చెందండి.' }
       ]
-    },
-    pricing: {
-      title: 'పారదర్శక ధరలు',
-      description: 'మీ వ్యాపార అవసరాలకు సరిపోయే ప్లాన్‌ను ఎంచుకోండి. సరళమైనది, స్పష్టమైనది మరియు సమర్థవంతమైనది.',
-      starter: 'స్టార్టర్ ప్లాన్',
-      starterPrice: '₹1,999 – ₹6,999',
-      perMonth: '/నెల',
-      starterFeatures: ['జీఎస్టీ రిటర్న్స్', 'బేసిక్ బుక్ కీపింగ్', 'సేల్స్ & పర్చేజ్ ఎంట్రీలు', 'నెలవారీ ఆర్థిక నివేదికలు'],
-      recommended: 'సిఫార్సు చేయబడింది',
-      growth: 'గ్రోత్ ప్లాన్',
-      growthPrice: '₹7,499 – ₹14,999',
-      growthFeatures: ['జీఎస్టీ రిటర్న్స్ & కంప్లైయన్స్', 'టీడీఎస్ రిటర్న్స్ & ఫైలింగ్', 'పూర్తి అకౌంటింగ్ & బుక్ కీపింగ్', 'బ్యాంక్ రికన్సిలియేషన్', 'ఆర్థిక నివేదికలు (P&L, బ్యాలెన్స్ షీట్)'],
-      pro: 'ప్రో ప్లాన్',
-      proPrice: '₹15,499 – ₹20,000+',
-      proFeatures: ['జీఎస్టీ & టీడీఎస్ పూర్తి నిర్వహణ', 'పేరోల్ ప్రాసెసింగ్', 'పూర్తి అకౌంటింగ్ సేవలు', 'అడ్వాన్స్‌డ్ ఆర్థిక నివేదికలు', 'ప్రాధాన్యత మద్దతు'],
-      notIdeal: 'సరైన ధర కాదా?',
-      notIdealDesc: 'కస్టమ్ పరిష్కారం కావాలా? మీ నిర్దిష్ట అవసరాలను చర్చిద్దాం.',
-      plans: [
-        { name: 'స్టార్టర్ ప్లాన్', price: '₹1,999 – ₹6,999', period: '/నెల', features: ['జీఎస్టీ రిటర్న్స్', 'బేసిక్ బుక్ కీపింగ్', 'సేల్స్ & పర్చేజ్ ఎంట్రీలు', 'నెలవారీ ఆర్థిక నివేదికలు'] },
-        { name: 'గ్రోత్ ప్లాన్', price: '₹7,499 – ₹14,999', period: '/నెల', features: ['జీఎస్టీ రిటర్న్స్ & కంప్లైయన్స్', 'టీడీఎస్ రిటర్న్స్ & ఫైలింగ్', 'పూర్తి అకౌంటింగ్ & బుక్ కీపింగ్', 'బ్యాంక్ రికన్సిలియేషన్', 'ఆర్థిక నివేదికలు (P&L, బ్యాలెన్స్ షీట్)'] },
-        { name: 'ప్రో ప్లాన్', price: '₹15,499 – ₹20,000+', period: '/నెల', features: ['జీఎస్టీ & టీడీఎస్ పూర్తి నిర్వహణ', 'పేరోల్ ప్రాసెసింగ్', 'పూర్తి అకౌంటింగ్ సేవలు', 'అడ్వాన్స్‌డ్ ఆర్థిక నివేదికలు', 'ప్రాధాన్యత మద్దతు'] }
-      ],
-      button: 'ప్లాన్‌ను ఎంచుకోండి',
-      customButton: 'సంప్రదించండి',
-    },
-    cta: {
-      choosePlan: 'ఎంచుకోండి',
-      chooseStarter: 'స్టార్టర్ ఎంచుకోండి',
-      chooseGrowth: 'గ్రోత్ ఎంచుకోండి',
-      choosePro: 'ప్రో ఎంచుకోండి',
-      contactCustom: 'కస్టమ్ ధర కోసం సంప్రదించండి',
     },
     contact: {
       badge: 'నిపుణుల సంప్రదింపులు',
-      title: 'మీ ఆర్థిక కంప్లైన్స్‌ను బలోపేతం చేయడానికి మీరు సిద్ధంగా ఉన్నారా?',
-      description: 'ఈరోజే మా సీనియర్ అకౌంటెంట్లతో మాట్లాడండి. మా నియంత్రణ మరియు వ్యాపార వృద్ధికి స్పష్టమైన మార్గాలను అందిస్తాము.',
+      title: 'మీ గ్లోబల్ ప్రోక్యూర్మెంట్ & సమ్మతిని సులభతరం చేయడానికి మీరు సిద్ధంగా ఉన్నారా?',
+      description: 'ఈరోజే మా ప్రోక్యూర్మెంట్ మరియు సమ్మతి నిపుణులతో మాట్లాడండి. స్పష్టమైన ల్యాండెడ్ ధరలు మరియు సులభమైన నిర్వహణ కోసం మీ BOM లేదా విచారణను పంపండి.',
       phone: 'మాకు కాల్ చేయండి',
       email: 'మాకు ఇమెయిల్ చేయండి',
       location: 'మమ్మల్ని సందర్శించండి',
@@ -1518,9 +1383,12 @@ export const translations = {
       emailLabel: 'ఇమెయిల్ చిరునామా',
       message: 'మీ సందేశం',
       send: 'సంప్రదించండి',
+      dpdpConsentBefore: 'DPDP Act, 2023 ప్రకారం, ',
+      dpdpPrivacyLink: 'గోప్యతా విధానం',
+      dpdpConsentAfter: ' అనుసరించి ఈ విచారణ కోసం Byalance నా డేటాను ప్రాసెస్ చేయడానికి నేను సమ్మతిస్తున్నాను.',
     },
     footer: {
-      about: 'ఆధునిక స్టార్టప్‌లు మరియు గ్లోబల్ ఎంటర్‌ప్రైజెస్‌ల కోసం ఎండ్-టు-ఎండ్ ప్రొక్యూర్మెంట్, అకౌంటింగ్, టాక్స్, పేరోల్ మరియు EOR సమ్మతి.',
+      about: 'అకౌంటింగ్, ట్యాక్స్, పేరోల్ మరియు EOR సమ్మతి మద్దతుతో ఎండ్-టు-ఎండ్ గ్లోబల్ ప్రొక్యూర్మెంట్ & దిగుమతి సమ్మతి.',
       resources: 'వనరులు',
       expertise: 'ముఖ్య నైపుణ్యం',
       headquarters: 'ప్రధాన కార్యాలయం',
@@ -1533,7 +1401,7 @@ export const translations = {
       learnMore: 'మరింత తెలుసుకోండి',
       businessHours: 'పని వేళలు',
       instantResponse: 'తక్షణ స్పందన',
-      whatsappDesk: 'మా వాట్సాప్ డెస్క్ సర్టిఫైడ్ అకౌంటెంట్లచే నిర్వహించబడుతుంది.',
+      whatsappDesk: 'త్వరిత ల్యాండెడ్ కోట్‌లు మరియు మార్గదర్శకత్వం కోసం మా వాట్సాప్ డెస్క్ ప్రోక్యూర్మెంట్ మరియు సమ్మతి నిపుణులచే నిర్వహించబడుతుంది.',
       messageNow: 'ఇప్పుడే సందేశం పంపండి',
       enterName: 'మీ పేరు నమోదు చేయండి',
       mobileNumber: 'మొబైల్ సంఖ్య',
@@ -1551,7 +1419,7 @@ export const translations = {
         'సేవా ప్రదాత',
         'ఇతర'
       ],
-      accountingNeeds: 'మీ అవసరాల గురించి మాకు తెలియజేయండి...',
+      accountingNeeds: 'మీ ప్రొడక్ట్ లింక్, BOM లేదా అవసరాల గురించి తెలియజేయండి...',
       gstinPending: 'GSTIN: పెండింగ్‌లో ఉంది',
       whatsIncluded: "ఏమి చేర్చబడింది",
       getStartedToday: 'ఈరోజే ప్రారంభించండి',
@@ -1569,13 +1437,13 @@ export const translations = {
         { t: 'వ్యూహాత్మక సలహా', d: 'సీనియర్ టాక్స్ అడ్వైజర్లకు ప్రత్యక్ష ప్రాప్తి.' },
       ],
       ctaTitle: 'ఆన్‌బోర్డింగ్ ప్రారంభించండి',
-      ctaText: 'తమ ఆర్థిక సమగ్రత కోసం Byalance ను నమ్ముతున్న 200+ వ్యాపారాలలో చేరండి.',
+      ctaText: 'తమ కార్యకలాపాలు మరియు సమ్మతి కోసం Byalance ను నమ్ముతున్న 200+ వ్యాపారాలలో చేరండి.',
       ctaButton: 'వాట్సాప్ ద్వారా సంప్రదించండి',
     },
     serviceDetail: {
       accounting: {
         title: "అకౌంటింగ్ & బుక్ కీపింగ్",
-        desc: "ఖచ్చితమైన మరియు సమయానుకూలమైన అకౌంటింగ్ రికార్డులు ప్రతి ఆరోగ్యకరమైన వ్యాపారానికి పునాది. మేము మీ పూర్తి అకౌంటింగ్ జీవితచక్రాన్ని నిర్వహిస్తాము — రోజువారీ ఎంట్రీల నుండి సంవత్సరం ముగింపు వరకు — తద్వారా మీరు ఎల్లప్పుడూ స్పష్టమైన ఆర్థిక చిత్రాన్ని కలిగి ఉంటారు.",
+        desc: "ఖచ్చితమైన మరియు సమయానుకూలమైన అకౌంటింగ్ రికార్డులు ప్రతి ఆరోగ్యకరమైన వ్యాపారానికి పునాది. మేము మీ పూర్తి అకౌంటింగ్ జీవితచక్రాన్ని, రోజువారీ ఎంట్రీల నుండి సంవత్సరం ముగింపు వరకు నిర్వహిస్తాము, తద్వారా మీరు ఎల్లప్పుడూ స్పష్టమైన ఆర్థిక చిత్రాన్ని కలిగి ఉంటారు.",
         features: [
           "సేల్స్, పర్చేజ్ & ఎక్స్‌పెన్స్ ఎంట్రీలు",
           "బ్యాంక్ రికన్సిలియేషన్ (నెలవారీ)",
@@ -1588,7 +1456,7 @@ export const translations = {
           "మంత్-ఎండ్ & ఇయర్-ఎండ్ క్లోజింగ్ సపోర్ట్",
         ],
         whyTitle: "అకౌంటింగ్ ఎందుకు ముఖ్యం?",
-        whyDesc: "ఖచ్చితమైన బుక్ కీపింగ్ లేకపోతే, మీ వ్యాపార పరిస్థితిపై మీకు స్పష్టత ఉండదు. ఆలస్యమైన లేదా తప్పు అకౌంట్స్ వల్ల పన్ను తగ్గింపులు కోల్పోవడం, తప్పుడు జీఎస్టీ ఫైలింగ్ మరియు నగదు ప్రవాహం (cash flow) పై స్పష్టత లేకపోవడానికి దారితీస్తుంది. Byalance మీ రికార్డులను ప్రతి నెలా క్రమపద్ధతిలో ఉంచుతుంది.\n\nమేము Tally, Zoho Books, QuickBooks మరియు Excel తో పనిచేస్తాము — మీ టీమ్ ఇప్పటికే వాడుతున్న వాటితోనే మేము కలిసి పనిచేస్తాము.",
+        whyDesc: "ఖచ్చితమైన బుక్ కీపింగ్ లేకపోతే, మీ వ్యాపార పరిస్థితిపై మీకు స్పష్టత ఉండదు. ఆలస్యమైన లేదా తప్పు అకౌంట్స్ వల్ల పన్ను తగ్గింపులు కోల్పోవడం, తప్పుడు జీఎస్టీ ఫైలింగ్ మరియు నగదు ప్రవాహం (cash flow) పై స్పష్టత లేకపోవడానికి దారితీస్తుంది. Byalance మీ రికార్డులను ప్రతి నెలా క్రమపద్ధతిలో ఉంచుతుంది.\n\nమేము Tally, Zoho Books, QuickBooks మరియు Excel తో పనిచేస్తాము, మీ టీమ్ ఇప్పటికే వాడుతున్న వాటితోనే కలిసి పనిచేస్తాము.",
         whoTitle: "ఇది ఎవరి కోసం?",
         whoItems: [
           "రిటైల్ మరియు ట్రేడింగ్ వ్యాపారాలు",
@@ -1624,7 +1492,7 @@ export const translations = {
       },
       itr: {
         title: "ఐటీఆర్ సేవలు",
-        desc: "మీ ఆదాయపు పన్ను రిటర్న్ (ITR) ను సమయానికి మరియు ఖచ్చితంగా ఫైల్ చేయడం కేవలం చట్టపరమైన అవసరం మాత్రమే కాదు — ఇది రుణాలు, వీసాలు మరియు ప్రభుత్వ టెండర్లకు దారి తీస్తుంది. డాక్యుమెంట్ల సేకరణ నుండి నోటీసుల సమాధానాల వరకు మేము ప్రతిదీ నిర్వహిస్తాము.",
+        desc: "మీ ఆదాయపు పన్ను రిటర్న్ (ITR) ను సమయానికి మరియు ఖచ్చితంగా ఫైల్ చేయడం కేవలం చట్టపరమైన అవసరం మాత్రమే కాదు; ఇది రుణాలు, వీసాలు మరియు ప్రభుత్వ టెండర్లకు దారి తీస్తుంది. డాక్యుమెంట్ల సేకరణ నుండి నోటీసుల సమాధానాల వరకు మేము ప్రతిదీ నిర్వహిస్తాము.",
         features: [
           "వర్తించే పరిశీలన (తప్పనిసరి వర్సెస్ స్వచ్ఛంద ఫైలింగ్)",
           "పాన్–ఆధార్ లింకింగ్ వెరిఫికేషన్",
@@ -1688,7 +1556,7 @@ export const translations = {
           "పూర్తి & తుది సెటిల్‌మెంట్ ప్రాసెసింగ్",
         ],
         whyTitle: "పేరోల్‌ను మాకు ఎందుకు అప్పగించాలి?",
-        whyDesc: "పేరోల్ తప్పులు ఖరీదైనవి — పీఎఫ్ డిపాజిట్లు ఆలస్యమైతే 12% జరిమానా వడ్డీ పడుతుంది. Byalance ఖచ్చితత్వాన్ని నిర్ధారించడానికి మల్టీ-లేయర్ రివ్యూతో పేరోల్ ప్రాసెస్ చేస్తుంది.\n\nమేము ప్రతి సంవత్సరం జూన్ నాటికి మీ ఉద్యోగులందరికీ ఫారమ్ 16ను కూడా అందిస్తాము.",
+        whyDesc: "పేరోల్ తప్పులు ఖరీదైనవి, ఎందుకంటే పీఎఫ్ డిపాజిట్లు ఆలస్యమైతే 12% జరిమానా వడ్డీ పడుతుంది. Byalance ఖచ్చితత్వాన్ని నిర్ధారించడానికి మల్టీ-లేయర్ రివ్యూతో పేరోల్ ప్రాసెస్ చేస్తుంది.\n\nమేము ప్రతి సంవత్సరం జూన్ నాటికి మీ ఉద్యోగులందరికీ ఫారమ్ 16ను కూడా అందిస్తాము.",
         whoTitle: "ఇది ఎవరి కోసం?",
         whoItems: [
           "మొదటి సారి ఉద్యోగులను నియమించుకునే స్టార్టప్‌లు",
@@ -1722,7 +1590,7 @@ export const translations = {
       },
       procurement: {
         title: "ప్రొక్యూర్మెంట్ & దిగుమతి సమ్మతి (Procurement & Import Compliance)",
-        desc: "మీ గ్లోబల్ ప్రొక్యూర్మెంట్ మరియు దిగుమతి బృందం. Byalance ఎలక్ట్రానిక్స్ డిస్ట్రిబ్యూటర్ కాదు — పూర్తి దిగుమతి ప్రక్రియను నిర్వహిస్తూ ప్రపంచంలో ఎక్కడి నుంచైనా ఉత్పత్తులను కొనుగోలు చేయడంలో భారతీయ స్టార్టప్‌లు, R&D ల్యాబ్‌లు మరియు చిన్న పరిశ్రమలకు సహాయపడే కార్యాచరణ సంస్థ.",
+        desc: "Byalance తన స్వంత వ్యాపార సంస్థ ద్వారా భారతదేశం వెలుపల నుండి ఉత్పత్తులను కొనుగోలు చేసి దిగుమతి చేసుకుంటుంది, కస్టమ్స్ క్లియరెన్స్ పూర్తి చేసి, పారదర్శక ఫీజుతో భారతీయ స్టార్టప్‌లు, R&D ల్యాబ్‌లు మరియు చిన్న పరిశ్రమలకు డెలివరీ చేస్తుంది.",
         ctaDesc: "వాట్సాప్‌లో మీ ప్రొడక్ట్ లింక్ లేదా BOM ను షేర్ చేయండి. మేము మీకు INR లో సంపూర్ణ కోట్ పంపుతాము.",
         features: [
           "గ్లోబల్ సప్లయర్ సోర్సింగ్ & RFQ నిర్వహణ",
@@ -1754,24 +1622,19 @@ export const translations = {
       home: 'होम',
       about: 'आमच्याबद्दल',
       services: 'सेवा',
-      pricing: 'दर',
       contact: 'संपर्क',
     },
     hero: {
       subtitle: 'अनुपालन सुलभ करणे, विकासाला चालना देणे.',
-      description: 'आधुनिक स्टार्टअप्लस आणि जागतिक उद्योगांसाठी एंड-टू-एंड प्रोक्युअरमेंट, अकाउंटिंग, टॅक्स, पेरोल आणि EOR अनुपालन।',
+      description: 'अकाउंटिंग, टॅक्स, पेरोल आणि EOR अनुपालनाच्या पाठबळासह एंड-टू-एंड ग्लोबल प्रोक्युअरमेंट आणि इम्पोर्ट अनुपालन.',
       bookConsultation: 'मोफत सल्ला घ्या',
       whatsappNow: 'व्हॉट्सॲप करा',
     },
-    sections: {
-      pricing: 'सोपे, पारदर्शक दर',
-      pricingSubtitle: 'तुमच्या व्यवसायाच्या गरजा पूर्ण करणारी योजना निवडा. साधी, स्पष्ट आणि प्रभावी.',
-    },
     about: {
-      badge: 'कॉर्पोरेट एक्सलन्स',
+      badge: 'परिचालन उत्कृष्टता',
       title: 'Byalance मानक',
-      p1: 'Byalance ही एक आधुनिक अनुपालन, जागतिक खरेदी (Procurement) आणि लेखांकन एक्झिक्युटिव्ह संस्था आहे, जी भारताच्या जागतिक विकासाला गती देणाऱ्या उद्योजक, स्टार्टअप्स आणि उद्योगांसाठी तयार केली आहे.',
-      p2: 'आम्ही गुंतागुंतीचे नियम आणि जलद व्यवसाय अंमलबजावणी यातील दरी सांधतो. जागतिक हार्डवेअर खरेदी व आयात अनुपालनापासून ते बुककीपिंग, जीएसटी, टीडीएस, पेरोल आणि एम्प्लॉयर ऑफ रेकॉर्ड (EOR India) पर्यंत — Byalance पूर्ण अचूकता प्रदान करते.',
+      p1: 'Byalance ही एक आधुनिक ग्लोबल प्रोक्युअरमेंट, आयात अनुपालन आणि बिझनेस ऑपरेशन्स भागीदार संस्था आहे, जी भारताच्या प्रगतीला गती देणाऱ्या हार्डवेअर स्टार्टअप्स, R&D लॅब्स, उत्पादक आणि वाढत्या व्यवसायांसाठी तयार केली आहे.',
+      p2: 'आम्ही गुंतागुंतीचे नियम आणि जलद व्यवसाय अंमलबजावणी यातील दरी सांधतो. जागतिक हार्डवेअर खरेदी व आयात अनुपालनापासून ते पूरक बुककीपिंग, जीएसटी, टीडीएस, पेरोल आणि एम्प्लॉयर ऑफ रेकॉर्ड (EOR India) पर्यंत, Byalance पूर्ण अचूकता प्रदान करते.',
       missionBadge: 'आमचे ध्येय',
       missionTitle: 'विकास आणि कंप्लायन्स जोडणे',
       missionText: '"भारतात आणि जागतिक स्तरावर प्रत्येक उद्योगासाठी कंप्लायन्स सुलभ करणे आणि विकासाला गती देणे."',
@@ -1779,14 +1642,14 @@ export const translations = {
         trusted: 'विश्वसनीय भागीदार',
         trustedText: 'पारदर्शकता आणि पूर्ण वैधानिक अनुपालनावर आधारित आमच्या ग्राहकांशी दीर्घकालीन व्यावसायिक भागीदारी निर्माण करणे.',
         growth: 'विकास केंद्रित',
-        growthText: 'प्रारंभिक प्रोटोटाइपपासून ते बहु-राज्य उद्योगांपर्यंत, विकासाच्या प्रत्येक टप्प्यावर व्यवसायांना पाठबळ देणे.',
+        growthText: 'पहिल्या हार्डवेअर प्रोटोटाइप सोर्सिंगपासून ते बहु-राज्य व्यावसायिक कामकाजापर्यंत, विकासाच्या प्रत्येक टप्प्यावर व्यवसायांना पाठबळ देणे.',
         timely: 'वेळेवर अंमलबजावणी',
         timelyText: 'सर्व वैधानिक मुदती आणि कस्टम्स क्लिअरन्स वेळेत व सुरळीतपणे पूर्ण करणे.',
       }
     },
     services: {
       title: 'आमच्या सेवा',
-      description: 'तुमच्या व्यवसायासाठी विशेषतः तयार केलेले पूर्ण लेखांकन समाधान',
+      description: 'मुख्यत्वे ग्लोबल प्रोक्युअरमेंट आणि आयात अनुपालन, जीएसटी, अकाउंटिंग, टॅक्स, पेरोल आणि EOR सेवांच्या पाठबळासह',
       items: [
         { 
           title: 'खरेदी आणि आयात अनुपालन (Procurement & Import Compliance)', 
@@ -1875,54 +1738,24 @@ export const translations = {
           ]
         }
       ],
-      ctaTitle: 'कस्टम अनुपालन आणि फ्रेमवर्क',
-      ctaText: 'तुमच्या विशिष्ट व्यावसायिक गरजांसाठी डिझाइन केलेल्या कस्टम अकाउंटिंग, पेरोल किंवा अनुपालन फ्रेमवर्कची आवश्यकता आहे का? विशेष उद्यम उपायांसाठी थेट आमच्याशी संपर्क साधा.',
+      ctaTitle: 'कस्टम प्रोक्युअरमेंट आणि अनुपालन कार्यपद्धती',
+      ctaText: 'तुमच्या विशिष्ट व्यावसायिक गरजांसाठी डिझाइन केलेल्या कस्टम ग्लोबल सोर्सिंग, इम्पोर्ट क्लिअरन्स किंवा पूरक अकाउंटिंग व अनुपालन फ्रेमवर्कची आवश्यकता आहे का? विशेष व्यावसायिक उपायांसाठी थेट आमच्याशी संपर्क साधा.',
       ctaButton: 'थेट संपर्क साधा',
     },
     features: {
       title: 'BYALANCE का निवडावे?',
-      description: 'संपूर्ण भारतातील वाढत्या व्यवसायांसाठी व्यावसायिक लेखा सेवा.',
+      description: 'संपूर्ण भारतातील स्टार्टअप्स, लॅब्स आणि वाढत्या व्यवसायांसाठी खास डिझाइन केलेल्या ग्लोबल प्रोक्युअरमेंट, कस्टम्स क्लिअरन्स आणि GST डिलिव्हरी सेवा.',
       items: [
-        { title: 'पारदर्शक दर', text: 'कोणतेही छुपे खर्च नसलेले स्पष्ट दर. आपण कशासाठी पैसे देत आहात हे जाणून घ्या.' },
+        { title: 'पारदर्शक दर', text: 'कोणत्याही छुप्या कस्टम शुल्काशिवाय किंवा फॉरेक्स मार्कअपशिवाय स्पष्ट, आगाऊ INR लँडेड खर्च कोट.' },
         { title: 'स्थानिक भाषा समर्थन', text: 'आपल्या पसंतीच्या भाषेत संवाद साधा. आम्ही स्थानिक व्यवसायांच्या गरजा समजतो.' },
-        { title: 'एंड-टू-एंड अनुपालन', text: 'नोंदणीपासून फाइलिंगपर्यंत आणि त्यापलीकडे पूर्ण कंप्लायन्स व्यवस्थापन.' },
-        { title: 'सूक्ष्म व्यवसाय अनुकूल', text: 'लहान व्यवसायांसाठीही सेवा उपलब्ध. आत्मविश्वासाने वाढा.' }
+        { title: 'एंड-टू-एंड अनुपालन', text: 'पुरवठादार सोर्सिंग आणि बिल ऑफ एंट्रीपासून जीएसटी टॅक्स इनव्हॉइसपर्यंत पूर्ण आयात व वैधानिक व्यवस्थापन.' },
+        { title: 'स्टार्टअप आणि MSME अनुकूल', text: 'एकल R&D प्रोटोटाइपपासून नियमित व्यावसायिक शिपमेंटपर्यंत लवचिक सोर्सिंग. आत्मविश्वासाने वाढा.' }
       ]
-    },
-    pricing: {
-      title: 'पारदर्शक दर',
-      description: 'तुमच्या व्यवसायाच्या गरजा पूर्ण करणारी योजना निवडा. साधी, स्पष्ट आणि प्रभावी.',
-      starter: 'स्टार्टर प्लान',
-      starterPrice: '₹1,999 – ₹6,999',
-      perMonth: '/महिना',
-      starterFeatures: ['जीएसटी रिटर्न', 'बेसिक बुककीपिंग', 'विक्री आणि खरेदी प्रविष्ट्या', 'मासिक आर्थिक अहवाल'],
-      recommended: 'शिफारस केलेले',
-      growth: 'ग्रोथ प्लान',
-      growthPrice: '₹7,499 – ₹14,999',
-      growthFeatures: ['जीएसटी रिटर्न आणि अनुपालन', 'टीडीएस रिटर्न आणि फाइलिंग', 'पूर्ण अकाउंटिंग आणि बुककीपिंग', 'बँक समाधान', 'आर्थिक अहवाल (P&L, बॅलेन्स शीट)'],
-      pro: 'प्रो प्लान',
-      proPrice: '₹15,499 – ₹20,000+',
-      proFeatures: ['जीएसटी आणि टीडीएस पूर्ण व्यवस्थापन', 'पेरोल प्रक्रिया', 'पूर्ण अकाउंटिंग सेवा', 'प्रगत आर्थिक अहवाल', 'प्राधान्य समर्थन'],
-      plans: [
-        { name: 'स्टार्टर प्लान', price: '₹1,999 – ₹6,999', period: '/महिना', features: ['जीएसटी रिटर्न', 'बेसिक बुककीपिंग', 'विक्री आणि खरेदी प्रविष्ट्या', 'मासिक आर्थिक अहवाल'] },
-        { name: 'ग्रोथ प्लान', price: '₹7,499 – ₹14,999', period: '/महिना', features: ['जीएसटी रिटर्न आणि अनुपालन', 'टीडीएस रिटर्न आणि फाइलिंग', 'पूर्ण अकाउंटिंग आणि बुककीपिंग', 'बँक समाधान', 'आर्थिक अहवाल (P&L, बॅलेन्स शीट)'] },
-        { name: 'प्रो प्लान', price: '₹15,499 – ₹20,000+', period: '/महिना', features: ['जीएसटी आणि टीडीएस पूर्ण व्यवस्थापन', 'पेरोल प्रक्रिया', 'पूर्ण अकाउंटिंग सेवा', 'प्रगत आर्थिक अहवाल', 'प्राधान्य समर्थन'] }
-      ],
-      button: 'योजना निवडा',
-      notIdeal: 'आदर्श मूल्य निर्धारण नाही?',
-      notIdealDesc: "सानुकूल समाधान हवे आहे का? तुमच्या विशिष्ट गरजांवर चर्चा करूया.",
-    },
-    cta: {
-      choosePlan: 'निवडा',
-      chooseStarter: 'स्टार्टर निवडा',
-      chooseGrowth: 'ग्रोथ निवडा',
-      choosePro: 'प्रो निवडा',
-      contactCustom: 'सानुकूल दरासाठी संपर्क साधा',
     },
     contact: {
       badge: 'तज्ञ सल्ला',
-      title: 'तुमचा आर्थिक कंप्लायन्स मजबूत करण्यास तुम्ही तयार आहात का?',
-      description: 'आजच आमच्या वरिष्ठ लेखापालांशी बोला. आम्ही नियामक स्पष्टता आणि व्यवसायासाठी स्पष्ट मार्ग देतो.',
+      title: 'तुमची ग्लोबल प्रोक्युअरमेंट आणि अनुपालन प्रक्रिया सुलभ करण्यास तुम्ही तयार आहात का?',
+      description: 'आजच आमच्या प्रोक्युअरमेंट आणि अनुपालन तज्ञांशी बोला. स्पष्ट लँडेड खर्चासाठी आणि सुरळीत अंमलबजावणीसाठी तुमचे BOM किंवा चौकशी शेअर करा.',
       phone: 'आम्हाला कॉल करा',
       email: 'आम्हाला ईमेल करा',
       location: 'आम्हाला भेट द्या',
@@ -1931,9 +1764,12 @@ export const translations = {
       emailLabel: 'ईमेल पत्ता',
       message: 'तुमचा संदेश',
       send: 'संदेश पाठवा',
+      dpdpConsentBefore: 'DPDP Act, 2023 अंतर्गत, ',
+      dpdpPrivacyLink: 'गोपनीयता धोरण',
+      dpdpConsentAfter: 'नुसार या चौकशीसाठी Byalance ने माझा डेटा प्रक्रिया करण्यास मी संमती देत आहे.',
     },
     footer: {
-      about: 'आधुनिक स्टार्टअप्लस आणि जागतिक उद्योगांसाठी एंड-टू-एंड प्रोक्युअरमेंट, अकाउंटिंग, टॅक्स, पेरोल आणि EOR अनुपालन।',
+      about: 'अकाउंटिंग, टॅक्स, पेरोल आणि EOR अनुपालनाच्या पाठबळासह एंड-टू-एंड ग्लोबल प्रोक्युअरमेंट आणि इम्पोर्ट अनुपालन.',
       resources: 'संसाधन',
       expertise: 'मुख्य कौशल्य',
       headquarters: 'मुख्यालय',
@@ -1946,7 +1782,7 @@ export const translations = {
       learnMore: 'अधिक जाणून घ्या',
       businessHours: 'व्यवसाय वेळ',
       instantResponse: 'त्वरित प्रतिसाद',
-      whatsappDesk: 'आमचे व्हॉट्सॲप डेस्क प्रमाणित लेखापालांद्वारे चालवले जाते.',
+      whatsappDesk: 'त्वरित लँडेड कोट्स आणि मार्गदर्शनासाठी आमचे व्हॉट्सॲप डेस्क प्रोक्युअरमेंट आणि अनुपालन तज्ञांद्वारे चालवले जाते.',
       messageNow: 'आता संदेश पाठवा',
       enterName: 'तुमचे नाव प्रविष्ट करा',
       mobileNumber: 'मोबाईल नंबर',
@@ -1964,7 +1800,7 @@ export const translations = {
         'सेवा प्रदाता',
         'इतर'
       ],
-      accountingNeeds: 'तुमच्या गरजांबद्दल आम्हाला सांगा...',
+      accountingNeeds: 'तुमची उत्पादन लिंक, BOM किंवा गरजांबद्दल सांगा...',
       gstinPending: 'GSTIN: प्रलंबित',
       whatsIncluded: "काय समाविष्ट आहे",
       getStartedToday: 'आजच सुरुवात करा',
@@ -1982,13 +1818,13 @@ export const translations = {
         { t: 'धोरणात्मक सल्ला', d: 'वरिष्ठ टॅक्स सल्लागारांशी थेट संपर्क.' },
       ],
       ctaTitle: 'ऑनबोर्डिंग सुरू करा',
-      ctaText: 'त्या २००+ व्यवसायांमध्ये सामील व्हा जे त्यांच्या आर्थिक अखंडतेसाठी Byalance वर विश्वास ठेवतात.',
+      ctaText: 'त्या २००+ व्यवसायांमध्ये सामील व्हा जे त्यांच्या कामकाज आणि अनुपालनासाठी Byalance वर विश्वास ठेवतात.',
       ctaButton: 'व्हॉट्सॲपद्वारे संपर्क साधा',
     },
     serviceDetail: {
       accounting: {
         title: "लेखांकन आणि बुककीपिंग",
-        desc: "अचूक आणि वेळेवर केलेले लेखांकन प्रत्येक निरोगी व्यवसायाचा पाया आहे. आम्ही तुमच्या व्यवसायाचे संपूर्ण लेखांकन चक्र सांभाळतो — रोजच्या नोंदींपासून ते वर्षाच्या अखेरपर्यंत — जेणेकरून तुम्हाला नेहमीच व्यवसायाची स्पष्ट आर्थिक स्थिती समजेल.",
+        desc: "अचूक आणि वेळेवर केलेले लेखांकन प्रत्येक निरोगी व्यवसायाचा पाया आहे. आम्ही तुमच्या व्यवसायाचे संपूर्ण लेखांकन चक्र, रोजच्या नोंदींपासून ते वर्षाच्या अखेरपर्यंत सांभाळतो, जेणेकरून तुम्हाला नेहमीच व्यवसायाची स्पष्ट आर्थिक स्थिती समजेल.",
         features: [
           "विक्री, खरेदी आणि खर्चाच्या नोंदी",
           "बँक रिकॉन्सिलीएशन (मासिक)",
@@ -2001,7 +1837,7 @@ export const translations = {
           "महिना अखेर आणि वर्ष अखेर क्लोजिंग सपोर्ट",
         ],
         whyTitle: "हे महत्त्वाचे का आहे?",
-        whyDesc: "अचूक हिशोबाशिवाय तुम्ही व्यवसायाचे योग्य निर्णय घेऊ शकत नाही. विलंबित किंवा चुकीच्या खात्यांमुळे टॅक्स डिडक्शन सुटू शकतात, चुकीचे जीएसटी फायलिंग होऊ शकते आणि कॅश फ्लोचा अंदाज येत नाही. Byalance तुमचे रेकॉर्ड्स दरमहा अद्ययावत ठेवते.\n\nआम्ही Tally, Zoho Books, QuickBooks आणि Excel सह काम करतो — जे तुमच्या टीमला सोयीचे असेल.",
+        whyDesc: "अचूक हिशोबाशिवाय तुम्ही व्यवसायाचे योग्य निर्णय घेऊ शकत नाही. विलंबित किंवा चुकीच्या खात्यांमुळे टॅक्स डिडक्शन सुटू शकतात, चुकीचे जीएसटी फायलिंग होऊ शकते आणि कॅश फ्लोचा अंदाज येत नाही. Byalance तुमचे रेकॉर्ड्स दरमहा अद्ययावत ठेवते.\n\nआम्ही Tally, Zoho Books, QuickBooks आणि Excel सह काम करतो, जे तुमच्या टीमला सोयीचे असेल.",
         whoTitle: "हे कोणासाठी आहे?",
         whoItems: [
           "रिटेल आणि ट्रेडिंग व्यवसाय",
@@ -2101,7 +1937,7 @@ export const translations = {
           "पूर्ण आणि अंतिम (Full & Final) सेटलमेंट",
         ],
         whyTitle: "पेरोल आउटसोर्स का करावे?",
-        whyDesc: "पेरोल मधील चुका महागात पडू शकतात — PF उशिरा जमा केल्यास व्याज आणि दंड लागतो. Byalance अचूकता सुनिश्चित करण्यासाठी अनेक स्तरांवर तपासणी करते.\n\nआम्ही दरवर्षी जूनपर्यंत तुमच्या सर्व कर्मचाऱ्यांना फॉर्म 16 देखील उपलब्ध करून देतो.",
+        whyDesc: "पेरोल मधील चुका महागात पडू शकतात, कारण PF उशिरा जमा केल्यास व्याज आणि दंड लागतो. Byalance अचूकता सुनिश्चित करण्यासाठी अनेक स्तरांवर तपासणी करते.\n\nआम्ही दरवर्षी जूनपर्यंत तुमच्या सर्व कर्मचाऱ्यांना फॉर्म 16 देखील उपलब्ध करून देतो.",
         whoTitle: "हे कोणासाठी आहे?",
         whoItems: [
           "पहिले कर्मचारी कामावर घेणारे स्टार्टअप्स",
@@ -2135,7 +1971,7 @@ export const translations = {
       },
       procurement: {
         title: "खरेदी आणि आयात अनुपालन (Procurement & Import Compliance)",
-        desc: "तुमची आउटसोर्स केलेली जागतिक खरेदी आणि आयात टीम. Byalance इलेक्ट्रॉनिक्स वितरक नाही — आम्ही एक व्यवसाय ऑपरेशन्स कंपनी आहोत जी भारतीय स्टार्टअप्स, R&D लॅब्स आणि लघु उद्योगांना जगभरातून उत्पादने खरेदी करण्यात मदत करते.",
+        desc: "Byalance स्वतःच्या व्यवसायाद्वारे भारताबाहेरून उत्पादने खरेदी करून आयात करते, सीमा शुल्क प्रक्रिया हाताळते आणि पारदर्शक शुल्कासह भारतीय स्टार्टअप्स, R&D लॅब्स व लघु उद्योगांना डिलिव्हरी देते.",
         ctaDesc: "व्हॉट्सॲपवर तुमची उत्पादन लिंक किंवा BOM शेअर करा. आम्ही तुम्हाला INR मध्ये संपूर्ण कोटेशन पाठवू.",
         features: [
           "जागतिक पुरवठादार सोर्सिंग आणि RFQ व्यवस्थापन",
@@ -2167,24 +2003,19 @@ export const translations = {
       home: 'முகப்பு',
       about: 'எங்களைப் பற்றி',
       services: 'சேவைகள்',
-      pricing: 'விலை',
       contact: 'தொடர்பு',
     },
     hero: {
       subtitle: 'இணக்கத்தை எளிதாக்குவது, வளர்ச்சியைத் தூண்டுவது.',
-      description: 'நவீன ஸ்டார்ட்அப்கள் மற்றும் உலகளாவிய நிறுவனங்களுக்கான என்ட்-டு-என்ட் கொள்முதல், கணக்கியல், வரி, பேரோல் மற்றும் EOR இணக்கம்.',
+      description: 'கணக்கியல், வரி, பேரோல் மற்றும் EOR இணக்கத்தின் ஆதரவுடன் முழுமையான உலகளாவிய கொள்முதல் மற்றும் இறக்குமதி இணக்கம்.',
       bookConsultation: 'இலவச ஆலோசனை பெறவும்',
       whatsappNow: 'வாட்ஸ்அப் செய்யவும்',
     },
-    sections: {
-      pricing: 'எளிமையான, வெளிப்படையான விலை',
-      pricingSubtitle: 'உங்கள் வணிகத் தேவைகளுக்குப் பொருந்தும் திட்டத்தைத் தேர்ந்தெடுக்கவும். எளிமையானது, தெளிவானது மற்றும் பயனுள்ளது.',
-    },
     about: {
-      badge: 'கார்ப்பரேட் சிறப்பு',
+      badge: 'செயல்பாட்டு சிறப்பு',
       title: 'Byalance தரம்',
-      p1: 'Byalance என்பது இந்தியாவின் அடுத்த கட்ட உலகளாவிய வளர்ச்சியை இயக்கும் தொழில்முனைவோர், ஸ்டார்ட்அப்கள் மற்றும் நிறுவனங்களுக்காக உருவாக்கப்பட்ட ஒரு நவீன இணக்கம், கொள்முதல் (Procurement) மற்றும் கணக்கியல் நிர்வாக நிறுவனமாகும்.',
-      p2: 'சிக்கலான அரசாங்க விதிகளுக்கும் விரைவான செயல்பாடுகளுக்கும் இடையிலான இடைவெளியை நாங்கள் நிரப்புகிறோம். உலகளாவிய வன்பொருள் கொள்முதல் மற்றும் இறக்குமதி இணக்கம் முதல் கணக்குப்பதிவு, ஜிஎஸ்டி, டிடிஎஸ், ஊதியப்பட்டியல் மற்றும் ஈஓஆர் (EOR India) வரை Byalance துல்லியமான சேவையை வழங்குகிறது.',
+      p1: 'Byalance என்பது இந்தியாவின் புதிய வளர்ச்சியை முன்னெடுத்துச் செல்லும் வன்பொருள் ஸ்டார்ட்அப்கள், R&D ஆய்வகங்கள், உற்பத்தியாளர்கள் மற்றும் வளர்ந்து வரும் வணிகங்களுக்காக உருவாக்கப்பட்ட ஒரு நவீன உலகளாவிய கொள்முதல் (Procurement), இறக்குமதி இணக்கம் மற்றும் செயல்பாட்டு கூட்டாளராகும்.',
+      p2: 'சிக்கலான அரசாங்க விதிகளுக்கும் விரைவான செயல்பாடுகளுக்கும் இடையிலான இடைவெளியை நாங்கள் நிரப்புகிறோம். உலகளாவிய வன்பொருள் கொள்முதல் மற்றும் இறக்குமதி இணக்கம் முதல் துணை கணக்குப்பதிவு, ஜிஎஸ்டி, டிடிஎஸ், ஊதியப்பட்டியல் மற்றும் ஈஓஆர் (EOR India) வரை Byalance துல்லியமான சேவையை வழங்குகிறது.',
       missionBadge: 'எங்கள் நோக்கம்',
       missionTitle: 'வளர்ச்சி மற்றும் இணக்கத்தை இணைத்தல்',
       missionText: '"இந்தியாவிலும் உலகளவிலும் உள்ள ஒவ்வொரு வணிகத்திற்கும் இணக்கத்தை எளிதாக்குவது மற்றும் வளர்ச்சியைத் தூண்டுவது."',
@@ -2192,14 +2023,14 @@ export const translations = {
         trusted: 'நம்பகமான கூட்டாளர்',
         trustedText: 'வெளிப்படைத்தன்மை மற்றும் முழுமையான சட்ட இணக்கத்தின் அடிப்படையில் எங்கள் வாடிக்கையாளர்களுடன் நீண்டகால கூட்டாண்மையை உருவாக்குதல்.',
         growth: 'வளர்ச்சி சார்ந்த',
-        growthText: 'ஆரம்ப கட்ட மாதிரி முதல் பல மாநில நிறுவனங்கள் வரை வளர்ச்சியின் ஒவ்வொரு கட்டத்திலும் வணிகங்களுக்கு ஆதரவளித்தல்.',
+        growthText: 'முதல் வன்பொருள் மாதிரி கொள்முதல் முதல் பல மாநில வணிக செயல்பாடுகள் வரை வளர்ச்சியின் ஒவ்வொரு கட்டத்திலும் வணிகங்களுக்கு ஆதரவளித்தல்.',
         timely: 'துல்லியமான செயல்பாடுகள்',
         timelyText: 'எந்தவித தடங்கலுமின்றி அனைத்து காலக்கெடுவையும் சுங்க அனுமதிகளையும் சரியாக நிறைவு செய்தல்.',
       }
     },
     services: {
       title: 'எங்கள் சேவைகள்',
-      description: 'உங்கள் வணிகத்திற்காக பிரத்யேகமாக வடிவமைக்கப்பட்ட முழுமையான கணக்கியல் தீர்வுகள்',
+      description: 'முதன்மையாக உலகளாவிய கொள்முதல் மற்றும் இறக்குமதி இணக்கம், ஜிஎஸ்டி, கணக்கியல், வரி, பேரோல் மற்றும் EOR சேவைகளின் ஆதரவுடன்',
       items: [
         { 
           title: 'கொள்முதல் மற்றும் இறக்குமதி இணக்கம் (Procurement & Import Compliance)', 
@@ -2287,55 +2118,24 @@ export const translations = {
           ]
         }
       ],
-      ctaTitle: 'தனிப்பயனாக்கப்பட்ட இணக்கம் மற்றும் கட்டமைப்புகள்',
-      ctaText: 'உங்கள் குறிப்பிட்ட வணிகத் தேவைகளுக்காக வடிவமைக்கப்பட்ட தனிப்பயன் கணக்கியல், ஊதியம் அல்லது இணக்கக் கட்டமைப்பு தேவையா? பிரத்யேக நிறுவன தீர்வுகளுக்கு எங்களை நேரடியாகத் தொடர்பு கொள்ளவும்.',
+      ctaTitle: 'தனிப்பயன் கொள்முதல் மற்றும் இணக்க செயல்முறைகள்',
+      ctaText: 'உங்கள் குறிப்பிட்ட வணிகத் தேவைகளுக்காக வடிவமைக்கப்பட்ட உலகளாவிய கொள்முதல், இறக்குமதி அனுமதி அல்லது துணை கணக்கியல் மற்றும் இணக்க கட்டமைப்பு தேவையா? பிரத்யேக வணிகத் தீர்வுகளுக்கு எங்களை நேரடியாகத் தொடர்பு கொள்ளவும்.',
       ctaButton: 'நேரடியாக தொடர்பு கொள்ள',
     },
     features: {
       title: 'ஏன் BYALANCE ஐ தேர்வு செய்ய வேண்டும்?',
-      description: 'இந்தியா முழுவதும் வளர்ந்து வரும் வணிகங்களுக்கு ஏற்ப தொழில்முறை கணக்கியல் சேவைகள்.',
+      description: 'இந்தியா முழுவதும் உள்ள ஸ்டார்ட்அப்கள், ஆய்வகங்கள் மற்றும் வளர்ந்து வரும் வணிகங்களுக்கான முழுமையான உலகளாவிய கொள்முதல், சுங்க அனுமதி மற்றும் ஜிஎஸ்டி டெலிவரி சேவைகள்.',
       items: [
-        { title: 'வெளிப்படையான விலை', text: 'மறைமுகக் கட்டணங்கள் எதுவும் இல்லாத தெளிவான விலை. நீங்கள் எதற்குக் கட்டணம் செலுத்துகிறீர்கள் என்பதை அறிந்து கொள்ளுங்கள்.' },
+        { title: 'வெளிப்படையான விலை', text: 'மறைமுக சுங்க வரிகள் அல்லது அந்நிய செலாவணி கட்டணங்கள் இல்லாத தெளிவான, முன்கூட்டிய INR லேண்டட் விலை.' },
         { title: 'உள்ளூர் மொழி ஆதரவு', text: 'உங்களுக்கு விருப்பமான மொழியில் தொடர்புகொள்ளுங்கள். உள்ளூர் வணிகத் தேவைகளை நாங்கள் புரிந்துகொள்கிறோம்.' },
-        { title: 'முழுமையான இணக்கம்', text: 'பதிவு முதல் தாக்கல் வரை மற்றும் அதற்கு அப்பால் முழுமையான இணக்க மேலாண்மை.' },
-        { title: 'சிறு வணிகங்களுக்கு ஏற்றது', text: 'மிகச்சிறிய வணிகங்களுக்கும் சேவைகள் கிடைக்கும். நம்பிக்கையுடன் வளருங்கள்.' }
+        { title: 'முழுமையான இணக்கம்', text: 'விநியோகஸ்தர் ஆதாரம் மற்றும் பில் ஆஃப் என்ட்ரி முதல் ஜிஎஸ்டி வரி இன்வாய்ஸ் வரை முழுமையான இறக்குமதி மற்றும் சட்ட இணக்க மேலாண்மை.' },
+        { title: 'ஸ்டார்ட்அப் மற்றும் MSME ஏற்றது', text: 'ஒரு R&D மாதிரியிலிருந்து வழக்கமான வணிக ஏற்றுமதி வரை நெகிழ்வான கொள்முதல். நம்பிக்கையுடன் வளருங்கள்.' }
       ]
-    },
-    pricing: {
-      title: 'வெளிப்படையான விலை',
-      description: 'உங்கள் வணிகத் தேவைகளுக்குப் பொருத்தமான திட்டத்தைத் தேர்ந்தெடுக்கவும். எளிமையானது, தெளிவானது மற்றும் பயனுள்ளது.',
-      starter: 'ஸ்டார்ட்டர் திட்டம்',
-      starterPrice: '₹1,999 – ₹6,999',
-      perMonth: '/மாதம்',
-      starterFeatures: ['ஜிஎஸ்டி கணக்குகள்', 'அடிப்படை கணக்குப்பதிவு', 'விற்பனை மற்றும் கொள்முதல் பதிவுகள்', 'மாதாந்திர நிதி அறிக்கைகள்'],
-      recommended: 'பரிந்துரைக்கப்படுகிறது',
-      growth: 'வளர்ச்சித் திட்டம்',
-      growthPrice: '₹7,499 – ₹14,999',
-      growthFeatures: ['ஜிஎஸ்டி கணக்குகள் மற்றும் இணக்கம்', 'டிடிஎஸ் கணக்குகள் மற்றும் தாக்கல்', 'முழுமையான கணக்கியல் மற்றும் கணக்குப்பதிவு', 'வங்கி கணக்கு சரிபார்ப்பு', 'நிதி அறிக்கைகள் (P&L, இருப்புநிலை)'],
-      pro: 'புரோ திட்டம்',
-      proPrice: '₹15,499 – ₹20,000+',
-      proFeatures: ['ஜிஎஸ்டி மற்றும் டிடிஎஸ் முழுமையான மேலாண்மை', 'ஊதியச் செயலாக்கம்', 'முழுமையான கணக்கியல் சேவைகள்', 'மேம்பட்ட நிதி அறிக்கைகள்', 'முன்னுரிமை ஆதரவு'],
-      notIdeal: 'சிறந்த விலை இல்லையா?',
-      notIdealDesc: 'தனிப்பயனாக்கப்பட்ட தீர்வு வேண்டுமா? உங்கள் குறிப்பிட்ட தேவைகளைப் பற்றி விவாதிப்போம்.',
-      plans: [
-        { name: 'ஸ்டார்ட்டர் திட்டம்', price: '₹1,999 – ₹6,999', period: '/மாதம்', features: ['ஜிஎஸ்டி கணக்குகள்', 'அடிப்படை கணக்குப்பதிவு', 'விற்பனை மற்றும் கொள்முதல் பதிவுகள்', 'மாதாந்திர நிதி அறிக்கைகள்'] },
-        { name: 'வளர்ச்சித் திட்டம்', price: '₹7,499 – ₹14,999', period: '/மாதம்', features: ['ஜிஎஸ்டி கணக்குகள் மற்றும் இணக்கம்', 'டிடிஎஸ் கணக்குகள் மற்றும் தாக்கல்', 'முழுமையான கணக்கியல் மற்றும் கணக்குப்பதிவு', 'வங்கி கணக்கு சரிபார்ப்பு', 'நிதி அறிக்கைகள் (P&L, இருப்புநிலை)'] },
-        { name: 'புரோ திட்டம்', price: '₹15,499 – ₹20,000+', period: '/மாதம்', features: ['ஜிஎஸ்டி மற்றும் டிடிஎஸ் முழுமையான மேலாண்மை', 'ஊதியச் செயலாக்கம்', 'முழுமையான கணக்கியல் சேவைகள்', 'மேம்பட்ட நிதி அறிக்கைகள்', 'முன்னுரிமை ஆதரவு'] }
-      ],
-      button: 'திட்டத்தைத் தேர்ந்தெடு',
-      customButton: 'தொடர்பு கொள்ளவும்',
-    },
-    cta: {
-      choosePlan: 'தேர்ந்தெடு',
-      chooseStarter: 'ஸ்டார்ட்டர் தேர்ந்தெடு',
-      chooseGrowth: 'வளர்ச்சி தேர்ந்தெடு',
-      choosePro: 'புரோ தேர்ந்தெடு',
-      contactCustom: 'தனிப்பயன் விலைக்காக தொடர்பு கொள்ளவும்',
     },
     contact: {
       badge: 'நிபுணர் ஆலோசனை',
-      title: 'உங்கள் நிதி இணக்கத்தை வலுப்படுத்த நீங்கள் தயாரா?',
-      description: 'இன்றே எமது மூத்த கணக்காளர்களுடன் பேசுங்கள். ஒழுங்குமுறை தெளிவு மற்றும் வணிக வளர்ச்சிக்கான தெளிவான வழிகளை நாங்கள் வழங்குகிறோம்.',
+      title: 'உங்கள் உலகளாவிய கொள்முதல் மற்றும் இணக்கத்தை எளிதாக்க நீங்கள் தயாரா?',
+      description: 'இன்றே எங்கள் கொள்முதல் மற்றும் இணக்க நிபுணர்களுடன் பேசுங்கள். தெளிவான லேண்டட் விலை மற்றும் தடையற்ற செயல்பாட்டிற்கு உங்கள் BOM அல்லது விசாரணையைப் பகிரவும்.',
       phone: 'எங்களை அழையுங்கள்',
       email: 'மின்னஞ்சல் அனுப்புங்கள்',
       location: 'எங்களை சந்திக்கவும்',
@@ -2344,9 +2144,12 @@ export const translations = {
       emailLabel: 'மின்னஞ்சல் முகவரி',
       message: 'உங்கள் செய்தி',
       send: 'செய்தி அனுப்பு',
+      dpdpConsentBefore: 'DPDP Act, 2023 இன் கீழ், ',
+      dpdpPrivacyLink: 'தனியுரிமைக் கொள்கை',
+      dpdpConsentAfter: 'யின் படி இந்த விசாரணைக்காக Byalance எனது தரவைச் செயலாக்க நான் ஒப்புக்கொள்கிறேன்.',
     },
     footer: {
-      about: 'நவீன ஸ்டார்ட்அப்கள் மற்றும் உலகளாவிய நிறுவனங்களுக்கான என்ட்-டு-என்ட் கொள்முதல், கணக்கியல், வரி, பேரோல் மற்றும் EOR இணக்கம்.',
+      about: 'கணக்கியல், வரி, பேரோல் மற்றும் EOR இணக்கத்தின் ஆதரவுடன் முழுமையான உலகளாவிய கொள்முதல் மற்றும் இறக்குமதி இணக்கம்.',
       resources: 'ஆதாரங்கள்',
       expertise: 'முக்கிய நிபுணத்துவம்',
       headquarters: 'தலைமையகம்',
@@ -2359,7 +2162,7 @@ export const translations = {
       learnMore: 'மேலும் அறிய',
       businessHours: 'வணிக நேரம்',
       instantResponse: 'உடனடி பதில்',
-      whatsappDesk: 'எங்கள் வாட்ஸ்அப் டெஸ்க் சான்றளிக்கப்பட்ட கணக்காளர்களால் நிர்வகிக்கப்படுகிறது.',
+      whatsappDesk: 'விரைவான லேண்டட் விலைப்பட்டியல் மற்றும் வழிகாட்டுதலுக்கு எங்கள் வாட்ஸ்அப் டெஸ்க் கொள்முதல் மற்றும் இணக்க நிபுணர்களால் நிர்வகிக்கப்படுகிறது.',
       messageNow: 'இப்போது செய்தி அனுப்புங்கள்',
       enterName: 'உங்கள் பெயரை உள்ளிடவும்',
       mobileNumber: 'மொபைல் எண்',
@@ -2377,7 +2180,7 @@ export const translations = {
         'சேவை வழங்குநர்',
         'இதர'
       ],
-      accountingNeeds: 'உங்கள் தேவைகளைப் பற்றி எங்களிடம் கூறுங்கள்...',
+      accountingNeeds: 'உங்கள் தயாரிப்பு லிங்க், BOM அல்லது தேவைகளைப் பகிரவும்...',
       gstinPending: 'GSTIN: நிலுவையில் உள்ளது',
       whatsIncluded: "என்ன சேர்க்கப்பட்டுள்ளது",
       getStartedToday: 'இன்றே தொடங்குங்கள்',
@@ -2388,7 +2191,7 @@ export const translations = {
     servicePage: {
       badge: 'சிறந்த சேவை',
       framework: 'இணக்க கட்டமைப்பு',
-      description: 'நவீன வணிகங்களுக்காக வடிவமைக்கப்பட்ட எண்டர்பிரைஸ்-கிரேடு {{title}} தீர்வுகளை நாங்கள் வழங்குகிறோம். எங்களது வழிமுறை தொழில்நுட்பத்தால் இயங்கும் செயல்திறனுடன் கடுமையான இணக்கத் தரங்களை ஒருங்கிணைக்கிறது.',
+      description: 'நவீன வணிகங்களுக்காக வடிவமைக்கப்பட்ட பிரத்யேக {{title}} தீர்வுகளை நாங்கள் வழங்குகிறோம். எங்களது வழிமுறை தொழில்நுட்பத்தால் இயங்கும் செயல்திறனுடன் கடுமையான இணக்கத் தரங்களை ஒருங்கிணைக்கிறது.',
       features: [
         { t: 'நிபுணர் தணிக்கை', d: 'மூத்த நிபுணர்களால் மதிப்பாய்வு செய்யப்பட்ட தாக்கல்.' },
         { t: 'காலக்கெடு முத்திரை', d: 'சட்டரீதியான காலக்கெடுவுடன் உத்தரவாதம் அளிக்கப்பட்ட இணக்கம்.' },
@@ -2396,13 +2199,13 @@ export const translations = {
         { t: 'மூலோபாய ஆலோசனை', d: 'மூத்த வரி ஆலோசகர்களுடன் நேரடி தொடர்பு.' },
       ],
       ctaTitle: 'ஆன்போர்டிங்கைத் தொடங்குங்கள்',
-      ctaText: 'தங்கள் நிதி நேர்மைக்காக Byalance ஐ நம்பும் 200+ வணிகங்களில் இணையுங்கள்.',
+      ctaText: 'தங்கள் செயல்பாடு மற்றும் இணக்கத்திற்காக Byalance ஐ நம்பும் 200+ வணிகங்களில் இணையுங்கள்.',
       ctaButton: 'வாட்ஸ்அப் மூலம் இணையுங்கள்',
     },
     serviceDetail: {
       accounting: {
         title: "கணக்கியல் மற்றும் கணக்குப்பதிவு",
-        desc: "துல்லியமான மற்றும் முறையான கணக்குப்பதிவு ஒவ்வொரு ஆரோக்கியமான வணிகத்தின் அடித்தளமாகும். தினசரிப் பதிவுகள் முதல் ஆண்டின் இறுதி வரை உங்கள் முழு கணக்கியல் சுழற்சியையும் நாங்கள் நிர்வகிக்கிறோம் — இதனால் நீங்கள் எப்போதும் தெளிவான நிதி நிலையைப் பெற முடியும்.",
+        desc: "துல்லியமான மற்றும் முறையான கணக்குப்பதிவு ஒவ்வொரு ஆரோக்கியமான வணிகத்தின் அடித்தளமாகும். தினசரிப் பதிவுகள் முதல் ஆண்டின் இறுதி வரை உங்கள் முழு கணக்கியல் சுழற்சியையும் நாங்கள் நிர்வகிக்கிறோம், இதனால் நீங்கள் எப்போதும் தெளிவான நிதி நிலையைப் பெற முடியும்.",
         features: [
           "விற்பனை, கொள்முதல் மற்றும் செலவுப் பதிவுகள்",
           "வங்கி சமரசம் (மாதாந்திரம்)",
@@ -2415,7 +2218,7 @@ export const translations = {
           "மாதாந்திர மற்றும் ஆண்டு இறுதி கணக்கு முடிப்பு ஆதரவு",
         ],
         whyTitle: "இது ஏன் முக்கியமானது?",
-        whyDesc: "துல்லியமான கணக்குகள் இல்லாமல், நீங்கள் இருட்டில் பயணிப்பது போன்றது. தாமதமான அல்லது தவறான கணக்குகள் என்பது வரி சலுகைகளை இழப்பது, தவறான ஜிஎஸ்டி தாக்கல் மற்றும் பணப்புழக்கம் பற்றிய தெளிவு இல்லாததைக் குறிக்கும். Byalance ஒவ்வொரு மாதமும் உங்கள் பதிவுகளைச் சுத்தமாக வைத்திருக்க உதவுகிறது.\n\nநாங்கள் Tally, Zoho Books, QuickBooks மற்றும் Excel ஆகியவற்றுடன் வேலை செய்கிறோம் — உங்கள் குழு ஏற்கனவே எதைப் பயன்படுத்துகிறதோ அதிலேயே பணியாற்றுகிறோம்.",
+        whyDesc: "துல்லியமான கணக்குகள் இல்லாமல், நீங்கள் இருட்டில் பயணிப்பது போன்றது. தாமதமான அல்லது தவறான கணக்குகள் என்பது வரி சலுகைகளை இழப்பது, தவறான ஜிஎஸ்டி தாக்கல் மற்றும் பணப்புழக்கம் பற்றிய தெளிவு இல்லாததைக் குறிக்கும். Byalance ஒவ்வொரு மாதமும் உங்கள் பதிவுகளைச் சுத்தமாக வைத்திருக்க உதவுகிறது.\n\nநாங்கள் Tally, Zoho Books, QuickBooks மற்றும் Excel ஆகியவற்றுடன் வேலை செய்கிறோம்; உங்கள் குழு ஏற்கனவே எதைப் பயன்படுத்துகிறதோ அதிலேயே பணியாற்றுகிறோம்.",
         whoTitle: "இது யாருக்கானது?",
         whoItems: [
           "சில்லறை மற்றும் வர்த்தக வணிகங்கள்",
@@ -2451,7 +2254,7 @@ export const translations = {
       },
       itr: {
         title: "ஐடிஆர் சேவைகள்",
-        desc: "உங்கள் வருமான வரித் தாக்கலை (ITR) சரியான நேரத்தில் மற்றும் துல்லியமாகத் தாக்கல் செய்வது சட்டரீதியான தேவை மட்டுமல்ல — இது கடன்கள், விசாக்கள் மற்றும் அரசாங்க ஒப்பந்தங்களைப் பெற உதவுகிறது.",
+        desc: "உங்கள் வருமான வரித் தாக்கலை (ITR) சரியான நேரத்தில் மற்றும் துல்லியமாகத் தாக்கல் செய்வது சட்டரீதியான தேவை மட்டுமல்ல; இது கடன்கள், விசாக்கள் மற்றும் அரசாங்க ஒப்பந்தங்களைப் பெற உதவுகிறது.",
         features: [
           "பொருந்தக்கூடிய சரிபார்ப்பு (கட்டாயமா அல்லது விருப்பமான தாக்கலா)",
           "பான்–ஆதார் இணைப்பு சரிபார்ப்பு",
@@ -2477,7 +2280,7 @@ export const translations = {
       },
       tds: {
         title: "டிடிஎஸ் சேவைகள்",
-        desc: "மூலத்தில் வரி பிடித்தம் (TDS) என்பது இந்திய வணிகங்களுக்கான மிக முக்கியமான இணக்கப் பகுதிகளில் ஒன்றாகும். Byalance உங்கள் முழு டிடிஎஸ் சுழற்சியையும் — பிடித்தம் முதல் காலாண்டுத் தாக்கல் மற்றும் சான்றிதழ் உருவாக்கம் வரை நிர்வகிக்கிறது.",
+        desc: "மூலத்தில் வரி பிடித்தம் (TDS) என்பது இந்திய வணிகங்களுக்கான மிக முக்கியமான இணக்கப் பகுதிகளில் ஒன்றாகும். Byalance உங்கள் முழு டிடிஎஸ் சுழற்சியையும், பிடித்தம் முதல் காலாண்டுத் தாக்கல் மற்றும் சான்றிதழ் உருவாக்கம் வரை நிர்வகிக்கிறது.",
         features: [
           "TAN பதிவு மற்றும் விண்ணப்பம்",
           "படிவம் 24Q தாக்கல் (சம்பள டிடிஎஸ்)",
@@ -2551,7 +2354,7 @@ export const translations = {
       },
       procurement: {
         title: "கொள்முதல் மற்றும் இறக்குமதி இணக்கம் (Procurement & Import Compliance)",
-        desc: "உங்கள் உலகளாவிய கொள்முதல் மற்றும் இறக்குமதி குழு. Byalance எலக்ட்ரானிக்ஸ் விநியோகஸ்தர் அல்ல — இறக்குமதி செயல்முறையை முழுமையாகக் கையாண்டு உலகம் முழுவதிலும் இருந்து தயாரிப்புகளை வாங்க இந்திய ஸ்டார்ட்அப்கள் மற்றும் நிறுவனங்களுக்கு உதவும் ஒரு செயல்பாட்டு நிறுவனம்.",
+        desc: "Byalance தனது சொந்த வணிக நிறுவனத்தின் மூலம் இந்தியாவிற்கு வெளியில் இருந்து தயாரிப்புகளை வாங்கி இறக்குமதி செய்கிறது, சுங்க அனுமதியை கையாண்டு, வெளிப்படையான கட்டணத்துடன் இந்திய ஸ்டார்ட்அப்கள் மற்றும் ஆய்வகங்களுக்கு விநியோகிக்கிறது.",
         ctaDesc: "வாட்ஸ்அப்பில் உங்கள் தயாரிப்பு லிங்க் அல்லது BOM ஐப் பகிரவும். INR இல் முழுமையான கட்டண விவரங்களை நாங்கள் அனுப்புவோம்.",
         features: [
           "உலகளாவிய விநியோகஸ்தர் ஆதாரம் & RFQ நிர்வாகம்",

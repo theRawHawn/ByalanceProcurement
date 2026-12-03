@@ -29,13 +29,11 @@ export default function Navbar() {
     { name: "What We Import", href: "#import-categories" },
     { name: "Landed Cost", href: "#landed-cost-teardown" },
     { name: "How It Works", href: "#how-it-works" },
-    { name: "Pricing", href: "#pricing" },
     { name: "FAQs", href: "#faqs" },
   ] : [
     { name: t.nav.home, href: '/' },
     { name: t.nav.about, href: '/#about' },
     { name: t.nav.services, href: '/#services' },
-    { name: t.nav.pricing, href: '/#pricing' },
     { name: t.nav.contact, href: '/#contact' },
   ];
 

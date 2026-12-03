@@ -29,7 +29,7 @@ export default function RefundPolicyPage() {
               Byalance provides accounting, bookkeeping, GST, TDS, payroll, and related compliance support services on a <strong>subscription/retainer basis</strong>. Our services are not physical products and are delivered on an ongoing, recurring basis (monthly or as per the agreed engagement terms).
             </p>
             <p className="text-gray-700 mt-2">
-              Because our work often involves filings with government portals (GST, TDS/TRACES, EPFO, MCA, etc.), certain actions — once completed — <strong>cannot be reversed or undone</strong>, regardless of any later cancellation request.
+              Because our work often involves filings with government portals (GST, TDS/TRACES, EPFO, MCA, etc.), certain actions, once completed, <strong>cannot be reversed or undone</strong>, regardless of any later cancellation request.
             </p>
 
             <h2 className="text-2xl font-semibold text-blue-600 mt-8 mb-4">2. Cancellation by the Client</h2>
@@ -76,7 +76,7 @@ export default function RefundPolicyPage() {
                   </tr>
                   <tr>
                     <td className="px-6 py-4 font-medium text-gray-900 border-r">Cancellation after a statutory filing or submission has been made</td>
-                    <td className="px-6 py-4"><strong>No refund</strong> — filings once submitted to government portals (GST, TDS, EPFO, MCA, etc.) cannot be reversed</td>
+                    <td className="px-6 py-4"><strong>No refund</strong>: filings once submitted to government portals (GST, TDS, EPFO, MCA, etc.) cannot be reversed</td>
                   </tr>
                   <tr>
                     <td className="px-6 py-4 font-medium text-gray-900 border-r">Service quality dispute</td>
@@ -108,7 +108,7 @@ export default function RefundPolicyPage() {
 
             <h2 className="text-2xl font-semibold text-blue-600 mt-8 mb-4">5. Service Quality Disputes</h2>
             <p className="text-gray-700">
-              If you&apos;re unsatisfied with the quality or delivery of a service, please reach out to us within <strong>7 days</strong> of the issue at <a href="mailto:contact@byalance.in" className="text-blue-600 hover:underline">contact@byalance.in</a>. We will review the matter and, where we determine an error or delay was on our part, we may offer a corrective fix, partial credit toward your next billing cycle, or a partial refund — at our discretion, based on the specifics of the case.
+              If you&apos;re unsatisfied with the quality or delivery of a service, please reach out to us within <strong>7 days</strong> of the issue at <a href="mailto:contact@byalance.in" className="text-blue-600 hover:underline">contact@byalance.in</a>. We will review the matter and, where we determine an error or delay was on our part, we may offer a corrective fix, partial credit toward your next billing cycle, or a partial refund, at our discretion, based on the specifics of the case.
             </p>
 
             <h2 className="text-2xl font-semibold text-blue-600 mt-8 mb-4">6. Annual Subscription Plans</h2>
@@ -120,9 +120,9 @@ export default function RefundPolicyPage() {
             </p>
             <ul className="list-disc list-inside text-gray-700 mt-2 space-y-2">
               <li>The amount already paid will be <strong>recalculated at the standard monthly rate</strong> for the number of months the service was actually used.</li>
-              <li>The <strong>annual discount is forfeited</strong> on cancellation — it only applies when the full 12-month term is honored.</li>
+              <li>The <strong>annual discount is forfeited</strong> on cancellation, as it only applies when the full 12-month term is honored.</li>
               <li>Any remaining balance after this recalculation will be refunded as per the refund eligibility rules in Section 4 (i.e., the month in which cancellation occurs is treated per the table above; fully completed prior months are not refunded).</li>
-              <li>The one-time onboarding deposit is handled as per Section 4 — non-refundable if cancelled within the first month, refundable/adjustable against pending bills if cancelled after at least one full month of service.</li>
+              <li>The one-time onboarding deposit is handled as per Section 4: non-refundable if cancelled within the first month, and refundable or adjustable against pending bills if cancelled after at least one full month of service.</li>
             </ul>
             <p className="text-gray-700 mt-3 italic bg-gray-50 p-4 border-l-4 border-blue-600 rounded">
               <strong>Example:</strong> If a client pays for an annual plan at a discounted rate and cancels after 4 months, the first 4 months will be billed at the regular monthly rate (not the discounted annual rate), and the remaining balance will be refunded accordingly.

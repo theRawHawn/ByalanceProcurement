@@ -9,39 +9,45 @@ export default function SiteNavigationSchema() {
     'hasPart': [
       {
         '@type': 'WebPage',
+        'name': 'Global Procurement & Import Compliance',
+        'url': 'https://byalance.in/services/procurement-import-compliance',
+        'description': 'Outsourced global procurement, supplier forex payments, HSN classification, ICEGATE customs clearance, and doorstep delivery in India with 100% GST Tax Invoices.'
+      },
+      {
+        '@type': 'WebPage',
         'name': 'Accounting & Bookkeeping Services',
         'url': 'https://byalance.in/services/accounting-bookkeeping',
-        'description': 'Comprehensive accounting, bookkeeping, and compliant invoicing services for Indian businesses.'
+        'description': 'Supporting accounting, bookkeeping, and compliant invoicing services for Indian businesses.'
       },
       {
         '@type': 'WebPage',
         'name': 'GST Filing & Compliance',
         'url': 'https://byalance.in/services/gst-services',
-        'description': 'End-to-end GST registration, monthly GSTR files reconciliation, and secure input tax credits matching.'
+        'description': 'Supporting GST registration, monthly GSTR reconciliation, and input tax credit matching.'
       },
       {
         '@type': 'WebPage',
         'name': 'ITR Returns Filing',
         'url': 'https://byalance.in/services/itr-services',
-        'description': 'Hassle-free corporate and personal Income Tax Return filing under experts and tax lawyers.'
+        'description': 'Supporting corporate and personal Income Tax Return filing and tax notice assistance.'
       },
       {
         '@type': 'WebPage',
-        'name': 'Payroll Processing & HR compliance',
+        'name': 'Payroll Processing & HR Compliance',
         'url': 'https://byalance.in/services/payroll-processing',
-        'description': 'Automated employee salary calculations, provident funds PF, and ESI benefits processing.'
+        'description': 'Supporting employee salary calculations, PF, ESI, and statutory payroll compliance.'
       },
       {
         '@type': 'WebPage',
         'name': 'TDS Return Filing',
         'url': 'https://byalance.in/services/tds-services',
-        'description': 'Accurate tax deductions at source computations, quarterly 24Q/26Q filings, and TRACES forms.'
+        'description': 'Supporting tax deducted at source computations, quarterly 24Q/26Q filings, and TRACES forms.'
       },
       {
         '@type': 'WebPage',
         'name': 'Employer of Record (EOR) India',
         'url': 'https://byalance.in/services/eor-services-india',
-        'description': 'Hire remote employees in India legally without setting up a local entity. Byalance acts as the legal employer, managing payroll, PF, ESI, and tax compliance.'
+        'description': 'Supporting compliant remote hiring in India without setting up a local entity.'
       }
     ]
   };

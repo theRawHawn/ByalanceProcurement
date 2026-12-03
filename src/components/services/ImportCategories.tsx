@@ -39,7 +39,7 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
   en: {
     legalBadge: "Legal Items Only · DGFT & Customs Compliant",
     title: "What We Import",
-    desc: "From precision sensors and electronic components to advanced robotics, STEM learning kits, machinery parts, and drone hardware — Byalance procures and imports 100% compliant goods directly to your Indian facility.",
+    desc: "From precision sensors and electronic components to advanced robotics, STEM learning kits, machinery parts, and drone hardware, Byalance procures and imports 100% compliant goods directly to your Indian facility.",
     complianceBadge: "Strict Compliance Guarantee",
     complianceTitle: "100% Legal & Authorized Items Only",
     complianceDesc: "Byalance operates strictly within the legal framework established by the Directorate General of Foreign Trade (DGFT), Central Board of Indirect Taxes & Customs (CBIC), and Indian Customs ICEGATE rules. We do not import restricted, counterfeit, or prohibited items.",
@@ -107,7 +107,7 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
   hi: {
     legalBadge: "केवल वैध वस्तुएं · DGFT एवं सीमा शुल्क अनुपालन",
     title: "हम क्या आयात करते हैं",
-    desc: "सटीक सेंसर और इलेक्ट्रॉनिक घटकों से लेकर उन्नत रोबोटिक्स, STEM लर्निंग किट, मशीनरी पार्ट्स और ड्रोन हार्डवेयर तक — Byalance 100% अनुपालन वाले सामान सीधे आपकी भारतीय सुविधा तक पहुंचाता है।",
+    desc: "सटीक सेंसर और इलेक्ट्रॉनिक घटकों से लेकर उन्नत रोबोटिक्स, STEM लर्निंग किट, मशीनरी पार्ट्स और ड्रोन हार्डवेयर तक, Byalance 100% अनुपालन वाले सामान सीधे आपकी भारतीय सुविधा तक पहुंचाता है।",
     complianceBadge: "सख्त अनुपालन गारंटी",
     complianceTitle: "केवल 100% कानूनी एवं अधिकृत वस्तुएं",
     complianceDesc: "Byalance विदेश व्यापार महानिदेशालय (DGFT), केंद्रीय अप्रत्यक्ष कर एवं सीमा शुल्क बोर्ड (CBIC), और भारतीय कस्टम्स ICEGATE नियमों के कानूनी दायरे में काम करता है। हम किसी भी प्रतिबंधित या अवैध वस्तु का आयात नहीं करते।",
@@ -175,7 +175,7 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
   kn: {
     legalBadge: "ಕಾನೂನುಬದ್ಧ ವಸ್ತುಗಳು ಮಾತ್ರ · DGFT ಮತ್ತು ಕಸ್ಟಮ್ಸ್ ಅನುಸರಣೆ",
     title: "ನಾವು ಏನನ್ನು ಆಮದು ಮಾಡುತ್ತೇವೆ",
-    desc: "ನಿಖರವಾದ ಸಂವೇದಕಗಳು ಮತ್ತು ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಘಟಕಗಳಿಂದ ಹಿಡಿದು ಸುಧಾರಿತ ರೋಬೋಟಿಕ್ಸ್, STEM ಲರ್ನಿಂಗ್ ಕಿಟ್‌ಗಳು, ಯಂತ್ರೋಪಕರಣಗಳ ಬಿಡಿಭಾಗಗಳು ಮತ್ತು ಡ್ರೋನ್ ಹಾರ್ಡ್‌ವೇರ್‌ವರೆಗೆ — Byalance 100% ನಿಯಮಬದ್ಧ ವಸ್ತುಗಳನ್ನು ನೇರವಾಗಿ ನಿಮ್ಮ ಭಾರತೀಯ ಕೇಂದ್ರಕ್ಕೆ ಆಮದು ಮಾಡುತ್ತದೆ.",
+    desc: "ನಿಖರವಾದ ಸಂವೇದಕಗಳು ಮತ್ತು ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಘಟಕಗಳಿಂದ ಹಿಡಿದು ಸುಧಾರಿತ ರೋಬೋಟಿಕ್ಸ್, STEM ಲರ್ನಿಂಗ್ ಕಿಟ್‌ಗಳು, ಯಂತ್ರೋಪಕರಣಗಳ ಬಿಡಿಭಾಗಗಳು ಮತ್ತು ಡ್ರೋನ್ ಹಾರ್ಡ್‌ವೇರ್‌ವರೆಗೆ, Byalance 100% ನಿಯಮಬದ್ಧ ವಸ್ತುಗಳನ್ನು ನೇರವಾಗಿ ನಿಮ್ಮ ಭಾರತೀಯ ಕೇಂದ್ರಕ್ಕೆ ಆಮದು ಮಾಡುತ್ತದೆ.",
     complianceBadge: "ಕಟ್ಟುನಿಟ್ಟಾದ ಅನುಸರಣೆ ಭರವಸೆ",
     complianceTitle: "100% ಕಾನೂನುಬದ್ಧ ಮತ್ತು ಅಧಿಕೃತ ವಸ್ತುಗಳು ಮಾತ್ರ",
     complianceDesc: "Byalance ವಿದೇಶಿ ವ್ಯಾಪಾರ ಮಹಾನಿರ್ದೇಶನಾಲಯ (DGFT), ಕೇಂದ್ರೀಯ ಪರೋಕ್ಷ ತೆರಿಗೆಗಳು ಮತ್ತು ಕಸ್ಟಮ್ಸ್ ಮಂಡಳಿ (CBIC) ಮತ್ತು ಭಾರತೀಯ ಕಸ್ಟಮ್ಸ್ ICEGATE ನಿಯಮಗಳ ಅಡಿಯಲ್ಲಿ ಸಂಪೂರ್ಣವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ನಾವು ಯಾವುದೇ ನಿರ್ಬಂಧಿತ ಅಥವಾ ನಿಷೇಧಿತ ವಸ್ತುಗಳನ್ನು ಆಮದು ಮಾಡಿಕೊಳ್ಳುವುದಿಲ್ಲ.",
@@ -243,7 +243,7 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
   te: {
     legalBadge: "చట్టబద్ధమైన వస్తువులు మాత్రమే · DGFT & కస్టమ్స్ నిబంధనల పాటింపు",
     title: "మేము వేటిని దిగుమతి చేస్తాము",
-    desc: "ఖచ్చితమైన సెన్సార్లు మరియు ఎలక్ట్రానిక్ కాంపోనెంట్ల నుండి అధునాతన రోబోటిక్స్, STEM లెర్నింగ్ కిట్లు, మెషినరీ విడిభాగాలు మరియు డ్రోన్ హార్డ్‌వేర్ వరకు — Byalance 100% నిబంధనలకు లోబడి మీ భారతీయ సౌకర్యానికి నేరుగా దిగుమతి చేస్తుంది.",
+    desc: "ఖచ్చితమైన సెన్సార్లు మరియు ఎలక్ట్రానిక్ కాంపోనెంట్ల నుండి అధునాతన రోబోటిక్స్, STEM లెర్నింగ్ కిట్లు, మెషినరీ విడిభాగాలు మరియు డ్రోన్ హార్డ్‌వేర్ వరకు, Byalance 100% నిబంధనలకు లోబడి మీ భారతీయ సౌకర్యానికి నేరుగా దిగుమతి చేస్తుంది.",
     complianceBadge: "ఖచ్చితమైన నిబంధనల హామీ",
     complianceTitle: "100% చట్టబద్ధమైన మరియు అధీకృత వస్తువులు మాత్రమే",
     complianceDesc: "Byalance డైరెక్టరేట్ జనరల్ ఆఫ్ ఫారిన్ ట్రేడ్ (DGFT), సెంట్రల్ బోర్డ్ ఆఫ్ ఇన్‌డైరెక్ట్ టాక్సెస్ & కస్టమ్స్ (CBIC), మరియు ఇండియన్ కస్టమ్స్ ICEGATE నిబంధనల పరిధిలో మాత్రమే పనిచేస్తుంది. మేము నిషేధిత లేదా పరిమిత వస్తువులను దిగుమతి చేయము.",
@@ -311,7 +311,7 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
   mr: {
     legalBadge: "केवळ कायदेशीर वस्तू · DGFT आणि कस्टम्स अनुपालन",
     title: "आम्ही काय आयात करतो",
-    desc: "अचूक सेन्सर्स आणि इलेक्ट्रॉनिक घटकांपासून ते प्रगत रोबोटिक्स, STEM लर्निंग किट्स, मशिनरी सुटे भाग आणि ड्रोन हार्डवेअरपर्यंत — Byalance 100% नियमांचे पालन करून वस्तू थेट तुमच्या भारतीय केंद्रात आयात करते.",
+    desc: "अचूक सेन्सर्स आणि इलेक्ट्रॉनिक घटकांपासून ते प्रगत रोबोटिक्स, STEM लर्निंग किट्स, मशिनरी सुटे भाग आणि ड्रोन हार्डवेअरपर्यंत, Byalance 100% नियमांचे पालन करून वस्तू थेट तुमच्या भारतीय केंद्रात आयात करते.",
     complianceBadge: "कठोर अनुपालन हमी",
     complianceTitle: "केवळ 100% कायदेशीर आणि अधिकृत वस्तू",
     complianceDesc: "Byalance डायरेक्टरेट जनरल ऑफ फॉरेन ट्रेड (DGFT), सेंट्रल बोर्ड ऑफ इनडायरेक्ट टॅक्सेस अँड कस्टम्स (CBIC) आणि भारतीय कस्टम्स ICEGATE नियमांच्या कायदेशीर चौकटीत पूर्णपणे कार्य करते. आम्ही कोणत्याही प्रतिबंधित वस्तूंची आयात करत नाही.",
@@ -379,7 +379,7 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
   ta: {
     legalBadge: "சட்டப்பூர்வ பொருட்கள் மட்டுமே · DGFT & சுங்க இணக்கம்",
     title: "நாங்கள் எவற்றை இறக்குமதி செய்கிறோம்",
-    desc: "துல்லியமான சென்சார்கள் மற்றும் எலக்ட்ரானிக் உதிரிபாகங்கள் முதல் மேம்பட்ட ரோபாட்டிக்ஸ், STEM கற்றல் கிட்கள், இயந்திர பாகங்கள் மற்றும் ட்ரோன் வன்பொருள் வரை — Byalance 100% விதிமுறைகளுக்கு உட்பட்டு உங்கள் இந்திய மையத்திற்கு நேரடியாக இறக்குமதி செய்கிறது.",
+    desc: "துல்லியமான சென்சார்கள் மற்றும் எலக்ட்ரானிக் உதிரிபாகங்கள் முதல் மேம்பட்ட ரோபாட்டிக்ஸ், STEM கற்றல் கிட்கள், இயந்திர பாகங்கள் மற்றும் ட்ரோன் வன்பொருள் வரை, Byalance 100% விதிமுறைகளுக்கு உட்பட்டு உங்கள் இந்திய மையத்திற்கு நேரடியாக இறக்குமதி செய்கிறது.",
     complianceBadge: "கடுமையான இணக்க உத்தரவாதம்",
     complianceTitle: "100% சட்டப்பூர்வ மற்றும் அங்கீகரிக்கப்பட்ட பொருட்கள் மட்டுமே",
     complianceDesc: "Byalance வெளிநாட்டு வர்த்தக இயக்குநரகம் (DGFT), மறைமுக வரிகள் மற்றும் சுங்க வாரியம் (CBIC) மற்றும் இந்திய சுங்க ICEGATE விதிகளின் சட்ட வரம்பிற்குள் மட்டுமே செயல்படுகிறது. நாங்கள் தடைசெய்யப்பட்ட அல்லது கட்டுப்படுத்தப்பட்ட பொருட்களை இறக்குமதி செய்வதில்லை.",

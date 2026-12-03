@@ -10,7 +10,6 @@ import {
   ChevronDown, 
   Sparkles, 
   Send, 
-  CreditCard, 
   Box, 
   Award, 
   ShieldCheck, 
@@ -83,27 +82,6 @@ const procurementI18n: Record<Language, {
     speakWithTeam: string;
     items: { title: string; desc: string }[];
   };
-  pricing: {
-    badge: string;
-    title: string;
-    desc: string;
-    boxBadge: string;
-    boxTitle: string;
-    boxDesc: string;
-    check1: string;
-    check2: string;
-    check3: string;
-    check4: string;
-    breakdownTitle: string;
-    item1: string;
-    item2: string;
-    item3: string;
-    item4: string;
-    item5: string;
-    included: string;
-    claimable: string;
-    cta: string;
-  };
   faq: {
     badge: string;
     title: string;
@@ -124,7 +102,7 @@ const procurementI18n: Record<Language, {
     heroTitle: "Procurement & ",
     heroTitleHighlight: "Import Compliance",
     heroSubtitle: "Your Outsourced Global Procurement & Import Team",
-    heroDesc: "Stop worrying about customs paperwork, international forex wires, DHL clearance delays, and complex import documentation. Simply send us a product link or Bill of Materials — we handle global purchasing, customs clearance, and deliver directly to your door anywhere in India with a valid GST Tax Invoice.",
+    heroDesc: "Stop worrying about customs paperwork, international forex wires, DHL clearance delays, and complex import documentation. Simply send us a product link or Bill of Materials, and we handle global purchasing, customs clearance, and deliver directly to your door anywhere in India with a valid GST Tax Invoice.",
     shareWhatsapp: "Share Product Link on WhatsApp",
     requestQuote: "Request Landed Quote",
     steps: [
@@ -135,7 +113,7 @@ const procurementI18n: Record<Language, {
       },
       {
         title: "2. Receive Quote & Pay in INR",
-        desc: "We provide an all-inclusive landed cost quote in INR (product, forex, customs duty, shipping, GST). You approve and pay in INR.",
+        desc: "We provide an all-inclusive quote in INR (product, forex, customs duty, shipping, our fee, GST). You approve and pay in INR.",
         stageLabel: "Stage 2: Transparent Landed Quote in INR"
       },
       {
@@ -148,8 +126,8 @@ const procurementI18n: Record<Language, {
       badge: "What Byalance Is",
       title: "Byalance is ",
       titleHighlight: "Your Outsourced Global Procurement Division",
-      desc: "Byalance is a business operations company that helps Indian startups, R&D labs, manufacturers and SMEs procure products from anywhere in the world while handling the complete import process. We are not a distributor adding retail markups — we are your hands-on operations team.",
-      highlight: "Customers don't deal with suppliers, couriers, Customs or import paperwork. They simply send us a product link — we handle everything.",
+      desc: "Byalance procures and imports products from outside India using our own business entity, handles customs clearance, and delivers to Indian startups, R&D labs, manufacturers, and SMEs for a transparent fee. No hidden trader markups; we operate as your outsourced procurement team.",
+      highlight: "Customers don't deal with suppliers, couriers, Customs or import paperwork. They simply send us a product link, and we handle everything.",
       cta: "Send Product Link"
     },
     servicesScope: {
@@ -176,12 +154,12 @@ const procurementI18n: Record<Language, {
     howItWorks: {
       badge: "6-Step Workflow",
       title: "How Global Procurement & Import Works",
-      desc: "From international component selection to your Indian doorstep — completely effortless.",
+      desc: "From international component selection to your Indian doorstep, completely effortless.",
       steps: [
         { step: 1, title: "Share Product Link, BOM or Part Number", desc: "Send us links from global suppliers and vendors, or attach your Bill of Materials." },
-        { step: 2, title: "Receive Final Quote", desc: "We calculate all landed costs (forex, duty, shipping, GST) and send a single transparent quote in INR." },
+        { step: 2, title: "Receive Final Quote", desc: "We calculate all costs (forex, duty, shipping, our fee, GST) and send a single transparent quote in INR." },
         { step: 3, title: "Approve & Pay", desc: "Approve the quote and transfer payment locally in INR to Byalance." },
-        { step: 4, title: "We Procure Globally", desc: "We initiate forex payments and buy directly from international suppliers on your behalf." },
+        { step: 4, title: "We Procure Globally", desc: "We procure and import the items from international suppliers through our own Indian business entity." },
         { step: 5, title: "We Handle Customs & Compliance", desc: "We manage HSN classification, customs declarations, duty payments, and carrier clearance desks." },
         { step: 6, title: "Delivered Anywhere in India", desc: "Your order arrives at your door with complete import documentation and a valid GST Tax Invoice." }
       ]
@@ -215,33 +193,12 @@ const procurementI18n: Record<Language, {
         { title: "Industrial Automation", desc: "PLC, sensor & robotics integrators" },
         { title: "Universities", desc: "Academic engineering & science faculties" },
         { title: "Engineering Teams", desc: "Prototyping & product development squads" },
-        { title: "MSMEs", desc: "Growing small-to-medium enterprises across India" }
+        { title: "MSMEs", desc: "Growing small-to-medium businesses across India" }
       ]
-    },
-    pricing: {
-      badge: "Transparent Pricing Model",
-      title: "Global Procurement Pricing & Landed Quotes",
-      desc: "No surprise customs duties, no forex markup fees. You receive a single transparent landed quote in INR and pay locally in India.",
-      boxBadge: "All-Inclusive Landed Pricing (INR)",
-      boxTitle: "Custom Landed Cost Quote",
-      boxDesc: "Simply share your product link or Bill of Materials (BOM). Byalance computes all international variables and provides a single, all-inclusive INR price before you commit.",
-      check1: "100% Compliant GST Tax Invoice issued for full Input Tax Credit (ITC) eligibility.",
-      check2: "Zero Forex Friction: Pay in INR locally via RTGS/NEFT/UPI. We handle foreign wire transfers to global vendors.",
-      check3: "Complete Customs Clearance: HSN classification, Bill of Entry, and carrier clearance desks handled end-to-end.",
-      check4: "Insured Doorstep Delivery: Express courier transport directly to your lab, factory, or office in India.",
-      breakdownTitle: "Quote Breakdown Includes",
-      item1: "Global Supplier Item Cost",
-      item2: "Forex & Banking Charges",
-      item3: "Indian Customs Duty & Cess",
-      item4: "Air Freight & Express Clearance",
-      item5: "GST Invoice for ITC",
-      included: "Included",
-      claimable: "Claimable",
-      cta: "Request Landed Quote"
     },
     faq: {
       badge: "Answering your Queries",
-      title: "Frequently Asked Questions — Global Procurement & Import",
+      title: "Frequently Asked Questions: Global Procurement & Import",
       desc: "Clear details on quotes, GST tax invoices, customs, and supported platforms."
     },
     ctaSection: {
@@ -259,7 +216,7 @@ const procurementI18n: Record<Language, {
     heroTitle: "खरीद एवं ",
     heroTitleHighlight: "आयात अनुपालन (Procurement & Import)",
     heroSubtitle: "आपकी आउटसोर्स की गई वैश्विक खरीद और आयात टीम",
-    heroDesc: "सीमा शुल्क (Customs) कागजी कार्रवाई, अंतर्राष्ट्रीय विदेशी मुद्रा (Forex) वायर ट्रांसफर, DHL क्लीयरेंस देरी और जटिल आयात दस्तावेजों की चिंता छोड़ें। बस हमें एक उत्पाद लिंक या BOM भेजें — हम वैश्विक खरीद, सीमा शुल्क निकासी संभालते हैं और मान्य जीएसटी टैक्स चालान के साथ भारत में सीधे आपके द्वार तक पहुंचाते हैं।",
+    heroDesc: "सीमा शुल्क (Customs) कागजी कार्रवाई, अंतर्राष्ट्रीय विदेशी मुद्रा (Forex) वायर ट्रांसफर, DHL क्लीयरेंस देरी और जटिल आयात दस्तावेजों की चिंता छोड़ें। बस हमें एक उत्पाद लिंक या BOM भेजें, हम वैश्विक खरीद, सीमा शुल्क निकासी संभालते हैं और मान्य जीएसटी टैक्स चालान के साथ भारत में सीधे आपके द्वार तक पहुंचाते हैं।",
     shareWhatsapp: "व्हाट्सएप पर उत्पाद लिंक साझा करें",
     requestQuote: "आयात मूल्य उद्धरण (Quote) प्राप्त करें",
     steps: [
@@ -270,7 +227,7 @@ const procurementI18n: Record<Language, {
       },
       {
         title: "2. INR में उद्धरण प्राप्त करें और भुगतान करें",
-        desc: "हम INR में सभी लागतों (उत्पाद, विदेशी मुद्रा, सीमा शुल्क, शिपिंग, जीएसटी) को शामिल करते हुए एक पारदर्शी मूल्य प्रदान करते हैं। आप स्वीकृति दें और INR में भुगतान करें।",
+        desc: "हम INR में सभी लागतों (उत्पाद, विदेशी मुद्रा, सीमा शुल्क, शिपिंग, हमारा शुल्क, जीएसटी) को शामिल करते हुए एक पारदर्शी मूल्य प्रदान करते हैं। आप स्वीकृति दें और INR में भुगतान करें।",
         stageLabel: "चरण 2: INR में पारदर्शी लैंडेड लागत उद्धरण"
       },
       {
@@ -283,8 +240,8 @@ const procurementI18n: Record<Language, {
       badge: "हम क्या करते हैं",
       title: "Byalance है ",
       titleHighlight: "आपकी समर्पित वैश्विक खरीद और आयात टीम",
-      desc: "Byalance एक व्यावसायिक परिचालन कंपनी है जो भारतीय स्टार्टअप्स, R&D प्रयोगशालाओं, निर्माताओं और MSMEs को पूरी आयात प्रक्रिया को संभालते हुए दुनिया में कहीं से भी उत्पाद खरीदने में मदद करती है। हम कोई रिटेल मार्जिन जोड़ने वाले वितरक नहीं हैं — हम आपकी अपनी आंतरिक खरीद टीम के रूप में काम करते हैं।",
-      highlight: "ग्राहकों को आपूर्तिकर्ताओं, कूरियर, कस्टम्स या आयात कागजी कार्रवाई से निपटने की आवश्यकता नहीं है। वे केवल हमें एक उत्पाद लिंक भेजते हैं — हम सब कुछ संभालते हैं।",
+      desc: "Byalance अपने स्वयं के व्यवसाय के माध्यम से भारत के बाहर से उत्पाद खरीदता और आयात करता है, पूरी कस्टम्स निकासी संभालता है, और पारदर्शी शुल्क लेकर भारतीय स्टार्टअप्स, R&D प्रयोगशालाओं, निर्माताओं और MSMEs को डिलीवर करता है। हम छिपे हुए मार्जिन जोड़ने वाले व्यापारी नहीं हैं; हम आपकी आउटसोर्स खरीद टीम के रूप में काम करते हैं।",
+      highlight: "ग्राहकों को आपूर्तिकर्ताओं, कूरियर, कस्टम्स या आयात कागजी कार्रवाई से निपटने की आवश्यकता नहीं है। वे केवल हमें एक उत्पाद लिंक भेजते हैं, हम सब कुछ संभालते हैं।",
       cta: "उत्पाद लिंक भेजें"
     },
     servicesScope: {
@@ -311,12 +268,12 @@ const procurementI18n: Record<Language, {
     howItWorks: {
       badge: "6-चरण कार्यप्रवाह",
       title: "वैश्विक खरीद और आयात कैसे काम करता है",
-      desc: "अंतर्राष्ट्रीय घटक चयन से लेकर आपके भारतीय द्वार तक — पूरी तरह से आसान।",
+      desc: "अंतर्राष्ट्रीय घटक चयन से लेकर आपके भारतीय द्वार तक, पूरी तरह से आसान।",
       steps: [
         { step: 1, title: "उत्पाद लिंक, BOM या पार्ट नंबर भेजें", desc: "वैश्विक आपूर्तिकर्ताओं से लिंक भेजें, या अपना बिल ऑफ मटेरियल संलग्न करें।" },
-        { step: 2, title: "अंतिम उद्धरण प्राप्त करें", desc: "हम सभी लैंडेड लागतों (फॉरेक्स, ड्यूटी, शिपिंग, जीएसटी) की गणना करते हैं और INR में एक पारदर्शी उद्धरण भेजते हैं।" },
+        { step: 2, title: "अंतिम उद्धरण प्राप्त करें", desc: "हम सभी लागतों (फॉरेक्स, ड्यूटी, शिपिंग, हमारा शुल्क, जीएसटी) की गणना करते हैं और INR में एक पारदर्शी उद्धरण भेजते हैं।" },
         { step: 3, title: "स्वीकृति दें और भुगतान करें", desc: "उद्धरण को मंजूरी दें और भुगतान स्थानीय रूप से INR में Byalance को स्थानांतरित करें।" },
-        { step: 4, title: "हम वैश्विक स्तर पर खरीद करते हैं", desc: "हम आपकी ओर से अंतर्राष्ट्रीय आपूर्तिकर्ताओं से सीधे भुगतान और खरीद करते हैं।" },
+        { step: 4, title: "हम वैश्विक स्तर पर खरीद करते हैं", desc: "हम अपने भारतीय व्यवसाय के माध्यम से अंतर्राष्ट्रीय आपूर्तिकर्ताओं से भुगतान और आयात करते हैं।" },
         { step: 5, title: "हम सीमा शुल्क और अनुपालन संभालते हैं", desc: "हम HSN वर्गीकरण, सीमा शुल्क घोषणाएं, शुल्क भुगतान और कूरियर क्लीयरेंस संभालते हैं।" },
         { step: 6, title: "भारत में कहीं भी डिलीवरी", desc: "आपका ऑर्डर पूर्ण आयात दस्तावेजों और एक मान्य जीएसटी टैक्स चालान के साथ आपके द्वार पर पहुंचता है।" }
       ]
@@ -350,33 +307,12 @@ const procurementI18n: Record<Language, {
         { title: "औद्योगिक स्वचालन", desc: "PLC, सेंसर और रोबोटिक्स इंटीग्रेटर्स" },
         { title: "विश्वविद्यालय", desc: "अकादमिक इंजीनियरिंग और विज्ञान संकाय" },
         { title: "इंजीनियरिंग टीमें", desc: "प्रोटोटाइपिंग और उत्पाद विकास दल" },
-        { title: "MSMEs", desc: "पूरे भारत में बढ़ते छोटे और मध्यम उद्यम" }
+        { title: "MSMEs", desc: "पूरे भारत में बढ़ते छोटे और मध्यम व्यवसाय" }
       ]
-    },
-    pricing: {
-      badge: "पारदर्शी मूल्य निर्धारण मॉडल",
-      title: "वैश्विक खरीद मूल्य निर्धारण और लैंडेड कोटेशन",
-      desc: "कोई अप्रत्याशित सीमा शुल्क नहीं, कोई विदेशी मुद्रा शुल्क नहीं। आपको INR में एक पारदर्शी मूल्य मिलता है और आप भारत में स्थानीय रूप से भुगतान करते हैं।",
-      boxBadge: "सभी लागतों सहित लैंडेड मूल्य (INR)",
-      boxTitle: "अनुकूलित लैंडेड लागत उद्धरण",
-      boxDesc: "बस अपना उत्पाद लिंक या बिल ऑफ मटेरियल (BOM) साझा करें। Byalance सभी अंतर्राष्ट्रीय चर की गणना करता है और ऑर्डर से पहले आपको एक स्पष्ट INR मूल्य प्रदान करता है।",
-      check1: "पूर्ण इनपुट टैक्स क्रेडिट (ITC) पात्रता के लिए 100% अनुपालन जीएसटी टैक्स चालान जारी किया गया।",
-      check2: "शून्य विदेशी मुद्रा परेशानी: RTGS/NEFT/UPI के माध्यम से स्थानीय रूप से INR में भुगतान करें। हम वैश्विक विक्रेताओं को वायर ट्रांसफर संभालते हैं।",
-      check3: "पूर्ण सीमा शुल्क निकासी: HSN वर्गीकरण, बिल ऑफ एंट्री और कूरियर क्लीयरेंस डेस्क एंड-टू-एंड संचालित।",
-      check4: "बीमित डोरस्टेप डिलीवरी: भारत में आपकी लैब, फ़ैक्टरी या कार्यालय में सीधे एक्सप्रेस कूरियर परिवहन।",
-      breakdownTitle: "उद्धरण ब्रेकडाउन में शामिल हैं",
-      item1: "वैश्विक आपूर्तिकर्ता उत्पाद लागत",
-      item2: "विदेशी मुद्रा और बैंकिंग शुल्क",
-      item3: "भारतीय सीमा शुल्क और उपकर",
-      item4: "एयर फ्रेट और एक्सप्रेस क्लीयरेंस",
-      item5: "ITC के लिए जीएसटी चालान",
-      included: "शामिल",
-      claimable: "दावा योग्य (Claimable)",
-      cta: "आयात मूल्य उद्धरण प्राप्त करें"
     },
     faq: {
       badge: "आपके प्रश्नों के उत्तर",
-      title: "अक्सर पूछे जाने वाले प्रश्न — वैश्विक खरीद और आयात",
+      title: "अक्सर पूछे जाने वाले प्रश्न: वैश्विक खरीद और आयात",
       desc: "उद्धरण, जीएसटी टैक्स चालान, सीमा शुल्क और समर्थित प्लेटफॉर्म पर स्पष्ट विवरण।"
     },
     ctaSection: {
@@ -405,7 +341,7 @@ const procurementI18n: Record<Language, {
       },
       {
         title: "2. INR ನಲ್ಲಿ ಬೆಲೆ ಪಡೆಯಿರಿ ಮತ್ತು ಪಾವತಿಸಿ",
-        desc: "ನಾವು ಎಲ್ಲಾ ವೆಚ್ಚಗಳನ್ನು ಒಳಗೊಂಡ ಸ್ಪಷ್ಟ INR ಬೆಲೆಯನ್ನು ನೀಡುತ್ತೇವೆ. ನೀವು ಅನುಮೋದಿಸಿ INR ನಲ್ಲೇ ಪಾವತಿಸಬಹುದು.",
+        desc: "ನಾವು ಎಲ್ಲಾ ವೆಚ್ಚಗಳು ಮತ್ತು ನಮ್ಮ ಶುಲ್ಕವನ್ನು ಒಳಗೊಂಡ ಸ್ಪಷ್ಟ INR ಬೆಲೆಯನ್ನು ನೀಡುತ್ತೇವೆ. ನೀವು ಅನುಮೋದಿಸಿ INR ನಲ್ಲೇ ಪಾವತಿಸಬಹುದು.",
         stageLabel: "ಹಂತ 2: ಪಾರದರ್ಶಕ INR ಬೆಲೆ ಕೋಟ್"
       },
       {
@@ -418,8 +354,8 @@ const procurementI18n: Record<Language, {
       badge: "ನಾವು ಏನು ಮಾಡುತ್ತೇವೆ",
       title: "Byalance ನಿಮ್ಮ ",
       titleHighlight: "ಸಂಪೂರ್ಣ ಜಾಗತಿಕ ಖರೀದಿ ಮತ್ತು ಆಮದು ಕಾರ್ಯಾಚರಣೆಯ ತಂಡ",
-      desc: "Byalance ಭಾರತೀಯ ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳು, R&D ಲ್ಯಾಬ್‌ಗಳು ಮತ್ತು ಸಣ್ಣ ಉದ್ಯಮಗಳಿಗೆ ಪ್ರಪಂಚದಾದ್ಯಂತ ಉತ್ಪನ್ನಗಳನ್ನು ಖರೀದಿಸಲು ಮತ್ತು ಸಂಪೂರ್ಣ ಆಮದು ಪ್ರಕ್ರಿಯೆಯನ್ನು ನಿರ್ವಹಿಸಲು ನೆರವಾಗುತ್ತದೆ. ನಾವು ಕೇವಲ ಸರಕು ಮಾರಾಟಗಾರರಲ್ಲ — ನಿಮ್ಮ ಸಂಸ್ಥೆಯ ಸ್ವಂತ ಖರೀದಿ ವಿಭಾಗವಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತೇವೆ.",
-      highlight: "ಗ್ರಾಹಕರು ಪೂರೈಕೆದಾರರು, ಕೊರಿಯರ್ ಅಥವಾ ಕಸ್ಟಮ್ಸ್ ದಾಖಲೆಗಳೊಂದಿಗೆ ವ್ಯವಹರಿಸಬೇಕಾಗಿಲ್ಲ. ಕೇವಲ ಲಿಂಕ್ ಕಳುಹಿಸಿದರೆ ಸಾಕು — ನಾವು ಎಲ್ಲವನ್ನೂ ನಿರ್ವಹಿಸುತ್ತೇವೆ.",
+      desc: "Byalance ತನ್ನದೇ ಆದ ವ್ಯಾಪಾರ ಸಂಸ್ಥೆಯ ಮೂಲಕ ಭಾರತದ ಹೊರಗಿನಿಂದ ಉತ್ಪನ್ನಗಳನ್ನು ಖರೀದಿಸಿ ಆಮದು ಮಾಡಿಕೊಳ್ಳುತ್ತದೆ, ಸಂಪೂರ್ಣ ಕಸ್ಟಮ್ಸ್ ಪ್ರಕ್ರಿಯೆಯನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ ಮತ್ತು ಪಾರದರ್ಶಕ ಶುಲ್ಕದೊಂದಿಗೆ ಭಾರತೀಯ ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳು, R&D ಲ್ಯಾಬ್‌ಗಳು, ತಯಾರಕರು ಹಾಗೂ ಸಣ್ಣ ವ್ಯವಹಾರಗಳಿಗೆ ತಲುಪಿಸುತ್ತದೆ.",
+      highlight: "ಗ್ರಾಹಕರು ಪೂರೈಕೆದಾರರು, ಕೊರಿಯರ್ ಅಥವಾ ಕಸ್ಟಮ್ಸ್ ದಾಖಲೆಗಳೊಂದಿಗೆ ವ್ಯವಹರಿಸಬೇಕಾಗಿಲ್ಲ. ಕೇವಲ ಲಿಂಕ್ ಕಳುಹಿಸಿದರೆ ಸಾಕು, ನಾವು ಎಲ್ಲವನ್ನೂ ನಿರ್ವಹಿಸುತ್ತೇವೆ.",
       cta: "ಉತ್ಪನ್ನ ಲಿಂಕ್ ಕಳುಹಿಸಿ"
     },
     servicesScope: {
@@ -449,9 +385,9 @@ const procurementI18n: Record<Language, {
       desc: "ಉತ್ಪನ್ನ ಆಯ್ಕೆಯಿಂದ ನಿಮ್ಮ ಮನೆಬಾಗಿಲಿಗೆ ತಲುಪುವವರೆಗೆ ಅತ್ಯಂತ ಸುಲಭ ಹಂತಗಳು.",
       steps: [
         { step: 1, title: "ಉತ್ಪನ್ನದ ಲಿಂಕ್ ಕಳುಹಿಸಿ", desc: "ಜಾಗತಿಕ ಪೂರೈಕೆದಾರರ ಲಿಂಕ್‌ಗಳನ್ನು ಕಳುಹಿಸಿ." },
-        { step: 2, title: "ಬೆಲೆ ವಿವರ ಪಡೆಯಿರಿ", desc: "ನಾವು ಎಲ್ಲಾ ವೆಚ್ಚಗಳನ್ನು ಲೆಕ್ಕಹಾಕಿ ಸರಳ INR ಬೆಲೆಯನ್ನು ಕಳುಹಿಸುತ್ತೇವೆ." },
+        { step: 2, title: "ಬೆಲೆ ವಿವರ ಪಡೆಯಿರಿ", desc: "ನಾವು ಎಲ್ಲಾ ವೆಚ್ಚಗಳು ಮತ್ತು ನಮ್ಮ ಶುಲ್ಕವನ್ನು ಲೆಕ್ಕಹಾಕಿ ಸರಳ INR ಬೆಲೆಯನ್ನು ಕಳುಹಿಸುತ್ತೇವೆ." },
         { step: 3, title: "ಅನುಮೋದಿಸಿ & ಪಾವತಿಸಿ", desc: "ಬೆಲೆಯನ್ನು ಅನುಮೋದಿಸಿ ಸ್ಥಳೀಯವಾಗಿ INR ನಲ್ಲಿ ಪಾವತಿಸಿ." },
-        { step: 4, title: "ನಾವು ಖರೀದಿಸುತ್ತೇವೆ", desc: "ನಾವು ಅಂತರರಾಷ್ಟ್ರೀಯ ಪೂರೈಕೆದಾರರಿಗೆ ಪಾವತಿಸಿ ಉತ್ಪನ್ನವನ್ನು ಖರೀದಿಸುತ್ತೇವೆ." },
+        { step: 4, title: "ನಾವು ಖರೀದಿಸುತ್ತೇವೆ", desc: "ನಾವು ನಮ್ಮ ಭಾರತೀಯ ವ್ಯಾಪಾರ ಸಂಸ್ಥೆಯ ಮೂಲಕ ವಿದೇಶಿ ಪೂರೈಕೆದಾರರಿಗೆ ಪಾವತಿಸಿ ಆಮದು ಮಾಡಿಕೊಳ್ಳುತ್ತೇವೆ." },
         { step: 5, title: "ಕಸ್ಟಮ್ಸ್ ಕ್ಲಿಯರೆನ್ಸ್", desc: "ನಾವು ಕಸ್ಟಮ್ಸ್ ಪ್ರಕ್ರಿಯೆ ಮತ್ತು ಸುಂಕ ಪಾವತಿಯನ್ನು ನಿರ್ವಹಿಸುತ್ತೇವೆ." },
         { step: 6, title: "ಮನೆಬಾಗಿಲಿಗೆ ತಲುಪುತ್ತದೆ", desc: "ಜಿಎಸ್‌ಟಿ ಇನ್‌ವಾಯ್ಸ್‌ನೊಂದಿಗೆ ಉತ್ಪನ್ನ ನೇರವಾಗಿ ನಿಮ್ಮ ಕೈಸೇರುತ್ತದೆ." }
       ]
@@ -485,33 +421,12 @@ const procurementI18n: Record<Language, {
         { title: "ಇಂಡಸ್ಟ್ರಿಯಲ್ ಆಟೋಮೇಷನ್", desc: "PLC ಮತ್ತು ಸೆನ್ಸಾರ್ ಇಂಟಿಗ್ರೇಟರ್‌ಗಳು" },
         { title: "ವಿಶ್ವವಿದ್ಯಾಲಯಗಳು", desc: "ಎಂಜಿನಿಯರಿಂಗ್ ಮತ್ತು ವಿಜ್ಞಾನ ವಿಭಾಗಗಳು" },
         { title: "ಎಂಜಿನಿಯರಿಂಗ್ ತಂಡಗಳು", desc: "ಪ್ರೋಟೋಟೈಪ್ ಅಭಿವೃದ್ಧಿ ತಂಡಗಳು" },
-        { title: "MSMEಗಳು", desc: "ಬೆಳೆಯುತ್ತಿರುವ ಸಣ್ಣ ಮತ್ತು ಮಧ್ಯಮ ಉದ್ಯಮಗಳು" }
+        { title: "MSMEಗಳು", desc: "ಬೆಳೆಯುತ್ತಿರುವ ಸಣ್ಣ ಮತ್ತು ಮಧ್ಯಮ ವ್ಯವಹಾರಗಳು" }
       ]
-    },
-    pricing: {
-      badge: "ಪಾರದರ್ಶಕ ದರ ಮಾದರಿ",
-      title: "ಜಾಗತಿಕ ಖರೀದಿ ಬೆಲೆ ವಿವರ ಮತ್ತು ಅಂದಾಜು",
-      desc: "ಯಾವುದೇ ಅಡಗಿದ ಕಸ್ಟಮ್ಸ್ ವೆಚ್ಚಗಳಿಲ್ಲ. ಒಂದೇ ಪಾರದರ್ಶಕ INR ಬೆಲೆಯನ್ನು ಪಡೆಯಿರಿ.",
-      boxBadge: "ಸಂಪೂರ್ಣ ವೆಚ್ಚ ಒಳಗೊಂಡ ಬೆಲೆ (INR)",
-      boxTitle: "ಅನುಕೂಲಕರ ಆಮದು ಬೆಲೆ ಕೋಟ್",
-      boxDesc: "ನಿಮ್ಮ ಉತ್ಪನ್ನದ ಲಿಂಕ್ ಅಥವಾ BOM ಹಂಚಿಕೊಳ್ಳಿ. ನಾವು ಎಲ್ಲಾ ಅಂತರರಾಷ್ಟ್ರೀಯ ವೆಚ್ಚಗಳನ್ನು ಲೆಕ್ಕಹಾಕಿ ಸ್ಪಷ್ಟ INR ಬೆಲೆಯನ್ನು ನೀಡುತ್ತೇವೆ.",
-      check1: "ಸಂಪೂರ್ಣ ಇನ್‌ಪುಟ್ ಟ್ಯಾಕ್ಸ್ ಕ್ರೆಡಿಟ್‌ಗಾಗಿ (ITC) 100% ಮಾನ್ಯ ಜಿಎಸ್‌ಟಿ ಇನ್‌ವಾಯ್ಸ್.",
-      check2: "ಸ್ಥಳೀಯವಾಗಿ RTGS/NEFT/UPI ಮೂಲಕ INR ನಲ್ಲಿ ಪಾವತಿಸಿ.",
-      check3: "ಕಸ್ಟಮ್ಸ್ ಕ್ಲಿಯರೆನ್ಸ್ ಮತ್ತು HSN ವರ್ಗೀಕರಣದ ಸಂಪೂರ್ಣ ನಿರ್ವಹಣೆ.",
-      check4: "ನಿಮ್ಮ ಲ್ಯಾಬ್ ಅಥವಾ ಕಚೇರಿಗೆ ಸುರಕ್ಷಿತ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ವಿತರಣೆ.",
-      breakdownTitle: "ಬೆಲೆ ವಿವರ ಒಳಗೊಂಡಿರುವುದು",
-      item1: "ಉತ್ಪನ್ನದ ಮೂಲ ಬೆಲೆ",
-      item2: "ಫೊರೆಕ್ಸ್ ಮತ್ತು ಬ್ಯಾಂಕಿಂಗ್ ಶುಲ್ಕಗಳು",
-      item3: "ಭಾರತೀಯ ಕಸ್ಟಮ್ಸ್ ಸುಂಕ",
-      item4: "ಏರ್ ಫ್ರೈಟ್ ಮತ್ತು ಕೊರಿಯರ್ ಕ್ಲಿಯರೆನ್ಸ್",
-      item5: "ITC ಗಾಗಿ ಜಿಎಸ್‌ಟಿ ಇನ್‌ವಾಯ್ಸ್",
-      included: "ಒಳಗೊಂಡಿದೆ",
-      claimable: "ಕ್ಲೈಮ್ ಮಾಡಬಹುದು",
-      cta: "ಆಮದು ಬೆಲೆ ವಿವರ ಪಡೆಯಿರಿ"
     },
     faq: {
       badge: "ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಗಳು",
-      title: "ಪದೇ ಪದೇ ಕೇಳಲಾಗುವ ಪ್ರಶ್ನೆಗಳು — ಜಾಗತಿಕ ಖರೀದಿ & ಆಮದು",
+      title: "ಪದೇ ಪದೇ ಕೇಳಲಾಗುವ ಪ್ರಶ್ನೆಗಳು: ಜಾಗತಿಕ ಖರೀದಿ & ಆಮದು",
       desc: "ಬೆಲೆ ವಿವರಗಳು, ಜಿಎಸ್‌ಟಿ ಇನ್‌ವಾಯ್ಸ್ ಮತ್ತು ಕಸ್ಟಮ್ಸ್ ಕುರಿತು ಸ್ಪಷ್ಟ ವಿವರಣೆ."
     },
     ctaSection: {
@@ -529,7 +444,7 @@ const procurementI18n: Record<Language, {
     heroTitle: "కొనుగోలు & ",
     heroTitleHighlight: "దిగుమతి పాటింపు (Procurement & Import)",
     heroSubtitle: "మీ అవుట్‌సోర్స్ గ్లోబల్ ప్రోక్యూర్మెంట్ & ఇంపోర్ట్ టీమ్",
-    heroDesc: "కస్టమ్స్ పేపర్‌వర్క్, ఫారెక్స్ వైర్ ట్రాన్స్‌ఫర్‌లు మరియు దిగుమతి ఆలస్యాల గురించి చింతించకండి. నమూనా లేదా ప్రొడక్ట్ లింక్ మాకు పంపండి — మేము అంతర్జాతీయ కొనుగోలు, కస్టమ్స్ క్లియరెన్స్ చేసి జీఎస్టీ టాక్స్ ఇన్వాయిస్‌తో నేరుగా మీ వద్దకు డెలివరీ చేస్తాము.",
+    heroDesc: "కస్టమ్స్ పేపర్‌వర్క్, ఫారెక్స్ వైర్ ట్రాన్స్‌ఫర్‌లు మరియు దిగుమతి ఆలస్యాల గురించి చింతించకండి. నమూనా లేదా ప్రొడక్ట్ లింక్ మాకు పంపండి, మేము అంతర్జాతీయ కొనుగోలు, కస్టమ్స్ క్లియరెన్స్ చేసి జీఎస్టీ టాక్స్ ఇన్వాయిస్‌తో నేరుగా మీ వద్దకు డెలివరీ చేస్తాము.",
     shareWhatsapp: "వాట్సాప్‌లో లింక్ పంపండి",
     requestQuote: "ధర అంచనా పొందండి",
     steps: [
@@ -540,7 +455,7 @@ const procurementI18n: Record<Language, {
       },
       {
         title: "2. INR లో ధర పొందండి & చెల్లించండి",
-        desc: "మేము అన్ని ఖర్చులతో కూడిన స్పష్టమైన INR ధరను అందిస్తాము. మీరు ఆమోదించి INR లోనే చెల్లించవచ్చు.",
+        desc: "మేము అన్ని ఖర్చులు మరియు మా ఫీజుతో కూడిన స్పష్టమైన INR ధరను అందిస్తాము. మీరు ఆమోదించి INR లోనే చెల్లించవచ్చు.",
         stageLabel: "దశ 2: పారదర్శక INR ధర కోట్"
       },
       {
@@ -553,8 +468,8 @@ const procurementI18n: Record<Language, {
       badge: "మేము ఏమి చేస్తాము",
       title: "Byalance మీ ",
       titleHighlight: "గ్లోబల్ ప్రోక్యూర్మెంట్ & ఇంపోర్ట్ ఆపరేషన్స్ టీమ్",
-      desc: "Byalance భారతీయ స్టార్టప్‌లు, R&D ల్యాబ్‌లు మరియు చిన్న పరిశ్రమలకు ప్రపంచవ్యాప్తంగా ప్రొడక్ట్స్ కొనుగోలు చేయడానికి మరియు దిగుమతి ప్రక్రియను నిర్వహించడానికి సహాయం చేస్తుంది. మేము రిటైల్ మార్జిన్లతో కూడిన డిస్ట్రిబ్యూటర్ కాదు — మీ సొంత కంపెనీ కొనుగోలు విభాగంలా పనిచేస్తాము.",
-      highlight: "కస్టమర్లు సరఫరాదారులు, కొరియర్ లేదా కస్టమ్స్ డాక్యుమెంట్లతో శ్రమపడనవసరం లేదు. కేవలం లింక్ పంపితే చాలు — మేమే అంతా చూసుకుంటాము.",
+      desc: "Byalance తన స్వంత వ్యాపార సంస్థ ద్వారా భారతదేశం వెలుపల నుండి ఉత్పత్తులను కొనుగోలు చేసి దిగుమతి చేసుకుంటుంది, కస్టమ్స్ క్లియరెన్స్ పూర్తి చేసి, పారదర్శక ఫీజుతో భారతీయ స్టార్టప్‌లు, R&D ల్యాబ్‌లు, తయారీదారులు మరియు MSMEలకు డెలివరీ చేస్తుంది.",
+      highlight: "కస్టమర్లు సరఫరాదారులు, కొరియర్ లేదా కస్టమ్స్ డాక్యుమెంట్లతో శ్రమపడనవసరం లేదు. కేవలం లింక్ పంపితే చాలు, మేమే అంతా చూసుకుంటాము.",
       cta: "ప్రొడక్ట్ లింక్ పంపండి"
     },
     servicesScope: {
@@ -584,9 +499,9 @@ const procurementI18n: Record<Language, {
       desc: "అంతర్జాతీయ ప్రొడక్ట్ ఎంపిక నుండి మీ ఇంటి వద్దకు చేరే వరకు సులువైన విధానం.",
       steps: [
         { step: 1, title: "ప్రొడక్ట్ లింక్ పంపండి", desc: "అంతర్జాతీయ సరఫరాదారుల లింక్‌లు పంపండి." },
-        { step: 2, title: "ధర అంచనా పొందండి", desc: "మేము అన్ని ఖర్చులను లెక్కించి స్పష్టమైన INR ధరను పంపుతాము." },
+        { step: 2, title: "ధర అంచనా పొందండి", desc: "మేము అన్ని ఖర్చులు మరియు మా ఫీజును లెక్కించి స్పష్టమైన INR ధరను పంపుతాము." },
         { step: 3, title: "ఆమోదించండి & చెల్లించండి", desc: "ధరను ఆమోదించి స్థానికంగా INR లో చెల్లించండి." },
-        { step: 4, title: "మేము కొనుగోలు చేస్తాము", desc: "మేము విదేశీ సరఫరాదారులకు చెల్లించి ప్రొడక్ట్ కొనుగోలు చేస్తాము." },
+        { step: 4, title: "మేము కొనుగోలు చేస్తాము", desc: "మేము మా భారతీయ వ్యాపార సంస్థ ద్వారా విదేశీ సరఫరాదారులకు చెల్లించి దిగుమతి చేసుకుంటాము." },
         { step: 5, title: "కస్టమ్స్ క్లియరెన్స్", desc: "మేము కస్టమ్స్ ప్రక్రియ మరియు పన్ను చెల్లింపులను నిర్వహిస్తాము." },
         { step: 6, title: "మీ వద్దకు చేరుతుంది", desc: "జీఎస్టీ ఇన్వాయిస్‌తో ప్రొడక్ట్ నేరుగా మీ వద్దకు చేరుతుంది." }
       ]
@@ -623,30 +538,9 @@ const procurementI18n: Record<Language, {
         { title: "MSMEలు", desc: "పెరుగుతున్న చిన్న మరియు మధ్య తరహా పరిశ్రమలు" }
       ]
     },
-    pricing: {
-      badge: "పారదర్శక ధరల నమూనా",
-      title: "గ్లోబల్ ప్రోక్యూర్మెంట్ ధరలు & ల్యాండెడ్ కోట్స్",
-      desc: "అదనపు కస్టమ్స్ సుంకాలు ఉండవు. ఒకే పారదర్శక INR ధరను పొందండి.",
-      boxBadge: "అన్ని ఖర్చులతో కూడిన ధర (INR)",
-      boxTitle: "కస్టమ్ ల్యాండెడ్ కాస్ట్ కోట్",
-      boxDesc: "మీ ప్రొడక్ట్ లింక్ లేదా BOM ని షేర్ చేయండి. మేము అన్ని రవాణా, కస్టమ్స్ ఖర్చులను లెక్కించి స్పష్టమైన INR ధరను అందిస్తాము.",
-      check1: "పూర్తి ఇన్‌పుట్ టాక్స్ క్రెడిట్ (ITC) కోసం 100% చెల్లుబాటు అయ్యే జీఎస్టీ ఇన్వాయిస్.",
-      check2: "స్థానికంగా RTGS/NEFT/UPI ద్వారా INR లో చెల్లించండి.",
-      check3: "కస్టమ్స్ క్లియరెన్స్ మరియు HSN వర్గీకరణ పూర్తి నిర్వహణ.",
-      check4: "మీ ల్యాబ్ లేదా ఆఫీస్‌కు సురక్షిత ఎక్స్‌ప్రెస్ డెలివరీ.",
-      breakdownTitle: "ధర వివరణలో ఉన్నవి",
-      item1: "ప్రొడక్ట్ అసలు ధర",
-      item2: "ఫారెక్స్ మరియు బ్యాంకింగ్ ఛార్జీలు",
-      item3: "భారతీయ కస్టమ్స్ డ్యూటీ",
-      item4: "ఎయిర్ ఫ్రైట్ మరియు కొరియర్ క్లియరెన్స్",
-      item5: "ITC కోసం జీఎస్టీ ఇన్వాయిస్",
-      included: "చేర్చబడింది",
-      claimable: "క్లెయిమ్ చేయవచ్చు",
-      cta: "ధర అంచనా పొందండి"
-    },
     faq: {
       badge: "మీ ప్రశ్నలకు సమాధానాలు",
-      title: "తరచుగా అడిగే ప్రశ్నలు — గ్లోబಲ್ ప్రోక్యూర్మెంట్ & ఇంపోర్ట్",
+      title: "తరచుగా అడిగే ప్రశ్నలు: గ్లోబల్ ప్రోక్యూర్మెంట్ & ఇంపోర్ట్",
       desc: "ధర వివరాలు, జీఎస్టీ ఇన్వాయిస్ మరియు కస్టమ్స్ పై స్పష్టత."
     },
     ctaSection: {
@@ -664,7 +558,7 @@ const procurementI18n: Record<Language, {
     heroTitle: "खरेदी आणि ",
     heroTitleHighlight: "आयात अनुपालन (Procurement & Import)",
     heroSubtitle: "तुमची आउटसोर्स केलेली जागतिक खरेदी आणि आयात टीम",
-    heroDesc: "सीमा शुल्क कागदपत्रे, परकीय चलन (Forex) वायर ट्रान्सफर आणि आयात विलंबाची चिंता सोडा. फक्त आम्हाला उत्पादनाची लिंक किंवा BOM पाठवा — आम्ही जागतिक खरेदी, सीमा शुल्क clearance हाताळतो आणि वैध GST टॅक्स इनव्हॉइससह तुमच्या दारापर्यंत डिलिव्हरी करतो.",
+    heroDesc: "सीमा शुल्क कागदपत्रे, परकीय चलन (Forex) वायर ट्रान्सफर आणि आयात विलंबाची चिंता सोडा. फक्त आम्हाला उत्पादनाची लिंक किंवा BOM पाठवा, आम्ही जागतिक खरेदी, सीमा शुल्क clearance हाताळतो आणि वैध GST टॅक्स इनव्हॉइससह तुमच्या दारापर्यंत डिलिव्हरी करतो.",
     shareWhatsapp: "व्हॉट्सॲपवर लिंक पाठवा",
     requestQuote: "कोटेशन मिळवा",
     steps: [
@@ -675,7 +569,7 @@ const procurementI18n: Record<Language, {
       },
       {
         title: "2. INR मध्ये कोटेशन मिळवा व भरणा करा",
-        desc: "आम्ही सर्व खर्चांसह स्पष्ट INR कोटेशन देतो. तुम्ही ते मंजूर करून INR मध्ये भरणा करू शकता.",
+        desc: "आम्ही सर्व खर्च आणि आमच्या शुल्कासह स्पष्ट INR कोटेशन देतो. तुम्ही ते मंजूर करून INR मध्ये भरणा करू शकता.",
         stageLabel: "टप्पा 2: पारदर्शक INR कोटेशन"
       },
       {
@@ -688,8 +582,8 @@ const procurementI18n: Record<Language, {
       badge: "आम्ही काय करतो",
       title: "Byalance तुमची ",
       titleHighlight: "समर्पित जागतिक खरेदी आणि आयात टीम आहे",
-      desc: "Byalance भारतीय स्टार्टअप्स, R&D लॅब्स आणि लहान उद्योगांना जगभरातून उत्पादने खरेदी करण्यात आणि पूर्ण आयात प्रक्रिया हाताळण्यात मदत करते. आम्ही कोणतेही रिटेल मार्जिन जोडणारे डिस्ट्रीब्यूटर नाही — आम्ही तुमच्या कंपनीचा स्वतःचा खरेदी विभाग म्हणून काम करतो.",
-      highlight: "ग्राहकांना पुरवठादार, कुरियर किंवा कस्टम्स कागदपत्रांची चिंता करण्याची गरज नाही. फक्त लिंक पाठवा — सर्व काही आम्ही हाताळतो.",
+      desc: "Byalance स्वतःच्या व्यवसायाद्वारे भारताबाहेरून उत्पादने खरेदी करून आयात करते, संपूर्ण सीमा शुल्क प्रक्रिया हाताळते आणि पारदर्शक शुल्कासह भारतीय स्टार्टअप्स, R&D लॅब्स, उत्पादक व लहान उद्योगांना डिलिव्हरी देते.",
+      highlight: "ग्राहकांना पुरवठादार, कुरियर किंवा कस्टम्स कागदपत्रांची चिंता करण्याची गरज नाही. फक्त लिंक पाठवा, सर्व काही आम्ही हाताळतो.",
       cta: "उत्पादन लिंक पाठवा"
     },
     servicesScope: {
@@ -716,12 +610,12 @@ const procurementI18n: Record<Language, {
     howItWorks: {
       badge: "6-टप्प्यांची प्रक्रिया",
       title: "जागतिक खरेदी आणि आयात कसे कार्य करते",
-      desc: "आंतरराष्ट्रीय घटक निवडीपासून तुमच्या दारापर्यंत — अत्यंत सोपी प्रक्रिया.",
+      desc: "आंतरराष्ट्रीय घटक निवडीपासून तुमच्या दारापर्यंत, अत्यंत सोपी प्रक्रिया.",
       steps: [
         { step: 1, title: "उत्पादन लिंक पाठवा", desc: "जागतिक पुरवठादारांच्या लिंक्स पाठवा." },
-        { step: 2, title: "कोटेशन मिळवा", desc: "आम्ही सर्व खर्च मोजून स्पष्ट INR कोटेशन पाठवतो." },
+        { step: 2, title: "कोटेशन मिळवा", desc: "आम्ही सर्व खर्च आणि आमचे शुल्क मोजून स्पष्ट INR कोटेशन पाठवतो." },
         { step: 3, title: "मंजूर करा व भरणा करा", desc: "कोटेशन मंजूर करून स्थानिक पातळीवर INR मध्ये भरणा करा." },
-        { step: 4, title: "आम्ही खरेदी करतो", desc: "आम्ही परदेशी पुरवठादारांना पेमेंट करून वस्तू खरेदी करतो." },
+        { step: 4, title: "आम्ही खरेदी करतो", desc: "आम्ही आमच्या भारतीय व्यवसायाद्वारे परदेशी पुरवठादारांना पेमेंट करून वस्तू आयात करतो." },
         { step: 5, title: "कस्टम्स क्लिअरन्स", desc: "आम्ही सीमा शुल्क प्रक्रिया आणि शुल्क भरणा हाताळतो." },
         { step: 6, title: "दारापर्यंत पोहोचते", desc: "जीएसटी इनव्हॉइससह उत्पादन थेट तुमच्या हातात पोहोचते." }
       ]
@@ -758,30 +652,9 @@ const procurementI18n: Record<Language, {
         { title: "MSMEs", desc: "वाढणारे लहान व मध्यम उद्योग" }
       ]
     },
-    pricing: {
-      badge: "पारदर्शक दर मॉडेल",
-      title: "जागतिक खरेदी दर आणि लँडेड कोटेशन्स",
-      desc: "कोणतेही लपलेले सीमा शुल्क नाही. एकच पारदर्शक INR कोटेशन मिळवा.",
-      boxBadge: "सर्व खर्चांसह दर (INR)",
-      boxTitle: "कस्टम लँडेड कॉस्ट कोटेशन",
-      boxDesc: "तुमची प्रॉडक्ट लिंक किंवा BOM शेअर करा. आम्ही सर्व आंतरराष्ट्रीय खर्च मोजून स्पष्ट INR दर देतो.",
-      check1: "पूर्ण इनपुट टॅक्स क्रेडिट (ITC) साठी 100% वैध जीएसटी टॅक्स इनव्हॉइस.",
-      check2: "स्थानिक पातळीवर RTGS/NEFT/UPI द्वारे INR मध्ये भरणा करा.",
-      check3: "कस्टम्स क्लिअरन्स आणि HSN वर्गीकरणाचे पूर्ण व्यवस्थापन.",
-      check4: "तुमच्या लॅब किंवा ऑफिसमध्ये सुरक्षित एक्सप्रेस डिलिव्हरी.",
-      breakdownTitle: "दर पत्रकात समाविष्ट",
-      item1: "उत्पादनाची मूळ किंमत",
-      item2: "फॉरेक्स आणि बँकिंग शुल्क",
-      item3: "भारतीय सीमा शुल्क",
-      item4: "एर फ्रेट आणि कूरियर क्लिअरन्स",
-      item5: "ITC साठी जीएसटी इनव्हॉइस",
-      included: "समाविष्ट",
-      claimable: "क्लेम करता येण्याजोगे",
-      cta: "कोटेशन मिळवा"
-    },
     faq: {
       badge: "तुमच्या प्रश्नांची उत्तरे",
-      title: "सतत विचारले जाणारे प्रश्न — जागतिक खरेदी व आयात",
+      title: "सतत विचारले जाणारे प्रश्न: जागतिक खरेदी व आयात",
       desc: "कोटेशन्स, जीएसटी इनव्हॉइस आणि कस्टम्सबद्दल स्पष्ट माहिती."
     },
     ctaSection: {
@@ -799,7 +672,7 @@ const procurementI18n: Record<Language, {
     heroTitle: "கொள்முதல் மற்றும் ",
     heroTitleHighlight: "இறக்குமதி இணக்கம் (Procurement & Import)",
     heroSubtitle: "உங்கள் உலகளாவிய கொள்முதல் மற்றும் இறக்குமதி குழு",
-    heroDesc: "சுங்க ஆவணங்கள், சர்வதேச அந்நிய செலாவணி கொடுப்பனவுகள் மற்றும் இறக்குமதி தாமதங்கள் பற்றி கவலைப்பட வேண்டாம். எங்களுக்கு தயாரிப்பு லிங்க் அனுப்பவும் — நாங்கள் உலகளாவிய கொள்முதல், சுங்க இணக்கத்தை கையாண்டு செல்லுபடியாகும் GST வரி இன்வாய்ஸுடன் உங்கள் வாசலில் விநியோகிக்கிறோம்.",
+    heroDesc: "சுங்க ஆவணங்கள், சர்வதேச அந்நிய செலாவணி கொடுப்பனவுகள் மற்றும் இறக்குமதி தாமதங்கள் பற்றி கவலைப்பட வேண்டாம். எங்களுக்கு தயாரிப்பு லிங்க் அனுப்பவும், நாங்கள் உலகளாவிய கொள்முதல், சுங்க இணக்கத்தை கையாண்டு செல்லுபடியாகும் GST வரி இன்வாய்ஸுடன் உங்கள் வாசலில் விநியோகிக்கிறோம்.",
     shareWhatsapp: "வாட்ஸ்அப்பில் லிங்க் அனுப்பவும்",
     requestQuote: "விலை விவரம் கேட்கவும்",
     steps: [
@@ -810,7 +683,7 @@ const procurementI18n: Record<Language, {
       },
       {
         title: "2. INR இல் விலை பெற்று செலுத்தவும்",
-        desc: "அனைத்து செலவுகளையும் உள்ளடக்கிய தெளிவான INR விலையை நாங்கள் வழங்குகிறோம். நீங்கள் ஒப்புக்கொண்டு INR இல் செலுத்தலாம்.",
+        desc: "அனைத்து செலவுகள் மற்றும் எங்கள் கட்டணத்தை உள்ளடக்கிய தெளிவான INR விலையை நாங்கள் வழங்குகிறோம். நீங்கள் ஒப்புக்கொண்டு INR இல் செலுத்தலாம்.",
         stageLabel: "நிலை 2: வெளிப்படையான INR விலை"
       },
       {
@@ -823,8 +696,8 @@ const procurementI18n: Record<Language, {
       badge: "நாங்கள் என்ன செய்கிறோம்",
       title: "Byalance உங்கள் ",
       titleHighlight: "உலகளாவிய கொள்முதல் மற்றும் இறக்குமதி செயல்பாட்டுக் குழு",
-      desc: "Byalance இந்திய ஸ்டார்ட்அப்கள், R&D ஆய்வகங்கள் மற்றும் சிறு தொழில்களுக்கு உலகம் முழுவதிலுமிருந்து தயாரிப்புகளை வாங்கவும் இறக்குமதி செய்ய உதவவும் செயல்படுகிறது. நாங்கள் விற்பனை வரம்பு சேர்க்கும் விநியோகஸ்தர் அல்ல — உங்கள் நிறுவனத்தின் சொந்த கொள்முதல் பிரிவாகவே செயல்படுகிறோம்.",
-      highlight: "வாடிக்கையாளர்கள் சப்ளையர்கள், கூரியர் அல்லது சுங்க ஆவணங்களை கையாள வேண்டியதில்லை. லிங்க் அனுப்பினால் போதும் — நாங்கள் அனைத்தையும் பார்த்துக்கொள்கிறோம்.",
+      desc: "Byalance தனது சொந்த வணிக நிறுவனத்தின் மூலம் இந்தியாவிற்கு வெளியில் இருந்து தயாரிப்புகளை வாங்கி இறக்குமதி செய்கிறது, சுங்க அனுமதியை கையாண்டு, வெளிப்படையான கட்டணத்துடன் இந்திய ஸ்டார்ட்அப்கள், R&D ஆய்வகங்கள் மற்றும் தொழில்களுக்கு விநியோகிக்கிறது.",
+      highlight: "வாடிக்கையாளர்கள் சப்ளையர்கள், கூரியர் அல்லது சுங்க ஆவணங்களை கையாள வேண்டியதில்லை. லிங்க் அனுப்பினால் போதும், நாங்கள் அனைத்தையும் பார்த்துக்கொள்கிறோம்.",
       cta: "தயாரிப்பு லிங்க் அனுப்பவும்"
     },
     servicesScope: {
@@ -851,12 +724,12 @@ const procurementI18n: Record<Language, {
     howItWorks: {
       badge: "6-படி நிலை செயல்முறை",
       title: "உலகளாவிய கொள்முதல் எவ்வாறு செயல்படுகிறது",
-      desc: "தயாரிப்பு தேர்வில் இருந்து உங்கள் வீட்டு வாசல் வரை — மிகவும் எளிய முறைகள்.",
+      desc: "தயாரிப்பு தேர்வில் இருந்து உங்கள் வீட்டு வாசல் வரை, மிகவும் எளிய முறைகள்.",
       steps: [
         { step: 1, title: "தயாரிப்பு லிங்க் அனுப்பவும்", desc: "சர்வதேச விநியோகஸ்தர்களின் லிங்க்களை அனுப்பவும்." },
-        { step: 2, title: "விலை விவரம் பெறவும்", desc: "அனைத்து செலவுகளையும் கணக்கிட்டு தெளிவான INR விலையை அனுப்புகிறோம்." },
+        { step: 2, title: "விலை விவரம் பெறவும்", desc: "அனைத்து செலவுகள் மற்றும் எங்கள் கட்டணத்தைக் கணக்கிட்டு தெளிவான INR விலையை அனுப்புகிறோம்." },
         { step: 3, title: "ஒப்புக்கொண்டு செலுத்தவும்", desc: "விலையை ஒப்புக்கொண்டு உள்ளூர் முறையில் INR இல் செலுத்தவும்." },
-        { step: 4, title: "நாங்கள் வாங்குகிறோம்", desc: "வெளிநாட்டு விநியோகஸ்தர்களுக்கு செலுத்தி தயாரிப்பை வாங்குகிறோம்." },
+        { step: 4, title: "நாங்கள் வாங்குகிறோம்", desc: "எங்கள் இந்திய வணிக நிறுவனத்தின் மூலம் வெளிநாட்டு விநியோகஸ்தர்களுக்கு செலுத்தி இறக்குமதி செய்கிறோம்." },
         { step: 5, title: "சுங்க அனுமதி", desc: "சுங்க செயல்முறைகள் மற்றும் வரி செலுத்தலை நாங்கள் கையாளுகிறோம்." },
         { step: 6, title: "உங்களை வந்தடையும்", desc: "ஜிஎஸ்டி இன்வாய்ஸுடன் தயாரிப்பு நேரடியாக உங்களிடம் வருகிறது." }
       ]
@@ -893,30 +766,9 @@ const procurementI18n: Record<Language, {
         { title: "MSMEகள்", desc: "வளரும் சிறு மற்றும் நடுத்தர நிறுவனங்கள்" }
       ]
     },
-    pricing: {
-      badge: "வெளிப்படையான விலை மாதிரி",
-      title: "உலகளாவிய கொள்முதல் விலை மற்றும் மதிப்பீடுகள்",
-      desc: "மறைக்கப்பட்ட சுங்க கட்டணங்கள் எதுவும் இல்லை. ஒரே வெளிப்படையான INR விலையைப் பெறுங்கள்.",
-      boxBadge: "அனைத்து செலவுகளும் அடங்கிய விலை (INR)",
-      boxTitle: "சிறப்பு இறக்குமதி விலை விவரம்",
-      boxDesc: "தயாரிப்பு லிங்க் அல்லது BOM ஐப் பகிரவும். அனைத்து சர்வதேச செலவுகளையும் கணக்கிட்டு தெளிவான INR விலையை வழங்குகிறோம்.",
-      check1: "முழு உள்ளீட்டு வரி விலக்கிற்கு (ITC) 100% செல்லுபடியாகும் ஜிஎஸ்டி இன்வாய்ஸ்.",
-      check2: "RTGS/NEFT/UPI மூலம் உள்ளூர் முறையில் INR இல் செலுத்தலாம்.",
-      check3: "சுங்க அனுமதி மற்றும் HSN வகைப்பாட்டின் முழு நிர்வாகம்.",
-      check4: "உங்கள் ஆய்வகம் அல்லது அலுவலகத்திற்கு பாதுகாப்பான விநியோகம்.",
-      breakdownTitle: "விலை விவரத்தில் உள்ளவை",
-      item1: "தயாரிப்பின் அசல் விலை",
-      item2: "அந்நிய செலாவணி & வங்கி கட்டணங்கள்",
-      item3: "இந்திய சுங்க தீர்வை",
-      item4: "விமான சரக்கு & கூரியர் அனுமதி",
-      item5: "ITC க்கான ஜிஎஸ்டி இன்வாய்ஸ்",
-      included: "சேர்க்கப்பட்டுள்ளது",
-      claimable: "பெறக்கூடியது (Claimable)",
-      cta: "விலை விவரம் கேட்கவும்"
-    },
     faq: {
       badge: "உங்கள் கேள்விகளுக்கு பதில்கள்",
-      title: "அடிக்கடி கேட்கப்படும் கேள்விகள் — உலகளாவிய கொள்முதல் & இறக்குமதி",
+      title: "அடிக்கடி கேட்கப்படும் கேள்விகள்: உலகளாவிய கொள்முதல் & இறக்குமதி",
       desc: "விலை விவரங்கள், ஜிஎஸ்டி இன்வாய்ஸ் மற்றும் சுங்கம் பற்றிய தெளிவான தகவல்கள்."
     },
     ctaSection: {
@@ -1615,110 +1467,6 @@ export default function Procurement() {
           </div>
         </section>
 
-        {/* PROCUREMENT PRICING & LANDED COST SECTION */}
-        <section id="pricing" className="py-16 md:py-24 bg-gradient-to-b from-amber-50/50 via-white to-slate-50 border-t border-slate-200">
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center max-w-3xl mx-auto mb-12">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-800 border border-amber-200 mb-3">
-                <CreditCard className="w-3.5 h-3.5 text-amber-600" /> {data.pricing.badge}
-              </span>
-              <h2 className="text-3xl md:text-4xl font-display font-black text-slate-900 tracking-tight mb-4">
-                {data.pricing.title}
-              </h2>
-              <p className="text-slate-600 text-base md:text-lg">
-                {data.pricing.desc}
-              </p>
-            </div>
-
-            <div className="bg-slate-900 text-white rounded-3xl p-8 md:p-12 shadow-2xl relative overflow-hidden border border-amber-800/40">
-              <div className="absolute top-0 right-0 w-80 h-80 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
-
-              <div className="grid md:grid-cols-12 gap-8 items-center relative z-10">
-                <div className="md:col-span-7 space-y-6">
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/30 text-xs font-bold uppercase tracking-wider">
-                    <Box className="w-3.5 h-3.5" /> {data.pricing.boxBadge}
-                  </div>
-
-                  <h3 className="text-2xl md:text-3xl font-extrabold text-white">
-                    {data.pricing.boxTitle}
-                  </h3>
-
-                  <p className="text-slate-300 text-sm leading-relaxed">
-                    {data.pricing.boxDesc}
-                  </p>
-
-                  <div className="space-y-3 pt-2">
-                    <div className="flex items-start gap-3 text-sm text-slate-200">
-                      <div className="w-5 h-5 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
-                        <Check className="w-3.5 h-3.5" strokeWidth={3} />
-                      </div>
-                      <span>{data.pricing.check1}</span>
-                    </div>
-
-                    <div className="flex items-start gap-3 text-sm text-slate-200">
-                      <div className="w-5 h-5 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
-                        <Check className="w-3.5 h-3.5" strokeWidth={3} />
-                      </div>
-                      <span>{data.pricing.check2}</span>
-                    </div>
-
-                    <div className="flex items-start gap-3 text-sm text-slate-200">
-                      <div className="w-5 h-5 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
-                        <Check className="w-3.5 h-3.5" strokeWidth={3} />
-                      </div>
-                      <span>{data.pricing.check3}</span>
-                    </div>
-
-                    <div className="flex items-start gap-3 text-sm text-slate-200">
-                      <div className="w-5 h-5 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
-                        <Check className="w-3.5 h-3.5" strokeWidth={3} />
-                      </div>
-                      <span>{data.pricing.check4}</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="md:col-span-5 bg-slate-950/80 border border-amber-700/40 rounded-2xl p-6 sm:p-8 flex flex-col justify-between h-full">
-                  <div>
-                    <span className="text-xs font-bold uppercase tracking-widest text-amber-400 block mb-2">{data.pricing.breakdownTitle}</span>
-                    <ul className="space-y-2.5 text-xs text-slate-300 mb-6">
-                      <li className="flex items-center justify-between border-b border-slate-800 pb-2">
-                        <span>{data.pricing.item1}</span>
-                        <span className="font-bold text-white">{data.pricing.included}</span>
-                      </li>
-                      <li className="flex items-center justify-between border-b border-slate-800 pb-2">
-                        <span>{data.pricing.item2}</span>
-                        <span className="font-bold text-white">{data.pricing.included}</span>
-                      </li>
-                      <li className="flex items-center justify-between border-b border-slate-800 pb-2">
-                        <span>{data.pricing.item3}</span>
-                        <span className="font-bold text-white">{data.pricing.included}</span>
-                      </li>
-                      <li className="flex items-center justify-between border-b border-slate-800 pb-2">
-                        <span>{data.pricing.item4}</span>
-                        <span className="font-bold text-white">{data.pricing.included}</span>
-                      </li>
-                      <li className="flex items-center justify-between border-b border-slate-800 pb-2">
-                        <span>{data.pricing.item5}</span>
-                        <span className="font-bold text-emerald-400">{data.pricing.claimable}</span>
-                      </li>
-                    </ul>
-                  </div>
-
-                  <a
-                    href="https://wa.me/917406296116?text=Hi%20Byalance%2C%20I%20want%20to%20get%20a%20landed%20procurement%20quote."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-black uppercase text-xs tracking-wider px-6 py-4 rounded-xl shadow-lg transition-all text-center"
-                  >
-                    {data.pricing.cta} <ArrowRight className="w-4 h-4" />
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* FAQS */}
         <section id="faqs" className="py-16 md:py-24 bg-slate-50 border-t border-slate-200/80">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1803,7 +1551,7 @@ export default function Procurement() {
       </div>
       
       {/* Dynamic JSON-LD structured data for indexers and crawlers */}
-      <FAQSchema faqs={procurementFAQs} title="Frequently Asked Questions — Byalance Global Procurement & Import" />
+      <FAQSchema faqs={procurementFAQs} title="Frequently Asked Questions: Byalance Global Procurement & Import" />
     </>
   );
 }

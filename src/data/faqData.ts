@@ -1,5 +1,5 @@
 /**
- * FAQ DATA — SEO + AEO + GEO Optimized
+ * FAQ DATA: SEO + AEO + GEO Optimized
  * =====================================
  * All questions are phrased as real search queries.
  * Structured for Schema.org (JSON-LD) and visual Accordion UI.
@@ -27,17 +27,17 @@ export const homeFAQs: FAQItem[] = [
   {
     question: 'What services does Byalance offer?',
     answer:
-      'Byalance offers end-to-end Global Procurement & Import Compliance, accounting, tax compliance, and business operations services for Indian startups, MSMEs, and global enterprises(EOR India Only). Our core solutions include Procurement, Accounting & Bookkeeping, GST Filing & Compliance, TDS Management, Income Tax Return (ITR) Filing, Payroll Processing, Employer of Record (EOR India). We serve clients across India and globally from our base in Bengaluru, Karnataka.',
+      'Byalance provides end-to-end Global Procurement & Import Compliance backed by supporting Accounting & Bookkeeping, GST Filing & Compliance, TDS Management, Income Tax Return (ITR) Filing, Payroll Processing, and Employer of Record (EOR India). We serve clients across India and globally from our base in Bengaluru, Karnataka.',
   },
   {
-    question: 'How much does Byalance charge per month?',
+    question: 'How does Byalance quote for Global Procurement & other services?',
     answer:
-      'Byalance pricing is transparent: Starter Plan starts at ₹1,999/month (GST & basic bookkeeping), Growth Plan ranges from ₹7,499–₹14,999/month (GST, TDS, full accounting & financial reports), and Pro Plan is ₹15,499–₹20,000+/month (GST, TDS, payroll & dedicated priority support). EOR India service is a flat $89/employee/month. Global Procurement offers itemized landed cost quotes in INR with 100% GST Tax Invoice pass-through.',
+      'For Global Procurement & Import Compliance, simply share a product link, BOM, or part number to receive an itemized quote in INR covering supplier cost, forex transfer, customs duty, shipping, our service fee, and a 100% compliant GST Tax Invoice. Supporting accounting, GST, TDS, payroll, and EOR engagements are quoted transparently based on your business requirements via WhatsApp or consultation.',
   },
   {
-    question: 'Is Byalance a accounting firm?',
+    question: 'Does Byalance handle procurement and compliance operations online?',
     answer:
-      'Yes. Byalance is a accounting and business operations firm. All services are delivered online — you share documents via WhatsApp, email, or secure folder, and our certified team handles reconciliations, filings, payroll, EOR, and procurement compliance. You get enterprise-grade execution at transparent pricing without physical office visits.',
+      'Yes. Byalance operates as a digital-first procurement and business compliance partner. You share product links, BOMs, or compliance documents via WhatsApp, email, or secure folder, and our specialist operations team handles global sourcing, customs clearances, reconciliations, filings, payroll, and EOR without requiring physical office visits.',
   },
   {
     question: 'Which cities and countries does Byalance serve?',
@@ -47,7 +47,7 @@ export const homeFAQs: FAQItem[] = [
   {
     question: 'Can Byalance handle accounting, payroll, and procurement for my startup?',
     answer:
-      'Absolutely. Byalance specializes in startups, hardware innovators, R&D labs, and growing SMEs. We set up your books from scratch, handle GST/TDS registrations, manage monthly payroll, hire local talent legally via EOR, and procure global parts or components with customs clearance — so you can focus on scale instead of administrative hurdles.',
+      'Absolutely. Byalance specializes in startups, hardware innovators, R&D labs, and growing SMEs. We set up your books from scratch, handle GST/TDS registrations, manage monthly payroll, hire local talent legally via EOR, and procure global parts or components with customs clearance so you can focus on scale instead of administrative hurdles.',
   },
   {
     question: 'How does Byalance Employer of Record (EOR India) work?',
@@ -57,7 +57,7 @@ export const homeFAQs: FAQItem[] = [
   {
     question: 'How does Byalance Global Procurement & Import Compliance work?',
     answer:
-      'Byalance acts as your outsourced global procurement operations team. Indian startups and R&D labs share a product link, BOM, or part number from any global supplier, and we provide a total landed cost quote in INR, handle international wire payments, customs clearance, HSN classification, and deliver to your doorstep with a valid GST Tax Invoice for Input Tax Credit (ITC).',
+      'Byalance procures and imports products from outside India using our own Indian business entity. Indian startups and R&D labs share a product link, BOM, or part number from any global supplier, and we provide a total INR quote covering landed costs and our service fee, handle forex payments and customs clearance, and deliver to your doorstep with a valid GST Tax Invoice for Input Tax Credit (ITC).',
   },
   {
     question: 'Does Byalance work with Tally, Zoho, or QuickBooks?',
@@ -78,7 +78,7 @@ export const gstFAQs: FAQItem[] = [
   {
     question: 'Who needs to register for GST in India?',
     answer:
-      'GST registration is mandatory if your annual turnover exceeds ₹40 lakh (goods) or ₹20 lakh (services), or ₹10 lakh in special category states. It is also compulsory for e-commerce sellers, inter-state suppliers, and businesses making taxable supplies regardless of turnover. Byalance handles the entire registration process — from document collection to GSTIN issuance.',
+      'GST registration is mandatory if your annual turnover exceeds ₹40 lakh (goods) or ₹20 lakh (services), or ₹10 lakh in special category states. It is also compulsory for e-commerce sellers, inter-state suppliers, and businesses making taxable supplies regardless of turnover. Byalance handles the entire registration process, from document collection to GSTIN issuance.',
   },
   {
     question: 'What is the penalty for late GST filing in India?',
@@ -93,7 +93,7 @@ export const gstFAQs: FAQItem[] = [
   {
     question: 'What is the difference between GSTR-1, GSTR-3B, and GSTR-9?',
     answer:
-      'GSTR-1 reports outward supplies (sales) — filed monthly or quarterly. GSTR-3B is a monthly summary return showing tax liability and ITC claimed — payment is made here. GSTR-9 is the annual GST return reconciling the whole financial year\'s data. Byalance files all three accurately and ensures GSTR-1 and GSTR-3B are reconciled before each submission.',
+      'GSTR-1 reports outward supplies (sales), filed monthly or quarterly. GSTR-3B is a monthly summary return showing tax liability and ITC claimed, where payment is made. GSTR-9 is the annual GST return reconciling the whole financial year\'s data. Byalance files all three accurately and ensures GSTR-1 and GSTR-3B are reconciled before each submission.',
   },
   {
     question: 'Can I claim Input Tax Credit on all my purchases?',
@@ -108,12 +108,12 @@ export const gstFAQs: FAQItem[] = [
   {
     question: 'How do I switch from Composition Scheme to Regular GST?',
     answer:
-      'To switch from Composition to Regular GST, you must file Form GST CMP-04 on the GSTN portal and begin filing GSTR-1 and GSTR-3B from the next month. You will also need to reverse ITC on opening stock. Byalance manages the entire transition — filing the withdrawal application, restructuring your compliance calendar, and updating your invoice format.',
+      'To switch from Composition to Regular GST, you must file Form GST CMP-04 on the GSTN portal and begin filing GSTR-1 and GSTR-3B from the next month. You will also need to reverse ITC on opening stock. Byalance manages the entire transition, including filing the withdrawal application, restructuring your compliance calendar, and updating your invoice format.',
   },
   {
     question: 'What GST services does Byalance provide in Bengaluru and across India?',
     answer:
-      'Byalance provides complete GST compliance services across India — including GST registration, monthly GSTR-1 and GSTR-3B filing, GSTR-9 annual return, ITC reconciliation (2B vs books), e-invoicing setup, e-way bill management, and resolution of GST notices and demands. We serve clients in JP Nagar, Koramangala, Whitefield, HSR Layout, Mumbai, Delhi, Hyderabad, and all parts of India.',
+      'Byalance provides complete GST compliance services across India, including GST registration, monthly GSTR-1 and GSTR-3B filing, GSTR-9 annual return, ITC reconciliation (2B vs books), e-invoicing setup, e-way bill management, and resolution of GST notices and demands. We serve clients in JP Nagar, Koramangala, Whitefield, HSR Layout, Mumbai, Delhi, Hyderabad, and all parts of India.',
   },
 ];
 
@@ -144,7 +144,7 @@ export const itrFAQs: FAQItem[] = [
   {
     question: 'What is Form 26AS, AIS, and TIS and why match them before filing?',
     answer:
-      'Form 26AS is a tax statement showing TDS deducted, advance tax paid, and self-assessment tax. AIS (Annual Information Statement) and TIS (Taxpayer Information Summary) track interest, dividends, stock trades, and crypto transactions. The Income Tax Department matches your ITR against these reports — any mismatch can trigger a scrutiny notice. Byalance cross-checks all three before filing.',
+      'Form 26AS is a tax statement showing TDS deducted, advance tax paid, and self-assessment tax. AIS (Annual Information Statement) and TIS (Taxpayer Information Summary) track interest, dividends, stock trades, and crypto transactions. The Income Tax Department matches your ITR against these reports, and any mismatch can trigger a scrutiny notice. Byalance cross-checks all three before filing.',
   },
   {
     question: 'What deductions can I claim to reduce my income tax?',
@@ -152,7 +152,7 @@ export const itrFAQs: FAQItem[] = [
       'Key deductions include: Section 80C (up to ₹1.5 lakh for PPF, ELSS, LIC, home loan principal); Section 80D (health insurance premiums up to ₹25,000–₹50,000); Section 24(b) (home loan interest up to ₹2 lakh); HRA exemption for rent paid; Section 80G for donations. Note these are available under the old tax regime. Byalance advises on the optimal regime (old vs new) for your income profile every year.',
   },
   {
-    question: 'I received an income tax notice — how can Byalance help?',
+    question: 'I received an income tax notice. How can Byalance help?',
     answer:
       'Do not ignore an income tax notice. Common notices include Section 143(1) for minor mismatches, Section 139(9) for defective returns, and Section 143(2) for scrutiny. Byalance reviews the notice, identifies the cause, prepares the response with supporting documents, and files it on the income tax portal within the due date.',
   },
@@ -170,7 +170,7 @@ export const tdsFAQs: FAQItem[] = [
   {
     question: 'What is TDS and who needs to deduct it?',
     answer:
-      'TDS (Tax Deducted at Source) is a mechanism where the payer deducts tax at specified rates before making certain payments — such as salary, rent, contractor fees, professional charges, and interest. Any business or individual whose accounts are audited, or who pays rent above ₹2.4 lakh/year, must deduct TDS. Byalance determines your exact TDS obligations and sets up a compliance system from day one.',
+      'TDS (Tax Deducted at Source) is a mechanism where the payer deducts tax at specified rates before making certain payments such as salary, rent, contractor fees, professional charges, and interest. Any business or individual whose accounts are audited, or who pays rent above ₹2.4 lakh/year, must deduct TDS. Byalance determines your exact TDS obligations and sets up a compliance system from day one.',
   },
   {
     question: 'What is the penalty for not deducting or depositing TDS?',
@@ -180,12 +180,12 @@ export const tdsFAQs: FAQItem[] = [
   {
     question: 'When is TDS due to be deposited to the government?',
     answer:
-      'TDS deducted in any month (except March) must be deposited to the government by the 7th of the following month. For March deductions, the due date is 30th April. TDS returns (Form 24Q for salary, 26Q for non-salary) are filed quarterly — due on 31st July, 31st October, 31st January, and 31st May respectively. Byalance manages all challan payments and quarterly filings.',
+      'TDS deducted in any month (except March) must be deposited to the government by the 7th of the following month. For March deductions, the due date is 30th April. TDS returns (Form 24Q for salary, 26Q for non-salary) are filed quarterly, due on 31st July, 31st October, 31st January, and 31st May respectively. Byalance manages all challan payments and quarterly filings.',
   },
   {
     question: 'What are Form 16 and Form 16A?',
     answer:
-      'Form 16 is the TDS certificate issued by an employer to an employee for TDS deducted on salary — it contains salary details and tax computation. Form 16A is the TDS certificate for non-salary payments (contractor fees, rent, professional charges, etc.). Both must be issued within specified deadlines after the end of the financial year. Byalance generates both forms and ensures they are issued to payees on time.',
+      'Form 16 is the TDS certificate issued by an employer to an employee for TDS deducted on salary, containing salary details and tax computation. Form 16A is the TDS certificate for non-salary payments (contractor fees, rent, professional charges, etc.). Both must be issued within specified deadlines after the end of the financial year. Byalance generates both forms and ensures they are issued to payees on time.',
   },
   {
     question: 'What is TAN and how do I apply for one?',
@@ -193,9 +193,9 @@ export const tdsFAQs: FAQItem[] = [
       'TAN (Tax Deduction and Collection Account Number) is a 10-digit alphanumeric number mandatory for every entity required to deduct TDS. Without TAN, you cannot file TDS returns or deposit TDS challans. Applications are made through the NSDL portal using Form 49B. Byalance handles the entire TAN application process and typically secures your TAN within 7–10 working days.',
   },
   {
-    question: 'I have a TDS default from a previous year — can Byalance fix it?',
+    question: 'I have a TDS default from a previous year. Can Byalance fix it?',
     answer:
-      'Yes. Byalance specialises in resolving prior TDS defaults — including unpaid interest, late filing fees under Section 234E, and demand notices from TRACES. We file correction statements, compute outstanding interest, assist with voluntary payment, and help respond to intimations from the Assessing Officer.',
+      'Yes. Byalance specialises in resolving prior TDS defaults, including unpaid interest, late filing fees under Section 234E, and demand notices from TRACES. We file correction statements, compute outstanding interest, assist with voluntary payment, and help respond to intimations from the Assessing Officer.',
   },
   {
     question: 'What is Section 194N cash withdrawal TDS?',
@@ -229,9 +229,9 @@ export const payrollFAQs: FAQItem[] = [
       'ESI (Employees\' State Insurance) is a social security scheme for employees earning up to ₹21,000/month. It is mandatory for businesses with 10 or more employees (20 in some states). Employee contribution is 0.75% and employer contribution is 3.25% of gross wages. Byalance manages ESI registration, monthly contributions, and half-yearly return filing.',
   },
   {
-    question: 'How much does payroll outsourcing cost with Byalance?',
+    question: 'How does payroll outsourcing quoting work with Byalance?',
     answer:
-      'Byalance offers payroll processing as part of the Growth Plan (₹7,499–₹14,999/month) and Pro Plan (₹15,499–₹20,000+/month), or as a standalone service. Pricing depends on employee count and statutory filing requirements. For a custom quote based on your headcount and compliance obligations, WhatsApp us at +91 74062 96116.',
+      'Byalance offers payroll processing either alongside your compliance workflow or as a standalone supporting service. Quotes depend on employee count and statutory filing requirements. For a custom quote based on your headcount and compliance obligations, WhatsApp us at +91 74062 96116.',
   },
   {
     question: 'What is Professional Tax and which states require it?',
@@ -241,12 +241,12 @@ export const payrollFAQs: FAQItem[] = [
   {
     question: 'What is Full and Final Settlement (F&F) in payroll?',
     answer:
-      'Full and Final Settlement is the process of computing and paying all amounts owed to an employee on their last working day — including pending salary, earned leave encashment, gratuity (if applicable), reimbursements, and deduction of any advances. Byalance prepares the F&F computation statement, ensures tax is correctly deducted on the terminal payout, and issues the relieving documents.',
+      'Full and Final Settlement is the process of computing and paying all amounts owed to an employee on their last working day, including pending salary, earned leave encashment, gratuity (if applicable), reimbursements, and deduction of any advances. Byalance prepares the F&F computation statement, ensures tax is correctly deducted on the terminal payout, and issues the relieving documents.',
   },
   {
     question: 'Can Byalance handle payroll for remote or contractual employees?',
     answer:
-      'Yes. Byalance manages payroll for all employee types — full-time, part-time, contractual, and remote workers. For contractors, we handle TDS under Section 194C on fees paid, ensuring 26Q compliance. For remote employees across states, we account for varying PT slabs and ensure PF/ESI applicability is correctly assessed for each individual.',
+      'Yes. Byalance manages payroll for all employee types: full-time, part-time, contractual, and remote workers. For contractors, we handle TDS under Section 194C on fees paid, ensuring 26Q compliance. For remote employees across states, we account for varying PT slabs and ensure PF/ESI applicability is correctly assessed for each individual.',
   },
   {
     question: 'How does Byalance ensure statutory compliance for monthly payroll?',
@@ -262,32 +262,32 @@ export const accountingFAQs: FAQItem[] = [
   {
     question: 'What is the difference between accounting and bookkeeping?',
     answer:
-      'Bookkeeping is the systematic recording of daily financial transactions — sales, purchases, payments, receipts. Accounting is the broader process of summarising, interpreting, and reporting that data — producing P&L statements, balance sheets, and tax-ready financials. Byalance handles both: clean bookkeeping on a monthly basis and formal accounting reports for compliance and business decisions.',
+      'Bookkeeping is the systematic recording of daily financial transactions: sales, purchases, payments, and receipts. Accounting is the broader process of summarising, interpreting, and reporting that data to produce P&L statements, balance sheets, and tax-ready financials. Byalance handles both: clean bookkeeping on a monthly basis and formal accounting reports for compliance and business decisions.',
   },
   {
     question: 'How often should a small business do bookkeeping?',
     answer:
-      'Small businesses should ideally do bookkeeping monthly. Quarterly or annual bookkeeping leads to backlogs, missed GST reconciliations, incorrect TDS filings, and poor cash flow visibility. Byalance works on a monthly cadence — all entries are recorded, bank statements reconciled, and reports shared within the first 10 working days of each month.',
+      'Small businesses should ideally do bookkeeping monthly. Quarterly or annual bookkeeping leads to backlogs, missed GST reconciliations, incorrect TDS filings, and poor cash flow visibility. Byalance works on a monthly cadence: all entries are recorded, bank statements reconciled, and reports shared within the first 10 working days of each month.',
   },
   {
     question: 'What accounting software does Byalance use?',
     answer:
-      'Byalance works with Tally Prime, Zoho Books, QuickBooks Online, and Excel-based setups. We adapt to your existing software rather than forcing a change. If you are starting from scratch, we recommend and set up the right tool based on your turnover, GST obligations, and team size — at no extra cost.',
+      'Byalance works with Tally Prime, Zoho Books, QuickBooks Online, and Excel-based setups. We adapt to your existing software rather than forcing a change. If you are starting from scratch, we recommend and set up the right tool based on your turnover, GST obligations, and team size at no extra cost.',
   },
   {
     question: 'What is bank reconciliation and why is it important?',
     answer:
-      'Bank reconciliation is the process of matching your accounting records with your bank statement to identify discrepancies — such as unrecorded transactions, bounced cheques, or bank charges. Without monthly reconciliation, your books may show incorrect cash balances leading to wrong GST filings or cash flow mismanagement. Byalance performs bank reconciliation every month as standard.',
+      'Bank reconciliation is the process of matching your accounting records with your bank statement to identify discrepancies such as unrecorded transactions, bounced cheques, or bank charges. Without monthly reconciliation, your books may show incorrect cash balances leading to wrong GST filings or cash flow mismanagement. Byalance performs bank reconciliation every month as standard.',
   },
   {
     question: 'What financial reports does Byalance prepare?',
     answer:
-      'Byalance prepares the full set of standard financial statements: Profit & Loss Account (Income Statement), Balance Sheet, Cash Flow Statement, Trial Balance, Accounts Receivable Aging, Accounts Payable Aging, and Bank Reconciliation Report. Growth and Pro plan clients also receive monthly MIS (Management Information System) reports for business performance tracking.',
+      'Byalance prepares the full set of standard financial statements: Profit & Loss Account (Income Statement), Balance Sheet, Cash Flow Statement, Trial Balance, Accounts Receivable Aging, Accounts Payable Aging, and Bank Reconciliation Report, along with monthly MIS (Management Information System) reporting when needed.',
   },
   {
     question: 'How does Byalance handle data security for my financial records?',
     answer:
-      'Byalance treats client financial data with strict confidentiality. Documents are shared through encrypted channels (WhatsApp or email with password protection), and access is restricted to the assigned accountant. We follow a strict data handling policy — you can review our full Data Handling Policy on the website. We do not share your data with third parties under any circumstances.',
+      'Byalance treats client financial data with strict confidentiality. Documents are shared through encrypted channels (WhatsApp or email with password protection), and access is restricted to the assigned accountant. We follow a strict data handling policy, which you can review on the website. We do not share your data with third parties under any circumstances.',
   },
   {
     question: 'Can Byalance clean up messy books from previous years?',
@@ -344,17 +344,17 @@ export const procurementFAQs: FAQItem[] = [
   {
     question: 'What is Byalance Procurement & Import Compliance service?',
     answer:
-      'Byalance acts as your outsourced global procurement and import team. We are a business operations company that helps Indian startups, R&D labs, manufacturers, and SMEs procure products from anywhere in the world and handles the complete import process, customs clearance, HSN classification, supplier payments, and domestic delivery with a GST tax invoice.',
+      'Byalance procures and imports products from outside India using our own Indian business entity, then delivers them to Indian startups, R&D labs, manufacturers, and SMEs by charging a transparent service fee. We handle overseas supplier payments, customs clearance, HSN classification, and domestic delivery with a GST tax invoice.',
   },
   {
     question: 'How does the product procurement process work?',
     answer:
-      'It works in 6 simple steps: 1. You share a product link, BOM (Bill of Materials), or part number. 2. We send you a final landed cost quote in INR. 3. You approve and pay in INR. 4. We procure globally from the supplier. 5. We handle customs clearance, HSN classification, import duty, and compliance paperwork. 6. Delivered directly to your doorstep anywhere in India with a valid GST Tax Invoice.',
+      'It works in 6 simple steps: 1. You share a product link, BOM (Bill of Materials), or part number. 2. We send you a final quote in INR covering landed cost and our fee. 3. You approve and pay in INR. 4. We procure and import from overseas through our business. 5. We handle customs clearance, HSN classification, import duty, and compliance paperwork. 6. Delivered directly to your doorstep anywhere in India with a valid GST Tax Invoice.',
   },
   {
     question: 'Do I need an IEC (Import Export Code) or prior import experience?',
     answer:
-      'No prior import experience or IEC is required. Byalance manages the entire import lifecycle under our compliant operational setup. You don\'t have to deal with customs officers, DHL/FedEx/UPS clearance desks, international wire transfers, or complicated shipping documentation. You simply send us a link and receive the product at your door.',
+      'No prior import experience or IEC is required. Byalance procures and imports the goods under our own business entity and IEC, managing customs clearance, courier desks, and international wire transfers before delivering domestically to your door.',
   },
   {
     question: 'Can I claim GST Input Tax Credit (ITC) on imported products?',

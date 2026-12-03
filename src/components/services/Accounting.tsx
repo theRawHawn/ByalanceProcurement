@@ -399,7 +399,7 @@ const Accounting = () => {
           </div>
         </div>
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
-          <FAQSchema faqs={accountingFAQs} title="Accounting & Bookkeeping — Frequently Asked Questions" />
+          <FAQSchema faqs={accountingFAQs} title="Accounting & Bookkeeping: Frequently Asked Questions" />
         </div>
       </div>
     </>

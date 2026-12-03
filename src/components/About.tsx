@@ -275,11 +275,11 @@ export default function About() {
 
   return (
     <section id="about" className="py-10 sm:py-32 bg-white relative overflow-hidden">
-      {/* About Section — Full Background Doodles */}
+      {/* About Section - Full Background Doodles */}
       <div className="absolute inset-0 pointer-events-none select-none z-0 overflow-hidden">
 
         {/* ── ROW 1: TOP ── */}
-        {/* Trophy — edge left */}
+        {/* Trophy - edge left */}
         <div className="absolute left-[3%] top-[6%] hidden md:block animate-float-2 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={localTranslation.tooltips.excellence}>
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <path d="M34,18 L66,18 L66,50 C66,66 50,74 50,74 C50,74 34,66 34,50 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
@@ -289,7 +289,7 @@ export default function About() {
             <rect x="34" y="84" width="32" height="6" rx="3" stroke="currentColor" strokeWidth="2" />
           </svg>
         </div>
-        {/* Rupee coin — inner left top */}
+        {/* Rupee coin - inner left top */}
         <div className="absolute left-[22%] top-[4%] hidden lg:block animate-float-4 opacity-[0.08]" style={{animationDelay:'1.4s'}}>
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <circle cx="50" cy="50" r="38" stroke="currentColor" strokeWidth="2.5" />
@@ -297,7 +297,7 @@ export default function About() {
             <text x="34" y="62" fontFamily="sans-serif" fontWeight="900" fontSize="28" fill="currentColor">₹</text>
           </svg>
         </div>
-        {/* Passbook — center top */}
+        {/* Passbook - center top */}
         <div className="absolute left-[43%] top-[3%] hidden lg:block animate-float-3 opacity-[0.07]" style={{animationDelay:'0.6s'}}>
           <svg viewBox="0 0 80 110" className="w-12 h-16 text-slate-700 fill-none">
             <rect x="4" y="4" width="72" height="102" rx="5" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -311,7 +311,7 @@ export default function About() {
             <line x1="40" y1="24" x2="40" y2="106" stroke="currentColor" strokeWidth="1" />
           </svg>
         </div>
-        {/* Bank building — inner right top */}
+        {/* Bank building - inner right top */}
         <div className="absolute right-[20%] top-[5%] hidden lg:block animate-float-5 opacity-[0.08]" style={{animationDelay:'2.1s'}}>
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <path d="M8,36 L50,10 L92,36 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
@@ -323,7 +323,7 @@ export default function About() {
             <rect x="68" y="44" width="10" height="28" stroke="currentColor" strokeWidth="1.5" />
           </svg>
         </div>
-        {/* Target bullseye — edge right */}
+        {/* Target bullseye - edge right */}
         <div className="absolute right-[3%] top-[7%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={localTranslation.tooltips.mission}>
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <circle cx="50" cy="50" r="34" stroke="currentColor" strokeWidth="2" />
@@ -335,7 +335,7 @@ export default function About() {
         </div>
 
         {/* ── ROW 2: MIDDLE ── */}
-        {/* Calendar — edge left */}
+        {/* Calendar - edge left */}
         <div className="absolute left-[3%] top-[42%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={localTranslation.tooltips.timely}>
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <rect x="16" y="24" width="68" height="58" rx="6" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -349,14 +349,14 @@ export default function About() {
             <circle cx="50" cy="72" r="4" fill="currentColor" />
           </svg>
         </div>
-        {/* Handshake — inner left mid */}
+        {/* Handshake - inner left mid */}
         <div className="absolute left-[24%] top-[44%] hidden lg:block animate-float-3 opacity-[0.08]" style={{animationDelay:'1.8s'}}>
           <svg viewBox="0 0 100 100" className="w-12 h-12 text-slate-700 fill-none">
             <path d="M12,55 L30,38 L44,38 L50,32 L56,38 L70,38 L88,55" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
             <path d="M30,38 L30,62 C30,65 33,68 36,66 L50,58 L64,66 C67,68 70,65 70,62 L70,38" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
-        {/* Currency note — center mid */}
+        {/* Currency note - center mid */}
         <div className="absolute left-[43%] top-[45%] hidden lg:block animate-float-4 opacity-[0.07] rotate-3" style={{animationDelay:'0.9s'}}>
           <svg viewBox="0 0 120 68" className="w-24 h-14 text-slate-700 fill-none">
             <rect x="3" y="3" width="114" height="62" rx="4" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -367,7 +367,7 @@ export default function About() {
             <line x1="34" y1="52" x2="110" y2="52" stroke="currentColor" strokeWidth="1.5" />
           </svg>
         </div>
-        {/* Pie chart — inner right mid */}
+        {/* Pie chart - inner right mid */}
         <div className="absolute right-[22%] top-[42%] hidden lg:block animate-float-2 opacity-[0.08]" style={{animationDelay:'3.2s'}}>
           <svg viewBox="0 0 100 100" className="w-12 h-12 text-slate-700 fill-none">
             <circle cx="50" cy="52" r="34" stroke="currentColor" strokeWidth="2.5" />
@@ -378,7 +378,7 @@ export default function About() {
             <path d="M16,52 A34,34 0 0,1 50,18" stroke="currentColor" strokeWidth="2" fill="none" />
           </svg>
         </div>
-        {/* Office building — edge right */}
+        {/* Office building - edge right */}
         <div className="absolute right-[3%] top-[40%] hidden md:block animate-float-5 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={localTranslation.tooltips.established}>
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <rect x="22" y="18" width="56" height="70" rx="2" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -393,7 +393,7 @@ export default function About() {
         </div>
 
         {/* ── ROW 3: BOTTOM ── */}
-        {/* Piggy bank — edge left */}
+        {/* Piggy bank - edge left */}
         <div className="absolute left-[3%] bottom-[6%] hidden md:block animate-float-4 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={localTranslation.tooltips.save}>
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <ellipse cx="44" cy="58" rx="28" ry="22" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -411,7 +411,7 @@ export default function About() {
             <line x1="62" y1="78" x2="64" y2="88" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           </svg>
         </div>
-        {/* Cheque — inner left bottom */}
+        {/* Cheque - inner left bottom */}
         <div className="absolute left-[21%] bottom-[5%] hidden lg:block animate-float-2 opacity-[0.08] -rotate-3" style={{animationDelay:'2.4s'}}>
           <svg viewBox="0 0 130 78" className="w-28 h-16 text-slate-700 fill-none">
             <rect x="3" y="3" width="124" height="72" rx="3" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -423,7 +423,7 @@ export default function About() {
             <path d="M96,62 C100,58 105,58 109,62 C113,66 117,66 121,62" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
           </svg>
         </div>
-        {/* Stacked coins — inner right bottom */}
+        {/* Stacked coins - inner right bottom */}
         <div className="absolute right-[21%] bottom-[5%] hidden lg:block animate-float-3 opacity-[0.08]" style={{animationDelay:'1.1s'}}>
           <svg viewBox="0 0 100 100" className="w-12 h-12 text-slate-700 fill-none">
             <ellipse cx="50" cy="76" rx="26" ry="8" stroke="currentColor" strokeWidth="2" fill="white" />
@@ -434,7 +434,7 @@ export default function About() {
             <text x="42" y="54" fontFamily="sans-serif" fontWeight="900" fontSize="11" fill="currentColor">₹</text>
           </svg>
         </div>
-        {/* Safe/vault — edge right */}
+        {/* Safe/vault - edge right */}
         <div className="absolute right-[3%] bottom-[7%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={localTranslation.tooltips.safe}>
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <rect x="14" y="12" width="72" height="72" rx="5" stroke="currentColor" strokeWidth="2.5" fill="white" />

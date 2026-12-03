@@ -71,9 +71,9 @@ export default function PrivacyPolicyPage() {
             <p className="text-gray-700">We do not sell, rent, or trade your personal or financial data to any third party.</p>
             <p className="text-gray-700 mt-4">We may share data only in the following limited circumstances:</p>
             <ul className="list-disc list-inside text-gray-700">
-              <li><strong>Government portals</strong> — GST Portal, Income Tax Portal, TRACES, MCA, EPFO/ESIC — as required to complete your filings</li>
-              <li><strong>Authorised team members</strong> — internal staff or contract accountants working directly on your account, bound by confidentiality obligations</li>
-              <li><strong>Legal compliance</strong> — if required by a court order, government authority, or applicable law</li>
+              <li><strong>Government portals</strong> (GST Portal, Income Tax Portal, TRACES, MCA, EPFO/ESIC): as required to complete your filings</li>
+              <li><strong>Authorised team members</strong>: internal staff or contract accountants working directly on your account, bound by confidentiality obligations</li>
+              <li><strong>Legal compliance</strong>: if required by a court order, government authority, or applicable law</li>
             </ul>
 
             <h2 className="text-2xl font-semibold text-blue-600 mt-8 mb-4">5. Data Security</h2>
@@ -94,10 +94,10 @@ export default function PrivacyPolicyPage() {
             <h2 className="text-2xl font-semibold text-blue-600 mt-8 mb-4">7. Your Rights</h2>
             <p className="text-gray-700">Under the Digital Personal Data Protection Act, 2023 (DPDP Act) and applicable Indian law, you have the right to:</p>
             <ul className="list-disc list-inside text-gray-700">
-              <li><strong>Access</strong> — request a summary of personal data we hold about you</li>
-              <li><strong>Correction</strong> — request correction of inaccurate or incomplete data</li>
-              <li><strong>Erasure</strong> — request deletion of your data, subject to legal retention requirements</li>
-              <li><strong>Grievance Redressal</strong> — raise a complaint if you believe your data has been mishandled</li>
+              <li><strong>Access</strong>: request a summary of personal data we hold about you</li>
+              <li><strong>Correction</strong>: request correction of inaccurate or incomplete data</li>
+              <li><strong>Erasure</strong>: request deletion of your data, subject to legal retention requirements</li>
+              <li><strong>Grievance Redressal</strong>: raise a complaint if you believe your data has been mishandled</li>
             </ul>
             <p className="text-gray-700 mt-4">To exercise any of these rights, email us at <strong>contact@byalance.in</strong> with your registered name and business name. We will respond within 15 business days.</p>
 

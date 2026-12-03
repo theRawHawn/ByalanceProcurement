@@ -16,7 +16,7 @@ interface SEOProps {
 export default function SEO({
   title,
   description,
-  keywords = 'procurement services, procurement services for SMEs, accounting services, gst services, tds services, payroll processing, eor services india, tax filing, professional accounting firm India',
+  keywords = 'global procurement services India, import compliance India, outsourced procurement team, electronics component import India, customs clearance GST invoice India, accounting services, gst services, tds services, payroll processing, eor services india',
   canonical,
   ogImage = 'https://byalance.in/brandlogo_opt.png',
   ogType = 'website',
@@ -111,7 +111,7 @@ export default function SEO({
     * Legal policies: /src/pages/PrivacyPolicy.tsx & /src/pages/DataHandling.tsx
 
   Want to update AI/LLM Context indexing?
-  - /public/llms.txt - context windows (summaries, pricing, direct links)
+  - /public/llms.txt - context windows (summaries, capabilities, direct links)
   - /public/llm-full.txt - deeper details (SLAs, FAQs for Perplexity/Gemini)
   - /public/robots.txt - enable/disable specific AI bots (GPTBot, ClaudeBot, etc.)
 

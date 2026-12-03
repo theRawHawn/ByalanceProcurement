@@ -41,9 +41,9 @@ export default function DataHandlingPage() {
             <h3 className="text-xl font-semibold text-blue-600 mt-6 mb-3">2.2 How You Share Data with Us</h3>
             <p className="text-gray-700">Clients typically share data through:</p>
             <ul className="list-disc list-inside text-gray-700">
-              <li><strong>WhatsApp Business</strong> — invoices, bank statements, vouchers in image or PDF format</li>
-              <li><strong>Email</strong> — documents, reports, and authorisation letters</li>
-              <li><strong>Shared folders</strong> — for bulk document uploads (Google Drive or similar, as agreed)</li>
+              <li><strong>WhatsApp Business</strong>: invoices, bank statements, vouchers in image or PDF format</li>
+              <li><strong>Email</strong>: documents, reports, and authorisation letters</li>
+              <li><strong>Shared folders</strong>: for bulk document uploads (Google Drive or similar, as agreed)</li>
             </ul>
             <p className="text-gray-700 mt-4">We do not ask clients to share government portal passwords unless absolutely necessary for filing, and in such cases, we strongly recommend changing the password immediately after the filing is complete.</p>
 
@@ -60,7 +60,7 @@ export default function DataHandlingPage() {
             <ul className="list-disc list-inside text-gray-700">
               <li>Each client&apos;s folder is accessible only to the team member(s) assigned to that client</li>
               <li>Access is revoked immediately upon disengagement or staff change</li>
-              <li>File sharing links are set to &quot;restricted&quot; — no public access</li>
+              <li>File sharing links are set to &quot;restricted&quot; (no public access)</li>
             </ul>
             <h3 className="text-xl font-semibold text-blue-600 mt-6 mb-3">3.3 Physical Documents</h3>
             <p className="text-gray-700">Physical documents received from clients (if any) are scanned and digitised within 2 business days, stored securely, and returned or destroyed as per client instructions.</p>
@@ -70,7 +70,7 @@ export default function DataHandlingPage() {
             <p className="text-gray-700">Your data is handled by:</p>
             <ul className="list-disc list-inside text-gray-700">
               <li>Byalance&apos;s core accounting team members, directly responsible for your account</li>
-              <li>Contract accountants, where applicable — bound by the same NDA and confidentiality obligations</li>
+              <li>Contract accountants, where applicable, bound by the same NDA and confidentiality obligations</li>
             </ul>
             <p className="text-gray-700 mt-4">No client data is shared with third parties for outsourcing without explicit client consent.</p>
             <h3 className="text-xl font-semibold text-blue-600 mt-6 mb-3">4.2 Government Portal Access</h3>

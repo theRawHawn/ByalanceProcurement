@@ -208,7 +208,7 @@ const Payroll = () => {
     <>
       <SEO
         title="Payroll Processing Services India | PF, ESI, PT | Byalance"
-        description="Outsource your payroll to Byalance — accurate salary processing, PF/ESI/PT return filing, Form 16 generation, and full statutory compliance for businesses across India. Starting ₹7,499/month."
+        description="Outsource your payroll to Byalance for accurate salary processing, PF/ESI/PT return filing, Form 16 generation, and full statutory compliance for growing businesses across India."
         keywords="payroll processing India, payroll services Bengaluru, PF ESI filing, professional tax Karnataka, salary processing outsourcing, payroll compliance MSME, EPF return filing, ESI return filing, Form 16 generation, payroll for startups India"
         canonical="https://byalance.in/services/payroll-processing"
         ogType="article"
@@ -318,7 +318,7 @@ const Payroll = () => {
           </div>
         </div>
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
-          <FAQSchema faqs={payrollFAQs} title="Payroll Processing — Frequently Asked Questions" />
+          <FAQSchema faqs={payrollFAQs} title="Payroll Processing: Frequently Asked Questions" />
         </div>
       </div>
     </>

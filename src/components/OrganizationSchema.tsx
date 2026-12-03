@@ -29,6 +29,16 @@ export default function OrganizationSchema({
     'name': name,
     'url': url,
     'logo': logo,
+    'description': 'End-to-end Global Procurement & Import Compliance backed by accounting, tax, payroll, and EOR compliance.',
+    'knowsAbout': [
+      'Global Procurement & Import Compliance',
+      'HSN Classification & ICEGATE Customs Clearance',
+      'International Supplier Forex Remittances',
+      'GST Tax Invoice Pass-Through & ITC',
+      'Accounting & Bookkeeping',
+      'GST, TDS & ITR Compliance',
+      'Payroll Processing & Employer of Record (EOR) India'
+    ],
     'founder': {
       '@type': 'Person',
       'name': founderName,

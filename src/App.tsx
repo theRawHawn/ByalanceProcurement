@@ -13,7 +13,6 @@ import Features from './components/Features';
 import About from './components/About';
 import Services from './components/Services';
 import Process from './components/Process';
-import Pricing from './components/Pricing';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
@@ -51,14 +50,14 @@ const LoadingFallback = () => (
 const LandingPage = () => {
   const { t } = useLanguage();
   const faqsToRender = (t as any).faqs?.items || homeFAQs;
-  const faqTitle = (t as any).faqs?.title || "Frequently Asked Questions — Byalance Accounting & Compliances";
+  const faqTitle = (t as any).faqs?.title || "Frequently Asked Questions: Byalance Compliances";
 
   return (
     <>
       <SEO 
-        title="Byalance | Procurement, Accounting, GST, TDS & Payroll Services"
-        description="Byalance provides comprehensive procurement, accounting, GST, TDS, and payroll services for businesses of all sizes. Simplify your operations, finances, and stay compliant with our expert team."
-        keywords="procurement services, procurement services for SMEs, accounting services for small business, bookkeeping services for small business, gst filing services, tds return filing services, payroll management services startups, financial services, business compliance"
+        title="Byalance | Global Procurement & Import Compliance Partner India"
+        description="End-to-end Global Procurement & Import Compliance backed by accounting, tax, payroll, and EOR compliance."
+        keywords="global procurement services India, import compliance India, outsourced procurement team, electronics component import India, customs clearance GST invoice India, BOM sourcing India, accounting services, gst filing, tds filing, payroll services, eor services india"
         canonical="https://byalance.in/"
         ogType="website"
       />
@@ -76,7 +75,6 @@ const LandingPage = () => {
         <Services />
         <Process />
         <ToolCompatibility />
-        <Pricing />
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
           <FAQSchema faqs={faqsToRender} title={faqTitle} />
         </div>

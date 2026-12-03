@@ -52,7 +52,7 @@ export async function onRequestPost({ request, env }: {
     }
 
     const body = await request.json();
-    const { name, mobile, email, businessType, message, message_subject } = body;
+    const { name, mobile, email, businessType, message, message_subject, dpdpConsent } = body;
 
     // Honeypot detection: If honeypot is filled, return success silently to fool the spam bot
     if (message_subject) {
@@ -60,6 +60,13 @@ export async function onRequestPost({ request, env }: {
       return new Response(
         JSON.stringify({ message: 'Success' }), 
         { status: 200, headers: { 'Content-Type': 'application/json' } }
+      );
+    }
+
+    if (dpdpConsent !== true) {
+      return new Response(
+        JSON.stringify({ message: 'Consent under the DPDP Act is required to submit this form.' }),
+        { status: 400, headers: { 'Content-Type': 'application/json' } }
       );
     }
 

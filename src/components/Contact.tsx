@@ -1,4 +1,5 @@
 import { Phone, Mail, MapPin, Clock, Send } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { WhatsAppIcon } from './icons/WhatsAppIcon';
 import { motion } from 'motion/react';
 import { useLanguage } from '../context/LanguageContext';
@@ -16,6 +17,8 @@ export default function Contact() {
   });
   const [formStatus, setFormStatus] = useState('');
   const [errorDetail, setErrorDetail] = useState('');
+  const [dpdpConsent, setDpdpConsent] = useState(false);
+  const [consentError, setConsentError] = useState(false);
 
   const contactInfo = [
     { icon: Phone, title: t.contact.phone, text: '+91 74062 96116, +91 96111 93492' },
@@ -30,6 +33,11 @@ export default function Contact() {
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (!dpdpConsent) {
+      setConsentError(true);
+      return;
+    }
+    setConsentError(false);
     setFormStatus('sending');
     setErrorDetail('');
     try {
@@ -38,10 +46,12 @@ export default function Contact() {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({ ...formData, dpdpConsent }),
       });
       if (response.ok) {
         setFormStatus('success');
+        setDpdpConsent(false);
+        setConsentError(false);
         setFormData({
           name: '',
           mobile: '',
@@ -70,11 +80,11 @@ export default function Contact() {
 
   return (
     <section id="contact" className="py-16 md:py-24 bg-zinc-50 overflow-hidden relative">
-      {/* Contact Section — Full Background Doodles */}
+      {/* Contact Section - Full Background Doodles */}
       <div className="absolute inset-0 pointer-events-none select-none z-0 overflow-hidden">
 
         {/* ── ROW 1: TOP ── */}
-        {/* Mobile phone — edge left */}
+        {/* Mobile phone - edge left */}
         <div className="absolute left-[3%] top-[5%] hidden md:block animate-float-2 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="Call or WhatsApp Us">
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <rect x="28" y="10" width="44" height="80" rx="8" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -85,7 +95,7 @@ export default function Contact() {
             <rect x="36" y="34" width="28" height="34" rx="3" stroke="currentColor" strokeWidth="1.5" />
           </svg>
         </div>
-        {/* Paper plane — inner left top */}
+        {/* Paper plane - inner left top */}
         <div className="absolute left-[22%] top-[4%] hidden lg:block animate-float-4 opacity-[0.08]" style={{animationDelay:'1.1s'}}>
           <svg viewBox="0 0 100 100" className="w-12 h-12 text-slate-700 fill-none">
             <path d="M12,50 L88,14 L60,88 L46,58 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
@@ -93,7 +103,7 @@ export default function Contact() {
             <path d="M46,58 L52,74 L60,88" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
-        {/* Rupee coin — center top */}
+        {/* Rupee coin - center top */}
         <div className="absolute left-[44%] top-[3%] hidden lg:block animate-float-3 opacity-[0.07]" style={{animationDelay:'0.5s'}}>
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <circle cx="50" cy="50" r="38" stroke="currentColor" strokeWidth="2.5" />
@@ -101,7 +111,7 @@ export default function Contact() {
             <text x="34" y="62" fontFamily="sans-serif" fontWeight="900" fontSize="28" fill="currentColor">₹</text>
           </svg>
         </div>
-        {/* Chat bubble — inner right top */}
+        {/* Chat bubble - inner right top */}
         <div className="absolute right-[21%] top-[4%] hidden lg:block animate-float-5 opacity-[0.08]" style={{animationDelay:'2.7s'}}>
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <path d="M18,16 L82,16 C85,16 88,19 88,22 L88,58 C88,61 85,64 82,64 L56,64 L44,82 L44,64 L18,64 C15,64 12,61 12,58 L12,22 C12,19 15,16 18,16 Z" stroke="currentColor" strokeWidth="2.5" fill="white" strokeLinejoin="round" />
@@ -109,7 +119,7 @@ export default function Contact() {
             <line x1="28" y1="46" x2="62" y2="46" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           </svg>
         </div>
-        {/* Location pin — edge right */}
+        {/* Location pin - edge right */}
         <div className="absolute right-[3%] top-[6%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="JP Nagar, Bengaluru">
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <path d="M50,12 C34,12 20,26 20,42 C20,62 50,88 50,88 C50,88 80,62 80,42 C80,26 66,12 50,12 Z" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -119,7 +129,7 @@ export default function Contact() {
         </div>
 
         {/* ── ROW 2: MIDDLE ── */}
-        {/* Envelope — edge left */}
+        {/* Envelope - edge left */}
         <div className="absolute left-[3%] top-[42%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="Email Us">
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <rect x="12" y="26" width="76" height="54" rx="5" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -128,7 +138,7 @@ export default function Contact() {
             <line x1="88" y1="80" x2="64" y2="56" stroke="currentColor" strokeWidth="1.5" />
           </svg>
         </div>
-        {/* Clock — inner left mid */}
+        {/* Clock - inner left mid */}
         <div className="absolute left-[24%] top-[44%] hidden lg:block animate-float-3 opacity-[0.08]" style={{animationDelay:'1.6s'}}>
           <svg viewBox="0 0 100 100" className="w-12 h-12 text-slate-700 fill-none">
             <circle cx="50" cy="52" r="34" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -138,7 +148,7 @@ export default function Contact() {
             <line x1="62" y1="14" x2="54" y2="22" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           </svg>
         </div>
-        {/* Currency note — center mid */}
+        {/* Currency note - center mid */}
         <div className="absolute left-[43%] top-[45%] hidden lg:block animate-float-4 opacity-[0.07] rotate-2" style={{animationDelay:'0.8s'}}>
           <svg viewBox="0 0 120 68" className="w-24 h-14 text-slate-700 fill-none">
             <rect x="3" y="3" width="114" height="62" rx="4" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -149,7 +159,7 @@ export default function Contact() {
             <line x1="34" y1="52" x2="110" y2="52" stroke="currentColor" strokeWidth="1.5" />
           </svg>
         </div>
-        {/* Passbook — inner right mid */}
+        {/* Passbook - inner right mid */}
         <div className="absolute right-[22%] top-[43%] hidden lg:block animate-float-2 opacity-[0.08]" style={{animationDelay:'3.1s'}}>
           <svg viewBox="0 0 80 110" className="w-12 h-16 text-slate-700 fill-none">
             <rect x="4" y="4" width="72" height="102" rx="5" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -163,7 +173,7 @@ export default function Contact() {
             <line x1="40" y1="24" x2="40" y2="106" stroke="currentColor" strokeWidth="1" />
           </svg>
         </div>
-        {/* Calendar — edge right */}
+        {/* Calendar - edge right */}
         <div className="absolute right-[3%] top-[40%] hidden md:block animate-float-5 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="Never Miss a Deadline">
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <rect x="16" y="24" width="68" height="58" rx="6" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -179,7 +189,7 @@ export default function Contact() {
         </div>
 
         {/* ── ROW 3: BOTTOM ── */}
-        {/* ATM card — edge left */}
+        {/* ATM card - edge left */}
         <div className="absolute left-[3%] bottom-[5%] hidden md:block animate-float-4 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="Easy Payments">
           <svg viewBox="0 0 110 72" className="w-22 h-14 text-slate-700 fill-none">
             <rect x="3" y="3" width="104" height="66" rx="8" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -190,7 +200,7 @@ export default function Contact() {
             <circle cx="95" cy="38" r="11" stroke="currentColor" strokeWidth="2" />
           </svg>
         </div>
-        {/* Form 16 — inner left bottom */}
+        {/* Form 16 - inner left bottom */}
         <div className="absolute left-[22%] bottom-[4%] hidden lg:block animate-float-2 opacity-[0.08]" style={{animationDelay:'2.5s'}}>
           <svg viewBox="0 0 100 100" className="w-12 h-12 text-slate-700 fill-none">
             <rect x="18" y="10" width="64" height="80" rx="4" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -203,7 +213,7 @@ export default function Contact() {
             <path d="M28,82 L33,87 L44,76" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
-        {/* Stacked rupee coins — inner right bottom */}
+        {/* Stacked rupee coins - inner right bottom */}
         <div className="absolute right-[22%] bottom-[4%] hidden lg:block animate-float-3 opacity-[0.08]" style={{animationDelay:'0.9s'}}>
           <svg viewBox="0 0 100 100" className="w-12 h-12 text-slate-700 fill-none">
             <ellipse cx="50" cy="76" rx="28" ry="9" stroke="currentColor" strokeWidth="2" fill="white" />
@@ -215,7 +225,7 @@ export default function Contact() {
             <text x="42" y="44" fontFamily="sans-serif" fontWeight="900" fontSize="11" fill="currentColor">₹</text>
           </svg>
         </div>
-        {/* Safe/vault — edge right */}
+        {/* Safe/vault - edge right */}
         <div className="absolute right-[3%] bottom-[5%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="Your Data is Safe">
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <rect x="14" y="12" width="72" height="72" rx="5" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -334,7 +344,56 @@ export default function Contact() {
                 <textarea name="message" value={formData.message} onChange={handleChange} rows={4} className="w-full px-6 py-4 bg-slate-50 border border-slate-100 rounded-2xl focus:ring-2 focus:ring-indigo-600 focus:bg-white transition-all outline-none resize-none font-medium text-slate-900" placeholder={t.common.accountingNeeds}></textarea>
               </div>
 
-              <button type="submit" className="w-full bg-indigo-600 text-white py-5 rounded-2xl font-bold uppercase text-[11px] tracking-[0.3em] hover:bg-slate-900 transition-all shadow-xl shadow-indigo-100 flex items-center justify-center gap-3">
+              <div
+                className={`flex items-start gap-2.5 p-3 rounded-2xl border transition-all ${
+                  consentError
+                    ? 'bg-rose-50/70 border-rose-500 ring-2 ring-rose-500/30'
+                    : 'bg-slate-50 border-slate-100'
+                }`}
+              >
+                <input
+                  id="dpdp-consent"
+                  name="dpdpConsent"
+                  type="checkbox"
+                  checked={dpdpConsent}
+                  onChange={(e) => {
+                    const checked = e.target.checked;
+                    setDpdpConsent(checked);
+                    if (checked) setConsentError(false);
+                  }}
+                  className={`mt-0.5 h-4 w-4 shrink-0 rounded cursor-pointer accent-indigo-600 transition-all ${
+                    consentError
+                      ? 'border-rose-500 ring-2 ring-rose-500 ring-offset-1'
+                      : 'border-slate-300 text-indigo-600 focus:ring-indigo-600'
+                  }`}
+                />
+                <label htmlFor="dpdp-consent" className="text-[11px] leading-snug text-slate-600 font-medium cursor-pointer select-none">
+                  {t.contact.dpdpConsentBefore}
+                  <Link
+                    to="/privacy-policy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-indigo-600 font-semibold underline hover:text-indigo-700"
+                  >
+                    {t.contact.dpdpPrivacyLink}
+                  </Link>
+                  {t.contact.dpdpConsentAfter} <span className="text-rose-500 font-bold">*</span>
+                </label>
+              </div>
+
+              <button
+                type="submit"
+                disabled={formStatus === 'sending'}
+                aria-disabled={!dpdpConsent}
+                onClick={() => {
+                  if (!dpdpConsent) setConsentError(true);
+                }}
+                className={`w-full py-5 rounded-2xl font-bold uppercase text-[11px] tracking-[0.3em] transition-all flex items-center justify-center gap-3 ${
+                  dpdpConsent
+                    ? 'bg-indigo-600 text-white hover:bg-slate-900 shadow-xl shadow-indigo-100 cursor-pointer'
+                    : 'bg-slate-300 text-slate-500 hover:bg-slate-300 shadow-none cursor-not-allowed'
+                }`}
+              >
                 {formStatus === 'sending' ? 'Sending...' : t.contact.send}
               </button>
               {formStatus === 'success' && (

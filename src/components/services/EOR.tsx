@@ -345,7 +345,7 @@ export default function EOR() {
                 EOR India Pricing & Transparent Cost Breakdown
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Flat <span className="font-extrabold text-blue-600">$89 / employee / month</span> (billed in USD). You pay the exact cost of your employee plus our flat service fee — zero markup on salaries or statutory contributions.
+                Flat <span className="font-extrabold text-blue-600">$89 / employee / month</span> (billed in USD). You pay the exact cost of your employee plus our flat service fee, with zero markup on salaries or statutory contributions.
               </p>
             </div>
 
@@ -456,7 +456,7 @@ export default function EOR() {
                 <HelpCircle className="w-3.5 h-3.5" /> Answering your Queries
               </span>
               <h2 className="text-3xl md:text-4xl font-display font-extrabold text-slate-900 tracking-tight">
-                Frequently Asked Questions — India EOR Services
+                Frequently Asked Questions: India EOR Services
               </h2>
               <p className="text-slate-500 text-sm mt-3">
                 Clear, direct answers to common compliance, timeline, and deposit questions.
@@ -531,7 +531,7 @@ export default function EOR() {
       </div>
       
       {/* Dynamic JSON-LD structured data for indexers and crawlers */}
-      <FAQSchema faqs={eorFAQs} title="Frequently Asked Questions — Byalance EOR India" />
+      <FAQSchema faqs={eorFAQs} title="Frequently Asked Questions: Byalance EOR India" />
     </>
   );
 }

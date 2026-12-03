@@ -1,5 +1,5 @@
 // ─── Cloudflare Pages Function: POST /api/contact ────────────────────────────
-// Uses Web Crypto API directly — no npm packages, fully native to CF Workers.
+// Uses Web Crypto API directly - no npm packages, fully native to CF Workers.
 
 // IP Rate limiting memory store (in-memory map across the warm worker instance)
 const rateLimits = new Map<string, { count: number; resetTime: number }>();
@@ -92,12 +92,16 @@ export async function onRequestPost(context: any) {
     } catch {
       return jsonResponse(400, { message: 'Invalid JSON in request body.' });
     }
-    const { name, mobile, email, businessType, message, message_subject } = body;
+    const { name, mobile, email, businessType, message, message_subject, dpdpConsent } = body;
 
     // Honeypot detection: If honeypot is filled, return success silently to fool the spam bot
     if (message_subject) {
       console.warn('[Byalance] Honeypot triggered. Silent redirect/blackhole for robotic submission.');
       return jsonResponse(200, { message: 'Success' });
+    }
+
+    if (dpdpConsent !== true) {
+      return jsonResponse(400, { message: 'Consent under the DPDP Act is required to submit this form.' });
     }
 
     // Sanitize user inputs to protect the spreadsheet against Google Sheets / Excel Formula Injection
@@ -107,7 +111,7 @@ export async function onRequestPost(context: any) {
     const secureBusinessType = sanitizeForFormulaInjection(businessType);
     const secureMessage = sanitizeForFormulaInjection(message);
 
-    // 3. Get Google OAuth2 access token (pure Web Crypto — no jose needed)
+    // 3. Get Google OAuth2 access token (pure Web Crypto - no jose needed)
     let accessToken: string;
     try {
       accessToken = await getGoogleAccessToken(clientEmail, privateKeyRaw);
@@ -177,7 +181,7 @@ export async function onRequestPost(context: any) {
 }
 
 // ─── Build a Google OAuth2 access token via JWT Bearer flow ──────────────────
-// Uses Web Crypto API (crypto.subtle) — native to CF Workers, no packages needed.
+// Uses Web Crypto API (crypto.subtle) - native to CF Workers, no packages needed.
 async function getGoogleAccessToken(
   clientEmail: string,
   privateKeyPem: string,
