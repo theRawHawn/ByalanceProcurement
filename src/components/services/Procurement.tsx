@@ -3,24 +3,10 @@ import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { 
   Check, 
-  ArrowRight, 
-  Globe, 
   ArrowLeft, 
-  HelpCircle, 
   ChevronDown, 
-  Sparkles, 
   Send, 
-  Box, 
-  Award, 
-  ShieldCheck, 
   MapPin,
-  Link2,
-  Calculator,
-  Wallet,
-  Truck,
-  CheckCircle2,
-  FileSpreadsheet,
-  Zap,
   ArrowUpRight
 } from "lucide-react";
 import { useLanguage, Language } from "../../context/LanguageContext";
@@ -1502,217 +1488,327 @@ const procurementDoodleTooltips: Record<Language, {
 function TimelineStepDoodle({ stepIdx, title }: { stepIdx: number; title: string }) {
   switch (stepIdx) {
     case 0:
-      // Step 1: PCB Circuit Schematic with Moving Optical BOM Scanner Beam
+      // Step 1: BOM Spec & Embedded PCB Module Verification (Figma-style Layered UI Vector)
       return (
         <motion.div
-          animate={{ y: [0, -8, 0] }}
-          transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
-          className="opacity-65 hover:opacity-100 transition-opacity duration-300 cursor-pointer pointer-events-auto"
+          animate={{ y: [0, -6, 0] }}
+          transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut" }}
+          className="opacity-85 hover:opacity-100 transition-opacity duration-300 cursor-pointer pointer-events-auto"
           title={title}
         >
-          <svg viewBox="0 0 220 150" className="w-56 h-38 lg:w-64 lg:h-44 fill-none">
-            <rect x="24" y="18" width="172" height="102" rx="10" className="stroke-slate-400" strokeWidth="2.2" fill="white" />
-            {/* Mounting holes */}
-            <circle cx="36" cy="30" r="4" className="stroke-amber-500/70" strokeWidth="1.8" />
-            <circle cx="184" cy="30" r="4" className="stroke-amber-500/70" strokeWidth="1.8" />
-            <circle cx="36" cy="108" r="4" className="stroke-amber-500/70" strokeWidth="1.8" />
-            <circle cx="184" cy="108" r="4" className="stroke-amber-500/70" strokeWidth="1.8" />
-            {/* Copper PCB Routing Traces */}
-            <path d="M52,40 L84,40 L102,58 L142,58" className="stroke-amber-500/75" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
-            <path d="M52,70 L78,70 L96,88 L158,88" className="stroke-slate-400" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-            <path d="M52,96 L72,96 L84,78" className="stroke-amber-500/60" strokeWidth="1.8" strokeLinecap="round" />
-            <circle cx="52" cy="40" r="3.5" className="fill-amber-500" />
-            <circle cx="142" cy="58" r="3.5" className="fill-amber-500" />
-            <circle cx="52" cy="70" r="3" className="fill-slate-400" />
-            <circle cx="158" cy="88" r="3" className="fill-slate-400" />
-            {/* Edge Gold Connector Fingers */}
-            <rect x="74" y="120" width="72" height="14" rx="2.5" className="stroke-amber-600/80" strokeWidth="2" fill="white" />
-            <line x1="86" y1="120" x2="86" y2="134" className="stroke-amber-500/80" strokeWidth="2" />
-            <line x1="98" y1="120" x2="98" y2="134" className="stroke-amber-500/80" strokeWidth="2" />
-            <line x1="110" y1="120" x2="110" y2="134" className="stroke-amber-500/80" strokeWidth="2" />
-            <line x1="122" y1="120" x2="122" y2="134" className="stroke-amber-500/80" strokeWidth="2" />
-            <line x1="134" y1="120" x2="134" y2="134" className="stroke-amber-500/80" strokeWidth="2" />
-            {/* Moving Laser BOM Scanner Sweep */}
+          <svg viewBox="0 0 260 175" className="w-64 h-44 lg:w-72 lg:h-48 fill-none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="step1CardBg" x1="0" y1="0" x2="260" y2="175" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stopColor="#FFFBEB" />
+                <stop offset="100%" stopColor="#FEF3C7" stopOpacity="0.55" />
+              </linearGradient>
+              <linearGradient id="step1ScanBeam" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stopColor="#F59E0B" stopOpacity="0" />
+                <stop offset="50%" stopColor="#F59E0B" stopOpacity="0.28" />
+                <stop offset="100%" stopColor="#F59E0B" stopOpacity="0" />
+              </linearGradient>
+            </defs>
+            {/* Ambient backing plate */}
+            <rect x="26" y="18" width="212" height="136" rx="18" fill="url(#step1CardBg)" stroke="#FDE68A" strokeWidth="1.2" />
+            {/* Offset shadow card */}
+            <rect x="44" y="34" width="176" height="106" rx="12" fill="#F1F5F9" />
+            {/* Main BOM / Spec Sheet Card */}
+            <rect x="38" y="28" width="176" height="106" rx="12" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="1.4" />
+            {/* Window Header Bar */}
+            <path d="M38 40C38 33.3726 43.3726 28 50 28H202C208.627 28 214 33.3726 214 40V50H38V40Z" fill="#FFFBEB" />
+            <line x1="38" y1="50" x2="214" y2="50" stroke="#FDE68A" strokeWidth="1" />
+            <circle cx="51" cy="39" r="2.6" fill="#F59E0B" />
+            <circle cx="60" cy="39" r="2.6" fill="#FBBF24" />
+            <circle cx="69" cy="39" r="2.6" fill="#FDE68A" />
+            <rect x="148" y="35" width="52" height="8" rx="4" fill="#FEF3C7" />
+
+            {/* Left Sub-module: PCB Gold Edge Connector Card */}
+            <rect x="50" y="62" width="54" height="54" rx="8" fill="#FFFBEB" stroke="#F59E0B" strokeOpacity="0.45" strokeWidth="1.3" />
+            <path d="M62 76H76L84 84H92" stroke="#D97706" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M62 94H74L82 102H92" stroke="#94A3B8" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+            <circle cx="62" cy="76" r="2.5" fill="#D97706" />
+            <circle cx="92" cy="84" r="2.5" fill="#D97706" />
+            <rect x="63" y="116" width="28" height="7" rx="1.5" fill="#FDE68A" stroke="#D97706" strokeWidth="1.1" />
+            <line x1="70" y1="116" x2="70" y2="123" stroke="#B45309" strokeWidth="1.1" />
+            <line x1="77" y1="116" x2="77" y2="123" stroke="#B45309" strokeWidth="1.1" />
+            <line x1="84" y1="116" x2="84" y2="123" stroke="#B45309" strokeWidth="1.1" />
+
+            {/* Right Spec Rows */}
+            <rect x="116" y="64" width="84" height="12" rx="4" fill="#F8FAFC" stroke="#E2E8F0" strokeWidth="1" />
+            <circle cx="124" cy="70" r="2.5" fill="#D97706" />
+            <rect x="132" y="68" width="44" height="4" rx="2" fill="#475569" fillOpacity="0.65" />
+
+            <rect x="116" y="83" width="84" height="12" rx="4" fill="#F8FAFC" stroke="#E2E8F0" strokeWidth="1" />
+            <circle cx="124" cy="89" r="2.5" fill="#94A3B8" />
+            <rect x="132" y="87" width="56" height="4" rx="2" fill="#94A3B8" fillOpacity="0.55" />
+
+            <rect x="116" y="102" width="60" height="12" rx="4" fill="#ECFDF5" stroke="#A7F3D0" strokeWidth="1" />
+            <path d="M122 108L125 111L130 105" stroke="#059669" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+            <rect x="135" y="106" width="32" height="4" rx="2" fill="#059669" fillOpacity="0.7" />
+
+            {/* Animated Optical Verification Sweep */}
             <motion.g
-              animate={{ x: [-48, 56, -48] }}
-              transition={{ duration: 3.6, repeat: Infinity, ease: "easeInOut" }}
+              animate={{ x: [-36, 48, -36] }}
+              transition={{ duration: 4.2, repeat: Infinity, ease: "easeInOut" }}
             >
-              <line x1="108" y1="24" x2="108" y2="114" className="stroke-amber-500" strokeWidth="2.4" strokeDasharray="5 3" />
-              <circle cx="108" cy="58" r="9" className="stroke-amber-600 fill-amber-100/60" strokeWidth="2" />
+              <rect x="108" y="54" width="24" height="72" fill="url(#step1ScanBeam)" />
+              <line x1="120" y1="54" x2="120" y2="126" stroke="#D97706" strokeWidth="1.6" strokeDasharray="3 3" />
             </motion.g>
           </svg>
         </motion.div>
       );
 
     case 1:
-      // Step 2: HSN Tariff Barcode Tag with Oscillating Laser Beam & Duty Bars
+      // Step 2: Landed Cost & HSN Tariff Matrix Card with Sweeping Optical Reader
       return (
         <motion.div
-          animate={{ y: [0, 8, 0] }}
-          transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-          className="opacity-65 hover:opacity-100 transition-opacity duration-300 cursor-pointer pointer-events-auto"
+          animate={{ y: [0, 6, 0] }}
+          transition={{ duration: 5.8, repeat: Infinity, ease: "easeInOut" }}
+          className="opacity-85 hover:opacity-100 transition-opacity duration-300 cursor-pointer pointer-events-auto"
           title={title}
         >
-          <svg viewBox="0 0 220 150" className="w-56 h-38 lg:w-64 lg:h-44 fill-none">
-            <rect x="26" y="20" width="168" height="108" rx="12" className="stroke-slate-400" strokeWidth="2.2" fill="white" />
-            {/* Tag Eyelet */}
-            <circle cx="44" cy="38" r="5" className="stroke-blue-500/80" strokeWidth="2" />
-            {/* Barcode Vertical Stripes */}
-            <line x1="66" y1="36" x2="66" y2="82" className="stroke-slate-500" strokeWidth="3.5" />
-            <line x1="76" y1="36" x2="76" y2="82" className="stroke-slate-400" strokeWidth="1.6" />
-            <line x1="85" y1="36" x2="85" y2="82" className="stroke-slate-600" strokeWidth="4.2" />
-            <line x1="96" y1="36" x2="96" y2="82" className="stroke-slate-400" strokeWidth="1.8" />
-            <line x1="106" y1="36" x2="106" y2="82" className="stroke-slate-600" strokeWidth="3.4" />
-            <line x1="116" y1="36" x2="116" y2="82" className="stroke-slate-400" strokeWidth="1.4" />
-            <line x1="125" y1="36" x2="125" y2="82" className="stroke-slate-600" strokeWidth="4" />
-            <line x1="136" y1="36" x2="136" y2="82" className="stroke-slate-400" strokeWidth="1.8" />
-            <line x1="146" y1="36" x2="146" y2="82" className="stroke-slate-500" strokeWidth="3.2" />
-            <line x1="156" y1="36" x2="156" y2="82" className="stroke-slate-400" strokeWidth="1.8" />
-            <line x1="166" y1="36" x2="166" y2="82" className="stroke-slate-600" strokeWidth="3.6" />
-            <text x="116" y="106" fontFamily="sans-serif" fontWeight="900" fontSize="13" className="fill-blue-600" textAnchor="middle">HSN · BCD · IGST</text>
-            {/* Moving Horizontal Laser Scan Line */}
-            <motion.line
-              x1="54"
-              x2="178"
-              y1="42"
-              y2="42"
-              animate={{ y1: [36, 82, 36], y2: [36, 82, 36] }}
-              transition={{ duration: 2.8, repeat: Infinity, ease: "easeInOut" }}
-              className="stroke-blue-500"
-              strokeWidth="2.8"
-              strokeLinecap="round"
-            />
+          <svg viewBox="0 0 260 175" className="w-64 h-44 lg:w-72 lg:h-48 fill-none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="step2CardBg" x1="0" y1="0" x2="260" y2="175" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stopColor="#EFF6FF" />
+                <stop offset="100%" stopColor="#DBEAFE" stopOpacity="0.6" />
+              </linearGradient>
+              <linearGradient id="step2LaserGlow" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stopColor="#2563EB" stopOpacity="0" />
+                <stop offset="50%" stopColor="#2563EB" stopOpacity="0.25" />
+                <stop offset="100%" stopColor="#2563EB" stopOpacity="0" />
+              </linearGradient>
+            </defs>
+            <rect x="26" y="18" width="212" height="136" rx="18" fill="url(#step2CardBg)" stroke="#BFDBFE" strokeWidth="1.2" />
+            <rect x="44" y="34" width="176" height="106" rx="12" fill="#E2E8F0" fillOpacity="0.6" />
+            <rect x="38" y="28" width="176" height="106" rx="12" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="1.4" />
+
+            {/* HSN Tag Header */}
+            <rect x="52" y="40" width="66" height="16" rx="5" fill="#EFF6FF" stroke="#93C5FD" strokeWidth="1" />
+            <text x="85" y="51" fontFamily="sans-serif" fontWeight="800" fontSize="8" fill="#1D4ED8" textAnchor="middle">HSN · 8542</text>
+            <rect x="164" y="42" width="36" height="12" rx="6" fill="#DBEAFE" />
+            <circle cx="172" cy="48" r="2.5" fill="#2563EB" />
+            <rect x="178" y="46.5" width="16" height="3" rx="1.5" fill="#1E40AF" />
+
+            {/* Left Barcode Block */}
+            <rect x="52" y="64" width="76" height="44" rx="6" fill="#F8FAFC" stroke="#E2E8F0" strokeWidth="1" />
+            <line x1="62" y1="72" x2="62" y2="98" stroke="#334155" strokeWidth="2.8" />
+            <line x1="68" y1="72" x2="68" y2="98" stroke="#94A3B8" strokeWidth="1.4" />
+            <line x1="74" y1="72" x2="74" y2="98" stroke="#1E293B" strokeWidth="3.2" />
+            <line x1="81" y1="72" x2="81" y2="98" stroke="#64748B" strokeWidth="1.4" />
+            <line x1="87" y1="72" x2="87" y2="98" stroke="#334155" strokeWidth="2.6" />
+            <line x1="94" y1="72" x2="94" y2="98" stroke="#94A3B8" strokeWidth="1.4" />
+            <line x1="100" y1="72" x2="100" y2="98" stroke="#1E293B" strokeWidth="3" />
+            <line x1="108" y1="72" x2="108" y2="98" stroke="#64748B" strokeWidth="1.5" />
+            <line x1="115" y1="72" x2="115" y2="98" stroke="#334155" strokeWidth="2.5" />
+
+            {/* Right Landed Cost Bars (FOB / BCD / IGST) */}
+            <text x="138" y="72" fontFamily="sans-serif" fontWeight="700" fontSize="6.8" fill="#64748B">BCD + SWS</text>
+            <rect x="138" y="75" width="62" height="5" rx="2.5" fill="#E2E8F0" />
+            <rect x="138" y="75" width="38" height="5" rx="2.5" fill="#3B82F6" />
+
+            <text x="138" y="92" fontFamily="sans-serif" fontWeight="700" fontSize="6.8" fill="#64748B">IGST + FREIGHT</text>
+            <rect x="138" y="95" width="62" height="5" rx="2.5" fill="#E2E8F0" />
+            <rect x="138" y="95" width="50" height="5" rx="2.5" fill="#1D4ED8" />
+
+            {/* Bottom Summary Strip */}
+            <rect x="52" y="114" width="148" height="12" rx="4" fill="#EFF6FF" />
+            <rect x="58" y="118.5" width="54" height="3" rx="1.5" fill="#64748B" fillOpacity="0.6" />
+            <text x="192" y="122.5" fontFamily="sans-serif" fontWeight="900" fontSize="7.5" fill="#1D4ED8" textAnchor="end">100% INR QUOTE</text>
+
+            {/* Animated Laser Scan Beam */}
+            <motion.g
+              animate={{ y: [0, 26, 0] }}
+              transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+            >
+              <rect x="54" y="68" width="72" height="10" fill="url(#step2LaserGlow)" />
+              <line x1="54" y1="73" x2="126" y2="73" stroke="#2563EB" strokeWidth="1.8" strokeLinecap="round" />
+            </motion.g>
           </svg>
         </motion.div>
       );
 
     case 2:
-      // Step 3: Bidirectional Forex Transfer Conduit (INR ₹ -> USD $)
+      // Step 3: Wise/Stripe-Grade Bidirectional INR -> Foreign Wire Settlement Conduit
       return (
         <motion.div
-          animate={{ y: [0, -7, 0] }}
-          transition={{ duration: 4.8, repeat: Infinity, ease: "easeInOut" }}
-          className="opacity-65 hover:opacity-100 transition-opacity duration-300 cursor-pointer pointer-events-auto"
+          animate={{ y: [0, -6, 0] }}
+          transition={{ duration: 5.2, repeat: Infinity, ease: "easeInOut" }}
+          className="opacity-85 hover:opacity-100 transition-opacity duration-300 cursor-pointer pointer-events-auto"
           title={title}
         >
-          <svg viewBox="0 0 220 150" className="w-56 h-38 lg:w-64 lg:h-44 fill-none">
-            {/* Flowing Forex Connection Paths */}
+          <svg viewBox="0 0 260 175" className="w-64 h-44 lg:w-72 lg:h-48 fill-none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="step3CardBg" x1="0" y1="0" x2="260" y2="175" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stopColor="#ECFDF5" />
+                <stop offset="100%" stopColor="#D1FAE5" stopOpacity="0.55" />
+              </linearGradient>
+            </defs>
+            <rect x="26" y="18" width="212" height="136" rx="18" fill="url(#step3CardBg)" stroke="#A7F3D0" strokeWidth="1.2" />
+
+            {/* Connecting FX Conduit Arcs */}
             <motion.path
-              d="M68,48 Q110,18 152,48"
-              className="stroke-emerald-500"
-              strokeWidth="2.5"
-              strokeDasharray="6 4"
+              d="M84 62 C110 34, 150 34, 176 62"
+              stroke="#059669"
+              strokeWidth="2"
+              strokeDasharray="5 4"
               strokeLinecap="round"
-              animate={{ strokeDashoffset: [0, -40] }}
+              animate={{ strokeDashoffset: [0, -36] }}
               transition={{ duration: 2.2, repeat: Infinity, ease: "linear" }}
             />
             <motion.path
-              d="M152,102 Q110,132 68,102"
-              className="stroke-slate-400"
-              strokeWidth="2.2"
-              strokeDasharray="6 4"
+              d="M176 112 C150 140, 110 140, 84 112"
+              stroke="#94A3B8"
+              strokeWidth="1.6"
+              strokeDasharray="5 4"
               strokeLinecap="round"
-              animate={{ strokeDashoffset: [0, -40] }}
+              animate={{ strokeDashoffset: [0, -36] }}
               transition={{ duration: 2.2, repeat: Infinity, ease: "linear" }}
             />
-            {/* INR Node */}
-            <motion.g animate={{ scale: [1, 1.05, 1] }} transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }} style={{ transformOrigin: "54px 75px" }}>
-              <circle cx="54" cy="75" r="28" className="stroke-emerald-600" strokeWidth="2.5" fill="white" />
-              <text x="54" y="84" fontFamily="sans-serif" fontWeight="900" fontSize="26" className="fill-emerald-600" textAnchor="middle">₹</text>
-            </motion.g>
-            {/* USD Node */}
-            <motion.g animate={{ scale: [1, 1.05, 1] }} transition={{ duration: 3, delay: 1.5, repeat: Infinity, ease: "easeInOut" }} style={{ transformOrigin: "166px 75px" }}>
-              <circle cx="166" cy="75" r="28" className="stroke-slate-500" strokeWidth="2.5" fill="white" />
-              <text x="166" y="84" fontFamily="sans-serif" fontWeight="900" fontSize="25" className="fill-slate-700" textAnchor="middle">$</text>
-            </motion.g>
-            {/* Moving Transfer Orb */}
+
+            {/* Left Wallet Card (INR Local Settlement) */}
+            <rect x="44" y="54" width="66" height="68" rx="12" fill="#FFFFFF" stroke="#6EE7B7" strokeWidth="1.5" />
+            <circle cx="77" cy="79" r="15" fill="#ECFDF5" stroke="#059669" strokeWidth="1.5" />
+            <text x="77" y="85" fontFamily="sans-serif" fontWeight="900" fontSize="16" fill="#047857" textAnchor="middle">₹</text>
+            <text x="77" y="109" fontFamily="sans-serif" fontWeight="800" fontSize="7.5" fill="#475569" textAnchor="middle">UPI / NEFT</text>
+
+            {/* Right Wallet Card (Overseas Wire) */}
+            <rect x="150" y="54" width="66" height="68" rx="12" fill="#0F172A" stroke="#334155" strokeWidth="1.4" />
+            <circle cx="183" cy="79" r="15" fill="#1E293B" stroke="#34D399" strokeWidth="1.5" />
+            <text x="183" y="85" fontFamily="sans-serif" fontWeight="900" fontSize="16" fill="#34D399" textAnchor="middle">$</text>
+            <text x="183" y="109" fontFamily="sans-serif" fontWeight="800" fontSize="7.5" fill="#94A3B8" textAnchor="middle">OEM WIRE</text>
+
+            {/* Central Settlement Pulse Node */}
+            <rect x="116" y="78" width="28" height="18" rx="9" fill="#FFFFFF" stroke="#10B981" strokeWidth="1.5" />
             <motion.circle
-              cy="75"
-              r="5.5"
-              className="fill-emerald-500"
-              animate={{ cx: [84, 136, 84] }}
-              transition={{ duration: 2.6, repeat: Infinity, ease: "easeInOut" }}
+              cy="87"
+              r="3.8"
+              fill="#10B981"
+              animate={{ cx: [123, 137, 123] }}
+              transition={{ duration: 2.4, repeat: Infinity, ease: "easeInOut" }}
             />
           </svg>
         </motion.div>
       );
 
     case 3:
-      // Step 4: Rotating 8-Point Global Trade Compass Rose & OEM Radar
+      // Step 4: Global Supplier Radar & Precision Vector Compass
       return (
         <motion.div
-          animate={{ y: [0, 7, 0] }}
-          transition={{ duration: 5.2, repeat: Infinity, ease: "easeInOut" }}
-          className="opacity-65 hover:opacity-100 transition-opacity duration-300 cursor-pointer pointer-events-auto"
+          animate={{ y: [0, 6, 0] }}
+          transition={{ duration: 5.4, repeat: Infinity, ease: "easeInOut" }}
+          className="opacity-85 hover:opacity-100 transition-opacity duration-300 cursor-pointer pointer-events-auto"
           title={title}
         >
-          <svg viewBox="0 0 220 150" className="w-56 h-38 lg:w-64 lg:h-44 fill-none">
-            {/* Outer Rotating Degree Ring */}
+          <svg viewBox="0 0 260 175" className="w-64 h-44 lg:w-72 lg:h-48 fill-none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="step4CardBg" x1="0" y1="0" x2="260" y2="175" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stopColor="#F5F3FF" />
+                <stop offset="100%" stopColor="#EDE9FE" stopOpacity="0.65" />
+              </linearGradient>
+              <linearGradient id="step4RadarWedge" x1="130" y1="87" x2="180" y2="42" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stopColor="#7C3AED" stopOpacity="0.28" />
+                <stop offset="100%" stopColor="#7C3AED" stopOpacity="0" />
+              </linearGradient>
+            </defs>
+            <rect x="26" y="18" width="212" height="136" rx="18" fill="url(#step4CardBg)" stroke="#DDD6FE" strokeWidth="1.2" />
+
+            {/* Concentric Polar Coordinate Grid */}
+            <circle cx="130" cy="87" r="54" fill="#FFFFFF" stroke="#C4B5FD" strokeWidth="1.3" />
             <motion.circle
-              cx="110"
-              cy="75"
-              r="56"
-              className="stroke-purple-400"
-              strokeWidth="2"
-              strokeDasharray="6 5"
+              cx="130"
+              cy="87"
+              r="45"
+              stroke="#8B5CF6"
+              strokeOpacity="0.55"
+              strokeWidth="1.3"
+              strokeDasharray="4 4"
               animate={{ rotate: 360 }}
-              transition={{ duration: 22, repeat: Infinity, ease: "linear" }}
-              style={{ transformOrigin: "110px 75px" }}
+              transition={{ duration: 24, repeat: Infinity, ease: "linear" }}
+              style={{ transformOrigin: "130px 87px" }}
             />
-            <circle cx="110" cy="75" r="42" className="stroke-slate-400" strokeWidth="1.8" fill="white" />
-            {/* Oscillating 4-Point Compass Needle */}
+            <circle cx="130" cy="87" r="28" stroke="#E2E8F0" strokeWidth="1.1" />
+            <line x1="76" y1="87" x2="184" y2="87" stroke="#F1F5F9" strokeWidth="1.2" />
+            <line x1="130" y1="33" x2="130" y2="141" stroke="#F1F5F9" strokeWidth="1.2" />
+
+            {/* Sweeping Radar Sector + Dual-Tone Vector Needle */}
             <motion.g
-              animate={{ rotate: [-14, 18, -14] }}
-              transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
-              style={{ transformOrigin: "110px 75px" }}
+              animate={{ rotate: 360 }}
+              transition={{ duration: 9, repeat: Infinity, ease: "linear" }}
+              style={{ transformOrigin: "130px 87px" }}
             >
-              <polygon points="110,24 119,66 110,75 101,66" className="fill-purple-500/80 stroke-purple-700" strokeWidth="1.5" />
-              <polygon points="110,126 119,84 110,75 101,84" className="stroke-slate-500 fill-white" strokeWidth="1.8" />
-              <polygon points="59,75 101,67 110,75 101,83" className="stroke-slate-400" strokeWidth="1.6" />
-              <polygon points="161,75 119,67 110,75 119,83" className="fill-purple-300/60 stroke-purple-500" strokeWidth="1.6" />
+              <path d="M130 87 L130 38 A49 49 0 0 1 174 64 Z" fill="url(#step4RadarWedge)" />
             </motion.g>
-            <circle cx="110" cy="75" r="6" className="stroke-purple-700 fill-white" strokeWidth="2.2" />
+
+            <motion.g
+              animate={{ rotate: [-18, 22, -18] }}
+              transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
+              style={{ transformOrigin: "130px 87px" }}
+            >
+              <polygon points="130,44 137,81 130,87 123,81" fill="#7C3AED" />
+              <polygon points="130,130 137,93 130,87 123,93" fill="#CBD5E1" />
+              <circle cx="130" cy="87" r="5" fill="#FFFFFF" stroke="#6D28D9" strokeWidth="2" />
+            </motion.g>
+
+            {/* Supplier Coordinate Beacons */}
+            <circle cx="94" cy="60" r="4" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="1.8" />
+            <circle cx="168" cy="64" r="4" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="1.8" />
+            <circle cx="156" cy="118" r="3.5" fill="#8B5CF6" />
           </svg>
         </motion.div>
       );
 
     case 4:
-      // Step 5: Dockside Port Gantry Crane Hoisting Corrugated Steel Container
+      // Step 5: Flexport-Style Port Gantry Terminal & Customs Clearance Hoist
       return (
         <motion.div
-          animate={{ y: [0, -6, 0] }}
-          transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-          className="opacity-65 hover:opacity-100 transition-opacity duration-300 cursor-pointer pointer-events-auto"
+          animate={{ y: [0, -5, 0] }}
+          transition={{ duration: 5.4, repeat: Infinity, ease: "easeInOut" }}
+          className="opacity-85 hover:opacity-100 transition-opacity duration-300 cursor-pointer pointer-events-auto"
           title={title}
         >
-          <svg viewBox="0 0 220 150" className="w-56 h-38 lg:w-64 lg:h-44 fill-none">
-            {/* Ground / Port Rail Track */}
-            <line x1="20" y1="136" x2="200" y2="136" className="stroke-slate-400" strokeWidth="2.6" strokeLinecap="round" />
-            {/* Crane Tower Lattice */}
-            <line x1="44" y1="136" x2="54" y2="28" className="stroke-slate-600" strokeWidth="2.8" />
-            <line x1="82" y1="136" x2="72" y2="28" className="stroke-slate-600" strokeWidth="2.8" />
-            <line x1="47" y1="106" x2="79" y2="82" className="stroke-slate-400" strokeWidth="1.6" />
-            <line x1="79" y1="106" x2="49" y2="82" className="stroke-slate-400" strokeWidth="1.6" />
-            <line x1="51" y1="74" x2="76" y2="52" className="stroke-slate-400" strokeWidth="1.6" />
-            {/* Crane Boom */}
-            <path d="M26,34 L194,20 L194,32 L26,44 Z" className="stroke-slate-600" strokeWidth="2.2" fill="white" />
-            {/* Moving Trolley + Hoisted Corrugated Container */}
+          <svg viewBox="0 0 260 175" className="w-64 h-44 lg:w-72 lg:h-48 fill-none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="step5CardBg" x1="0" y1="0" x2="260" y2="175" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stopColor="#F0F9FF" />
+                <stop offset="100%" stopColor="#E0F2FE" stopOpacity="0.65" />
+              </linearGradient>
+            </defs>
+            <rect x="26" y="18" width="212" height="136" rx="18" fill="url(#step5CardBg)" stroke="#BAE6FD" strokeWidth="1.2" />
+
+            {/* Port Quay Base Line */}
+            <rect x="44" y="132" width="172" height="6" rx="3" fill="#CBD5E1" />
+            {/* Crane Tower & Truss Frame */}
+            <path d="M58 132 L68 38 H84 L94 132" stroke="#475569" strokeWidth="2" strokeLinejoin="round" />
+            <line x1="63" y1="104" x2="89" y2="82" stroke="#94A3B8" strokeWidth="1.2" />
+            <line x1="89" y1="104" x2="63" y2="82" stroke="#94A3B8" strokeWidth="1.2" />
+            <line x1="66" y1="74" x2="86" y2="54" stroke="#94A3B8" strokeWidth="1.2" />
+            {/* Cantilever Boom */}
+            <path d="M46 44 L214 34 L214 44 L46 52 Z" fill="#FFFFFF" stroke="#475569" strokeWidth="1.6" strokeLinejoin="round" />
+            <rect x="46" y="41" width="14" height="11" rx="2" fill="#64748B" />
+
+            {/* Moving Trolley + Shaded Intermodal Container */}
             <motion.g
               animate={{ x: [-12, 14, -12] }}
-              transition={{ duration: 4.6, repeat: Infinity, ease: "easeInOut" }}
+              transition={{ duration: 4.8, repeat: Infinity, ease: "easeInOut" }}
             >
-              <rect x="128" y="32" width="26" height="9" rx="2" className="stroke-sky-600 fill-sky-100" strokeWidth="2" />
+              <rect x="136" y="42" width="28" height="8" rx="2.5" fill="#0284C7" />
               <motion.g
                 animate={{ y: [-4, 6, -4] }}
-                transition={{ duration: 2.8, repeat: Infinity, ease: "easeInOut" }}
+                transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
               >
-                <line x1="134" y1="41" x2="134" y2="74" className="stroke-slate-500" strokeWidth="1.8" strokeDasharray="3 2" />
-                <line x1="148" y1="41" x2="148" y2="74" className="stroke-slate-500" strokeWidth="1.8" strokeDasharray="3 2" />
-                <rect x="114" y="74" width="56" height="32" rx="3" className="stroke-sky-600" strokeWidth="2.3" fill="white" />
-                <line x1="125" y1="80" x2="125" y2="100" className="stroke-sky-400" strokeWidth="1.8" />
-                <line x1="135" y1="80" x2="135" y2="100" className="stroke-sky-400" strokeWidth="1.8" />
-                <line x1="145" y1="80" x2="145" y2="100" className="stroke-sky-400" strokeWidth="1.8" />
-                <line x1="155" y1="80" x2="155" y2="100" className="stroke-sky-400" strokeWidth="1.8" />
+                <line x1="143" y1="50" x2="143" y2="76" stroke="#64748B" strokeWidth="1.5" strokeDasharray="3 2" />
+                <line x1="157" y1="50" x2="157" y2="76" stroke="#64748B" strokeWidth="1.5" strokeDasharray="3 2" />
+                {/* Spreader Bar */}
+                <rect x="128" y="75" width="44" height="5" rx="1.5" fill="#0369A1" />
+                {/* Corrugated Container with Duotone Depth */}
+                <rect x="118" y="80" width="64" height="34" rx="4" fill="#FFFFFF" stroke="#0284C7" strokeWidth="1.7" />
+                <rect x="122" y="84" width="56" height="26" rx="2" fill="#E0F2FE" fillOpacity="0.65" />
+                <line x1="130" y1="86" x2="130" y2="108" stroke="#38BDF8" strokeWidth="2" />
+                <line x1="140" y1="86" x2="140" y2="108" stroke="#38BDF8" strokeWidth="2" />
+                <line x1="150" y1="86" x2="150" y2="108" stroke="#38BDF8" strokeWidth="2" />
+                <line x1="160" y1="86" x2="160" y2="108" stroke="#38BDF8" strokeWidth="2" />
+                <line x1="170" y1="86" x2="170" y2="108" stroke="#38BDF8" strokeWidth="2" />
               </motion.g>
             </motion.g>
           </svg>
@@ -1721,38 +1817,126 @@ function TimelineStepDoodle({ stepIdx, title }: { stepIdx: number; title: string
 
     case 5:
     default:
-      // Step 6: Warehouse Forklift & Lifting Pallet + Ribbon Certificate
+      // Step 6: Doorstep Delivery & Verified 100% ITC GST Tax Invoice Card
       return (
         <motion.div
           animate={{ y: [0, 6, 0] }}
-          transition={{ duration: 4.6, repeat: Infinity, ease: "easeInOut" }}
-          className="opacity-65 hover:opacity-100 transition-opacity duration-300 cursor-pointer pointer-events-auto"
+          transition={{ duration: 4.8, repeat: Infinity, ease: "easeInOut" }}
+          className="opacity-85 hover:opacity-100 transition-opacity duration-300 cursor-pointer pointer-events-auto"
           title={title}
         >
-          <svg viewBox="0 0 220 150" className="w-56 h-38 lg:w-64 lg:h-44 fill-none">
-            <line x1="20" y1="124" x2="200" y2="124" className="stroke-slate-300" strokeWidth="2.2" strokeLinecap="round" />
-            {/* Moving Warehouse Forklift */}
+          <svg viewBox="0 0 260 175" className="w-64 h-44 lg:w-72 lg:h-48 fill-none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="step6CardBg" x1="0" y1="0" x2="260" y2="175" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stopColor="#F0FDFA" />
+                <stop offset="100%" stopColor="#CCFBF1" stopOpacity="0.6" />
+              </linearGradient>
+            </defs>
+            <rect x="26" y="18" width="212" height="136" rx="18" fill="url(#step6CardBg)" stroke="#99F6E4" strokeWidth="1.2" />
+
+            {/* Left Warehouse Loader Floor Line */}
+            <rect x="44" y="130" width="172" height="4" rx="2" fill="#CBD5E1" />
+
+            {/* Moving Forklift Unit */}
             <motion.g
-              animate={{ x: [-10, 12, -10] }}
+              animate={{ x: [-8, 10, -8] }}
               transition={{ duration: 4.8, repeat: Infinity, ease: "easeInOut" }}
             >
-              <rect x="36" y="64" width="52" height="38" rx="6" className="stroke-slate-600" strokeWidth="2.4" fill="white" />
-              <path d="M44,64 L54,38 L80,38 L86,64" className="stroke-slate-500" strokeWidth="2.2" strokeLinejoin="round" />
-              <circle cx="48" cy="110" r="11" className="stroke-teal-600" strokeWidth="2.5" fill="white" />
-              <circle cx="82" cy="110" r="11" className="stroke-teal-600" strokeWidth="2.5" fill="white" />
-              <line x1="100" y1="26" x2="100" y2="112" className="stroke-slate-600" strokeWidth="3.2" strokeLinecap="round" />
-              {/* Lifting Forks & Pallet */}
+              <rect x="48" y="80" width="44" height="34" rx="6" fill="#FFFFFF" stroke="#475569" strokeWidth="1.8" />
+              <path d="M55 80 L63 58 H83 L88 80" stroke="#64748B" strokeWidth="1.6" strokeLinejoin="round" />
+              <circle cx="58" cy="120" r="9.5" fill="#FFFFFF" stroke="#0D9488" strokeWidth="2.2" />
+              <circle cx="58" cy="120" r="3" fill="#0D9488" />
+              <circle cx="84" cy="120" r="9.5" fill="#FFFFFF" stroke="#0D9488" strokeWidth="2.2" />
+              <circle cx="84" cy="120" r="3" fill="#0D9488" />
+              <line x1="99" y1="46" x2="99" y2="122" stroke="#334155" strokeWidth="2.6" strokeLinecap="round" />
+
+              {/* Lifting Pallet Crate */}
               <motion.g
-                animate={{ y: [0, -10, 0] }}
-                transition={{ duration: 2.6, repeat: Infinity, ease: "easeInOut" }}
+                animate={{ y: [0, -8, 0] }}
+                transition={{ duration: 2.8, repeat: Infinity, ease: "easeInOut" }}
               >
-                <path d="M100,96 L152,96 L152,102 L100,102" className="stroke-teal-600" strokeWidth="2.2" />
-                <rect x="112" y="60" width="34" height="30" rx="3" className="stroke-teal-600" strokeWidth="2.2" fill="white" />
-                <text x="129" y="79" fontFamily="sans-serif" fontWeight="900" fontSize="9.5" className="fill-teal-600" textAnchor="middle">GST</text>
+                <path d="M99 108 H144 V113 H99" fill="#0D9488" />
+                <rect x="108" y="76" width="32" height="28" rx="4" fill="#FFFFFF" stroke="#0D9488" strokeWidth="1.7" />
+                <rect x="113" y="82" width="22" height="7" rx="2" fill="#CCFBF1" />
               </motion.g>
             </motion.g>
+
+            {/* Right GST Tax Invoice Seal Card */}
+            <rect x="158" y="42" width="58" height="72" rx="8" fill="#FFFFFF" stroke="#99F6E4" strokeWidth="1.5" />
+            <rect x="166" y="51" width="42" height="8" rx="3" fill="#F0FDFA" stroke="#5EEAD4" strokeWidth="1" />
+            <text x="187" y="57" fontFamily="sans-serif" fontWeight="900" fontSize="5.8" fill="#0F766E" textAnchor="middle">GST TAX INV</text>
+            <rect x="166" y="65" width="34" height="3.5" rx="1.5" fill="#CBD5E1" />
+            <rect x="166" y="73" width="26" height="3.5" rx="1.5" fill="#CBD5E1" />
+            <circle cx="187" cy="96" r="10" fill="#CCFBF1" stroke="#0D9488" strokeWidth="1.6" />
+            <path d="M182 96 L185.5 99.5 L192 92.5" stroke="#0F766E" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </motion.div>
+      );
+  }
+}
+
+function StepCardVector({ idx }: { idx: number }) {
+  switch (idx) {
+    case 0:
+      // Link / BOM Spec Sheet vector
+      return (
+        <svg viewBox="0 0 28 28" className="w-6 h-6 sm:w-7 sm:h-7" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="4" y="4" width="14" height="18" rx="3" fill="currentColor" fillOpacity="0.22" stroke="currentColor" strokeWidth="1.8" />
+          <path d="M8.5 10H13.5M8.5 14H12" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+          <circle cx="19.5" cy="18.5" r="5" fill="currentColor" fillOpacity="0.25" stroke="currentColor" strokeWidth="1.8" />
+          <path d="M17.8 18.5H21.2M19.5 16.8V20.2" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+        </svg>
+      );
+    case 1:
+      // Landed Cost Breakdown / Ledger vector
+      return (
+        <svg viewBox="0 0 28 28" className="w-6 h-6 sm:w-7 sm:h-7" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="5" y="3.5" width="18" height="21" rx="3.5" fill="currentColor" fillOpacity="0.2" stroke="currentColor" strokeWidth="1.8" />
+          <rect x="8.5" y="7.5" width="11" height="4.5" rx="1.5" fill="currentColor" fillOpacity="0.35" stroke="currentColor" strokeWidth="1.5" />
+          <circle cx="10" cy="16" r="1.3" fill="currentColor" />
+          <circle cx="14" cy="16" r="1.3" fill="currentColor" />
+          <circle cx="18" cy="16" r="1.3" fill="currentColor" />
+          <path d="M9 20.5H19" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+        </svg>
+      );
+    case 2:
+      // INR Payment & Settlement vector
+      return (
+        <svg viewBox="0 0 28 28" className="w-6 h-6 sm:w-7 sm:h-7" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="3.5" y="6.5" width="21" height="15" rx="3.5" fill="currentColor" fillOpacity="0.2" stroke="currentColor" strokeWidth="1.8" />
+          <path d="M3.5 11.5H24.5" stroke="currentColor" strokeWidth="1.8" />
+          <rect x="7" y="15" width="6" height="3" rx="1" fill="currentColor" fillOpacity="0.45" />
+          <path d="M17.5 16.5L19 18L22 15" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      );
+    case 3:
+      // Global OEM Meridian Sourcing vector
+      return (
+        <svg viewBox="0 0 28 28" className="w-6 h-6 sm:w-7 sm:h-7" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="14" cy="14" r="9.5" fill="currentColor" fillOpacity="0.18" stroke="currentColor" strokeWidth="1.8" />
+          <ellipse cx="14" cy="14" rx="4.2" ry="9.5" stroke="currentColor" strokeWidth="1.5" />
+          <path d="M5 11.5H23M5 16.5H23" stroke="currentColor" strokeWidth="1.4" />
+          <circle cx="19.5" cy="8.5" r="2.5" fill="currentColor" />
+        </svg>
+      );
+    case 4:
+      // Customs Shield & Verification vector
+      return (
+        <svg viewBox="0 0 28 28" className="w-6 h-6 sm:w-7 sm:h-7" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M14 3.5L22 6.8V13.4C22 18.6 18.6 22.7 14 24.5C9.4 22.7 6 18.6 6 13.4V6.8L14 3.5Z" fill="currentColor" fillOpacity="0.22" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+          <path d="M10.5 14L12.8 16.3L17.8 11.3" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      );
+    case 5:
+    default:
+      // Doorstep Delivery & Cargo Carrier vector
+      return (
+        <svg viewBox="0 0 28 28" className="w-6 h-6 sm:w-7 sm:h-7" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="3.5" y="7" width="13.5" height="11" rx="2.5" fill="currentColor" fillOpacity="0.22" stroke="currentColor" strokeWidth="1.8" />
+          <path d="M17 10.5H21.2L24.5 14V18H17V10.5Z" fill="currentColor" fillOpacity="0.14" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+          <circle cx="8.5" cy="20.5" r="2.3" fill="currentColor" fillOpacity="0.35" stroke="currentColor" strokeWidth="1.7" />
+          <circle cx="20" cy="20.5" r="2.3" fill="currentColor" fillOpacity="0.35" stroke="currentColor" strokeWidth="1.7" />
+        </svg>
       );
   }
 }
@@ -1848,12 +2032,10 @@ export default function Procurement() {
             
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div>
-                <div className="flex flex-wrap items-center gap-2 mb-5">
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-100/80 text-amber-900 border border-amber-200">
-                    <Sparkles className="w-3.5 h-3.5 text-amber-600" /> {data.flagshipBadge}
-                  </span>
-                  <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">
-                    <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" /> {data.itcBadge}
+                <div className="mb-4">
+                  <span className="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.16em] text-amber-700">
+                    <span className="w-5 h-[2px] bg-amber-600 shrink-0" aria-hidden="true" />
+                    {data.flagshipBadge}
                   </span>
                 </div>
                 <h1 className="text-4xl md:text-5xl font-display font-black text-slate-900 tracking-tight leading-none mb-4">
@@ -1898,52 +2080,64 @@ export default function Procurement() {
         </section>
 
         {/* WHAT IS BYALANCE / POSITIONING BANNER */}
-        <section className="py-12 bg-slate-900 text-white relative overflow-hidden">
+        <section className="py-14 md:py-20 bg-slate-50/80 text-slate-900 border-y border-slate-200/75 relative overflow-hidden">
           <div className="absolute inset-0 pointer-events-none select-none z-0 overflow-hidden">
-            <div className="hidden lg:block absolute left-[3%] top-[18%] animate-float-2 opacity-[0.09]">
-              <svg viewBox="0 0 100 100" className="w-16 h-16 text-amber-400 fill-none">
-                <circle cx="50" cy="50" r="36" stroke="currentColor" strokeWidth="2" strokeDasharray="4 3" />
-                <polygon points="50,14 57,44 50,50 43,44" fill="currentColor" opacity="0.6" />
-                <polygon points="50,86 57,56 50,50 43,56" stroke="currentColor" strokeWidth="1.6" />
+            <div className="hidden lg:block absolute left-[2.5%] top-[16%] animate-float-2 opacity-[0.1]">
+              <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-600 fill-none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="36" fill="currentColor" fillOpacity="0.06" stroke="currentColor" strokeWidth="1.5" strokeDasharray="4 4" />
+                <circle cx="50" cy="50" r="22" stroke="currentColor" strokeOpacity="0.45" strokeWidth="1.2" />
+                <polygon points="50,15 57,44 50,50 43,44" fill="currentColor" fillOpacity="0.6" />
+                <polygon points="50,85 57,56 50,50 43,56" fill="currentColor" fillOpacity="0.18" stroke="currentColor" strokeWidth="1.3" />
+                <circle cx="50" cy="50" r="3.5" fill="currentColor" />
               </svg>
             </div>
-            <div className="hidden lg:block absolute right-[3%] bottom-[16%] animate-float-1 opacity-[0.09]">
-              <svg viewBox="0 0 120 80" className="w-20 h-14 text-amber-400 fill-none">
-                <rect x="8" y="16" width="104" height="48" rx="3" stroke="currentColor" strokeWidth="2.2" />
-                <line x1="28" y1="24" x2="28" y2="56" stroke="currentColor" strokeWidth="1.6" />
-                <line x1="42" y1="24" x2="42" y2="56" stroke="currentColor" strokeWidth="1.6" />
-                <line x1="56" y1="24" x2="56" y2="56" stroke="currentColor" strokeWidth="1.6" />
-                <line x1="70" y1="24" x2="70" y2="56" stroke="currentColor" strokeWidth="1.6" />
-                <line x1="86" y1="16" x2="86" y2="64" stroke="currentColor" strokeWidth="2" />
+            <div className="hidden lg:block absolute right-[2.5%] bottom-[14%] animate-float-1 opacity-[0.1]">
+              <svg viewBox="0 0 120 80" className="w-20 h-14 text-slate-600 fill-none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="16" width="104" height="48" rx="6" fill="currentColor" fillOpacity="0.06" stroke="currentColor" strokeWidth="1.8" />
+                <rect x="16" y="24" width="62" height="32" rx="3" fill="currentColor" fillOpacity="0.06" />
+                <line x1="28" y1="26" x2="28" y2="54" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+                <line x1="42" y1="26" x2="42" y2="54" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+                <line x1="56" y1="26" x2="56" y2="54" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+                <line x1="70" y1="26" x2="70" y2="54" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+                <line x1="86" y1="16" x2="86" y2="64" stroke="currentColor" strokeWidth="1.8" />
               </svg>
             </div>
           </div>
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div className="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-8 md:p-10 shadow-2xl backdrop-blur-sm">
-              <div className="flex flex-col md:flex-row gap-6 items-start">
-                <div className="w-14 h-14 rounded-2xl bg-amber-500/20 border border-amber-500/30 text-amber-400 flex items-center justify-center shrink-0">
-                  <Globe className="w-7 h-7" />
-                </div>
-                <div>
-                  <h2 className="text-2xl md:text-3xl font-display font-extrabold text-white mb-4">
-                    {data.positioning.title} <span className="text-amber-400">{(data.positioning as any).titleHighlight || (data.positioning as any).titleNot}</span>
-                  </h2>
-                  <p className="text-slate-300 text-base md:text-lg leading-relaxed mb-6 font-medium">
-                    {data.positioning.desc}
-                  </p>
-                  <div className="bg-slate-900/90 rounded-xl p-5 border border-slate-700/50 flex flex-col sm:flex-row items-center justify-between gap-4">
-                    <p className="text-sm font-semibold text-slate-200">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+              <div className="lg:col-span-7">
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-display font-extrabold text-slate-900 mb-4 tracking-tight leading-tight">
+                  {data.positioning.title} <span className="text-amber-600">{(data.positioning as any).titleHighlight || (data.positioning as any).titleNot}</span>
+                </h2>
+                <p className="text-slate-600 text-base md:text-lg leading-relaxed max-w-2xl">
+                  {data.positioning.desc}
+                </p>
+              </div>
+
+              <div className="lg:col-span-5">
+                <div className="bg-white rounded-2xl border border-slate-200/90 p-6 md:p-7 shadow-[0_10px_30px_-12px_rgba(15,23,42,0.07)]">
+                  <div className="flex items-start gap-4 mb-5">
+                    <div className="w-11 h-11 rounded-xl bg-amber-50 border border-amber-200/70 text-amber-700 flex items-center justify-center shrink-0">
+                      <svg viewBox="0 0 28 28" className="w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <circle cx="14" cy="14" r="10" fill="currentColor" fillOpacity="0.16" stroke="currentColor" strokeWidth="1.7" />
+                        <ellipse cx="14" cy="14" rx="4.5" ry="10" stroke="currentColor" strokeWidth="1.5" />
+                        <path d="M4.5 11H23.5M4.5 17H23.5" stroke="currentColor" strokeWidth="1.4" />
+                        <circle cx="20.5" cy="8.5" r="2.2" fill="currentColor" />
+                      </svg>
+                    </div>
+                    <p className="text-sm font-semibold text-slate-800 leading-relaxed">
                       {data.positioning.highlight}
                     </p>
-                    <a
-                      href="https://wa.me/917406296116?text=Hi%20Byalance%2C%20I%20want%20to%20send%20a%20product%20link%20for%20a%20quote."
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="bg-amber-500 hover:bg-amber-600 text-slate-950 font-black uppercase text-[11px] tracking-[0.15em] px-6 py-3 rounded-lg shadow transition-all shrink-0 whitespace-nowrap"
-                    >
-                      {data.positioning.cta}
-                    </a>
                   </div>
+                  <a
+                    href="https://wa.me/917406296116?text=Hi%20Byalance%2C%20I%20want%20to%20send%20a%20product%20link%20for%20a%20quote."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full inline-flex items-center justify-center gap-2 bg-amber-600 hover:bg-amber-700 text-white font-bold uppercase text-xs tracking-[0.14em] px-6 py-3.5 rounded-xl shadow-sm transition-colors"
+                  >
+                    {data.positioning.cta}
+                    <ArrowUpRight className="w-4 h-4" />
+                  </a>
                 </div>
               </div>
             </div>
@@ -1959,38 +2153,41 @@ export default function Procurement() {
           {/* Unique Procurement Edge Doodles */}
           <div className="absolute inset-0 pointer-events-none select-none z-0 overflow-hidden">
             {/* Top-Left: Warehouse Forklift & Pallet */}
-            <div className="hidden lg:block absolute left-[2.5%] top-[8%] animate-float-2 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.forklift}>
-              <svg viewBox="0 0 120 96" className="w-20 h-16 text-slate-700 fill-none">
-                <rect x="20" y="38" width="42" height="30" rx="5" stroke="currentColor" strokeWidth="2.4" fill="white" />
-                <path d="M26,38 L34,20 L54,20 L58,38" stroke="currentColor" strokeWidth="2.2" strokeLinejoin="round" />
-                <circle cx="28" cy="74" r="9" stroke="currentColor" strokeWidth="2.4" fill="white" />
-                <circle cx="56" cy="74" r="9" stroke="currentColor" strokeWidth="2.4" fill="white" />
-                {/* Mast & Forks */}
-                <line x1="72" y1="14" x2="72" y2="74" stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
-                <path d="M72,62 L106,62 L106,66 L72,66" stroke="currentColor" strokeWidth="2" />
-                {/* Pallet Crate */}
-                <rect x="80" y="34" width="24" height="22" rx="2" stroke="currentColor" strokeWidth="2.2" fill="white" />
-                <line x1="80" y1="58" x2="104" y2="58" stroke="currentColor" strokeWidth="2" strokeDasharray="4 2" />
+            <div className="hidden lg:block absolute left-[2.5%] top-[8%] animate-float-2 opacity-[0.16] hover:opacity-80 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.forklift}>
+              <svg viewBox="0 0 120 96" className="w-20 h-16 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="18" y="38" width="46" height="32" rx="7" fill="currentColor" fillOpacity="0.1" stroke="currentColor" strokeWidth="1.8" />
+                <path d="M26,38 L34,19 L55,19 L60,38" fill="currentColor" fillOpacity="0.06" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
+                <circle cx="29" cy="74" r="9" fill="#FFFFFF" stroke="currentColor" strokeWidth="2.1" />
+                <circle cx="29" cy="74" r="3" fill="currentColor" fillOpacity="0.45" />
+                <circle cx="57" cy="74" r="9" fill="#FFFFFF" stroke="currentColor" strokeWidth="2.1" />
+                <circle cx="57" cy="74" r="3" fill="currentColor" fillOpacity="0.45" />
+                <line x1="73" y1="14" x2="73" y2="74" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" />
+                <rect x="73" y="61" width="35" height="4.5" rx="2" fill="currentColor" fillOpacity="0.35" stroke="currentColor" strokeWidth="1.4" />
+                <rect x="81" y="32" width="25" height="25" rx="4" fill="currentColor" fillOpacity="0.14" stroke="currentColor" strokeWidth="1.7" />
+                <rect x="86" y="37" width="15" height="5" rx="1.5" fill="currentColor" fillOpacity="0.28" />
               </svg>
             </div>
 
             {/* Top-Right: Certificate of Origin & Ribbon Seal */}
-            <div className="hidden lg:block absolute right-[2.5%] top-[8%] animate-float-1 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.originCert}>
-              <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
-                <path d="M24,16 L76,16 C80,16 80,24 74,26 L74,78 C74,84 68,86 64,86 L20,86 C26,82 26,76 26,72 L26,24 C26,18 20,16 24,16 Z" stroke="currentColor" strokeWidth="2.4" strokeLinejoin="round" fill="white" />
-                <line x1="36" y1="32" x2="64" y2="32" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-                <line x1="36" y1="42" x2="64" y2="42" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-                <line x1="36" y1="52" x2="54" y2="52" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-                <circle cx="58" cy="68" r="10" stroke="currentColor" strokeWidth="2.2" fill="white" />
-                <path d="M53,77 L50,90 L58,85 L66,90 L63,77" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
+            <div className="hidden lg:block absolute right-[2.5%] top-[8%] animate-float-1 opacity-[0.16] hover:opacity-80 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.originCert}>
+              <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="22" y="14" width="54" height="70" rx="8" fill="currentColor" fillOpacity="0.09" stroke="currentColor" strokeWidth="1.8" />
+                <rect x="32" y="26" width="34" height="5" rx="2.5" fill="currentColor" fillOpacity="0.35" />
+                <rect x="32" y="37" width="28" height="3.5" rx="1.75" fill="currentColor" fillOpacity="0.22" />
+                <rect x="32" y="46" width="22" height="3.5" rx="1.75" fill="currentColor" fillOpacity="0.22" />
+                <circle cx="62" cy="68" r="11" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.9" />
+                <circle cx="62" cy="68" r="6.5" fill="currentColor" fillOpacity="0.18" />
+                <path d="M57,78 L54,91 L62,86 L70,91 L67,78" fill="currentColor" fillOpacity="0.22" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" />
               </svg>
             </div>
           </div>
 
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div className="text-center mb-16">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200 mb-3">
-                <Box className="w-3.5 h-3.5" /> {data.servicesScope.badge}
+              <span className="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.18em] text-amber-700 mb-3">
+                <span className="w-5 h-[1.5px] bg-amber-600 shrink-0" aria-hidden="true" />
+                {data.servicesScope.badge}
+                <span className="w-5 h-[1.5px] bg-amber-600 shrink-0" aria-hidden="true" />
               </span>
               <h2 className="text-3xl md:text-4xl font-display font-extrabold text-slate-900 tracking-tight">
                 {data.servicesScope.title}
@@ -2028,38 +2225,37 @@ export default function Procurement() {
             <div className="absolute left-[10%] bottom-[10%] w-[34rem] h-[34rem] rounded-full bg-gradient-to-br from-emerald-200/30 to-teal-100/20 blur-3xl" />
 
             {/* Outer Left Upper: Digital Lab Oscilloscope */}
-            <div className="hidden xl:block absolute left-[2.5%] top-[22%] animate-float-3 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.oscilloscope}>
-              <svg viewBox="0 0 110 90" className="w-18 h-14 text-slate-700 fill-none">
-                <rect x="8" y="12" width="94" height="66" rx="7" stroke="currentColor" strokeWidth="2.4" fill="white" />
-                <rect x="16" y="20" width="54" height="44" rx="3" stroke="currentColor" strokeWidth="1.8" />
-                <path d="M18,44 Q26,26 34,44 T50,44 T66,44" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-                <circle cx="84" cy="28" r="6" stroke="currentColor" strokeWidth="1.8" />
-                <circle cx="84" cy="46" r="6" stroke="currentColor" strokeWidth="1.8" />
-                <line x1="78" y1="60" x2="90" y2="60" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+            <div className="hidden xl:block absolute left-[2.5%] top-[22%] animate-float-3 opacity-[0.16] hover:opacity-80 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.oscilloscope}>
+              <svg viewBox="0 0 110 90" className="w-18 h-14 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="12" width="94" height="66" rx="10" fill="currentColor" fillOpacity="0.08" stroke="currentColor" strokeWidth="1.8" />
+                <rect x="16" y="20" width="54" height="44" rx="5" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.5" />
+                <path d="M20,44 Q28,26 36,44 T52,44 T66,44" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" />
+                <circle cx="84" cy="29" r="5.5" fill="currentColor" fillOpacity="0.18" stroke="currentColor" strokeWidth="1.5" />
+                <circle cx="84" cy="46" r="5.5" fill="currentColor" fillOpacity="0.18" stroke="currentColor" strokeWidth="1.5" />
+                <rect x="78" y="58" width="12" height="5" rx="2" fill="currentColor" fillOpacity="0.35" />
               </svg>
             </div>
 
             {/* Outer Right Mid: 8-Point Trade Compass Rose */}
-            <div className="hidden xl:block absolute right-[2.5%] top-[48%] animate-float-2 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.compass}>
-              <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
-                <circle cx="50" cy="50" r="36" stroke="currentColor" strokeWidth="2" strokeDasharray="4 3" fill="white" />
-                <circle cx="50" cy="50" r="26" stroke="currentColor" strokeWidth="1.4" />
-                <polygon points="50,12 56,42 50,50 44,42" fill="currentColor" opacity="0.45" />
-                <polygon points="50,88 56,58 50,50 44,58" stroke="currentColor" strokeWidth="1.8" />
-                <polygon points="12,50 42,44 50,50 42,56" stroke="currentColor" strokeWidth="1.8" />
-                <polygon points="88,50 58,44 50,50 58,56" fill="currentColor" opacity="0.25" />
-                <circle cx="50" cy="50" r="4.5" stroke="currentColor" strokeWidth="2" fill="white" />
+            <div className="hidden xl:block absolute right-[2.5%] top-[48%] animate-float-2 opacity-[0.16] hover:opacity-80 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.compass}>
+              <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="36" fill="currentColor" fillOpacity="0.08" stroke="currentColor" strokeWidth="1.6" strokeDasharray="4 4" />
+                <circle cx="50" cy="50" r="24" fill="#FFFFFF" stroke="currentColor" strokeOpacity="0.5" strokeWidth="1.3" />
+                <polygon points="50,15 56,42 50,50 44,42" fill="currentColor" fillOpacity="0.55" />
+                <polygon points="50,85 56,58 50,50 44,58" fill="currentColor" fillOpacity="0.18" stroke="currentColor" strokeWidth="1.4" />
+                <circle cx="50" cy="50" r="4" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.8" />
               </svg>
             </div>
 
             {/* Outer Left Lower: Pallet Dolly Hand-Truck */}
-            <div className="hidden xl:block absolute left-[2.5%] bottom-[16%] animate-float-4 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.dolly}>
-              <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
-                <path d="M26,18 L34,18 L34,74 L78,74" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />
-                <circle cx="32" cy="80" r="9" stroke="currentColor" strokeWidth="2.5" fill="white" />
-                <rect x="42" y="48" width="28" height="22" rx="2.5" stroke="currentColor" strokeWidth="2.2" fill="white" />
-                <rect x="46" y="28" width="22" height="18" rx="2.5" stroke="currentColor" strokeWidth="2.2" fill="white" />
-                <line x1="50" y1="58" x2="62" y2="58" stroke="currentColor" strokeWidth="1.6" />
+            <div className="hidden xl:block absolute left-[2.5%] bottom-[16%] animate-float-4 opacity-[0.16] hover:opacity-80 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.dolly}>
+              <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24,18 L34,18 L34,74 L78,74" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+                <circle cx="33" cy="79" r="9" fill="#FFFFFF" stroke="currentColor" strokeWidth="2.1" />
+                <circle cx="33" cy="79" r="3" fill="currentColor" fillOpacity="0.45" />
+                <rect x="42" y="48" width="30" height="22" rx="4" fill="currentColor" fillOpacity="0.12" stroke="currentColor" strokeWidth="1.7" />
+                <rect x="46" y="26" width="23" height="19" rx="4" fill="currentColor" fillOpacity="0.08" stroke="currentColor" strokeWidth="1.7" />
+                <rect x="50" y="54" width="12" height="4" rx="1.5" fill="currentColor" fillOpacity="0.3" />
               </svg>
             </div>
           </div>
@@ -2068,14 +2264,21 @@ export default function Procurement() {
             {/* Section Header */}
             <div className="text-center max-w-3xl mx-auto mb-20 md:mb-28">
               <motion.div
-                initial={{ opacity: 0, scale: 0.9, y: 15 }}
-                whileInView={{ opacity: 1, scale: 1, y: 0 }}
+                initial={{ opacity: 0, y: 12 }}
+                whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.5, ease: "easeOut" }}
-                className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100/90 text-amber-900 border border-amber-300/80 mb-4 shadow-sm backdrop-blur-sm"
+                transition={{ duration: 0.45, ease: "easeOut" }}
+                className="inline-flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.2em] text-slate-600 mb-5"
               >
-                <Sparkles className="w-3.5 h-3.5 text-amber-600 animate-spin" style={{ animationDuration: '4s' }} />
-                <span>{data.howItWorks.badge}</span>
+                <span className="w-7 h-[1.5px] bg-amber-500 rounded-full" aria-hidden="true" />
+                <svg viewBox="0 0 24 24" className="w-4 h-4 text-amber-600 shrink-0" fill="none" aria-hidden="true">
+                  <rect x="2.5" y="3" width="7" height="7" rx="1.8" fill="currentColor" fillOpacity="0.16" stroke="currentColor" strokeWidth="1.6" />
+                  <rect x="14.5" y="14" width="7" height="7" rx="1.8" fill="currentColor" fillOpacity="0.16" stroke="currentColor" strokeWidth="1.6" />
+                  <path d="M9.5 6.5H14.5C16.433 6.5 18 8.067 18 10V14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+                  <circle cx="18" cy="10" r="1.5" fill="currentColor" />
+                </svg>
+                <span className="text-slate-700">{data.howItWorks.badge}</span>
+                <span className="w-7 h-[1.5px] bg-amber-500 rounded-full" aria-hidden="true" />
               </motion.div>
 
               <motion.h2 
@@ -2110,9 +2313,6 @@ export default function Procurement() {
               {/* Step Cards Loop */}
               <div className="space-y-14 md:space-y-24 relative">
                 {data.howItWorks.steps.map((s, idx) => {
-                  const stepIcons = [Link2, Calculator, Wallet, Globe, ShieldCheck, Truck];
-                  const StepIcon = stepIcons[idx] || CheckCircle2;
-                  
                   const stepStyles = [
                     {
                       gradient: "from-amber-500 to-orange-500",
@@ -2203,8 +2403,8 @@ export default function Procurement() {
                           transition={{ type: "spring", stiffness: 400, damping: 15 }}
                           className="relative flex items-center justify-center cursor-pointer group"
                         >
-                          {/* Pulsing Outer Glow */}
-                          <div className={`absolute w-12 h-12 md:w-14 md:h-14 rounded-full ${style.dotBg} opacity-20 animate-ping`} />
+                          {/* Soft Outer Halo */}
+                          <div className={`absolute w-12 h-12 md:w-14 md:h-14 rounded-full ${style.dotBg} opacity-10`} />
                           
                           {/* Center Step Badge Ring */}
                           <div className={`w-9 h-9 md:w-12 md:h-12 rounded-full bg-gradient-to-br ${style.gradient} text-white font-black text-xs md:text-sm flex items-center justify-center shadow-xl border-2 border-white ring-4 ${style.ringColor} transition-transform`}>
@@ -2223,10 +2423,9 @@ export default function Procurement() {
                           {/* Top Accent Gradient Bar with subtle shine */}
                           <div className={`absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r ${style.gradient}`} />
 
-                          {/* Header row with Icon & Badges */}
+                          {/* Header row with editorial stage eyebrow */}
                           <div className={`flex items-center gap-3 mb-5 ${isEven ? "md:justify-end" : "md:justify-start"}`}>
-                            <span className={`inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider ${style.badgeBg} border shadow-xs`}>
-                              <span className={`w-2 h-2 rounded-full ${style.dotBg} animate-pulse`} />
+                            <span className={`inline-flex items-center gap-2 px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider ${style.badgeBg} border`}>
                               {style.pillText}
                             </span>
                           </div>
@@ -2238,7 +2437,7 @@ export default function Procurement() {
                               transition={{ duration: 0.5 }}
                               className={`w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br ${style.iconBg} text-white flex items-center justify-center shrink-0 shadow-md group-hover:shadow-lg group-hover:scale-105 transition-all p-3`}
                             >
-                              <StepIcon className="w-6 h-6 sm:w-7 sm:h-7" strokeWidth={2.2} />
+                              <StepCardVector idx={idx} />
                             </motion.div>
                             <h3 className="text-xl sm:text-2xl font-display font-extrabold text-slate-900 group-hover:text-slate-950 transition-colors pt-1">
                               {s.title}
@@ -2252,7 +2451,10 @@ export default function Procurement() {
 
                           {/* Bottom Stage Pill / Direct Benefit */}
                           <div className={`pt-3.5 border-t border-slate-100 flex items-center text-xs font-semibold text-slate-500 ${isEven ? "md:justify-end" : "md:justify-start"} gap-2`}>
-                            <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+                            <svg viewBox="0 0 18 18" className="w-4 h-4 text-emerald-600 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                              <circle cx="9" cy="9" r="7.5" fill="currentColor" fillOpacity="0.14" stroke="currentColor" strokeWidth="1.4" />
+                              <path d="M5.8 9.2L7.9 11.3L12.4 6.8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+                            </svg>
                             <span className="text-slate-600">
                               {data.howItWorks.stepFootnotes[idx]}
                             </span>
@@ -2282,42 +2484,40 @@ export default function Procurement() {
 
             {/* Bottom Quick-Action Prompt */}
             <motion.div
-              initial={{ opacity: 0, y: 30, scale: 0.96 }}
-              whileInView={{ opacity: 1, y: 0, scale: 1 }}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.2, ease: "easeOut" }}
-              className="mt-20 md:mt-28 bg-gradient-to-r from-slate-950 via-slate-900 to-slate-950 text-white rounded-3xl p-7 md:p-10 shadow-2xl border border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-6 relative overflow-hidden"
+              transition={{ duration: 0.5, delay: 0.15, ease: "easeOut" }}
+              className="mt-14 md:mt-20 max-w-4xl mx-auto bg-white rounded-2xl px-6 py-5 sm:px-8 sm:py-6 shadow-[0_8px_28px_-10px_rgba(15,23,42,0.07)] border border-slate-200/90 flex flex-col sm:flex-row items-center justify-between gap-5"
             >
-              {/* Background ambient glow */}
-              <div className="absolute right-0 top-0 w-80 h-80 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
-
-              <div className="flex items-center gap-5 text-center sm:text-left relative z-10">
-                <div className="w-14 h-14 rounded-2xl bg-amber-500/15 border border-amber-500/30 text-amber-400 flex items-center justify-center shrink-0 shadow-inner">
-                  <Zap className="w-7 h-7" />
+              <div className="flex items-center gap-4 text-center sm:text-left">
+                <div className="w-11 h-11 rounded-xl bg-slate-50 border border-slate-200 text-amber-600 flex items-center justify-center shrink-0">
+                  <svg viewBox="0 0 28 28" className="w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="3" y="5" width="22" height="18" rx="4" fill="currentColor" fillOpacity="0.14" stroke="currentColor" strokeWidth="1.7" />
+                    <path d="M8 11H16" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+                    <path d="M8 16H13" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+                    <path d="M17.5 14L21 17.5M21 17.5L17.5 21M21 17.5H15.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
                 </div>
                 <div>
-                  <h4 className="text-xl md:text-2xl font-bold font-display text-white">
+                  <h4 className="text-lg md:text-xl font-bold font-display text-slate-900">
                     {data.quickAction.title}
                   </h4>
-                  <p className="text-slate-300 text-xs sm:text-sm mt-1 max-w-lg">
+                  <p className="text-slate-600 text-xs sm:text-sm mt-0.5 max-w-md">
                     {data.quickAction.desc}
                   </p>
                 </div>
               </div>
 
-              <div className="flex flex-wrap items-center justify-center gap-3 shrink-0 relative z-10">
-                <motion.a
-                  whileHover={{ scale: 1.04 }}
-                  whileTap={{ scale: 0.97 }}
-                  href="https://wa.me/917406296116?text=Hi%20Byalance%2C%20I%20want%20to%20send%20a%20product%20link%20for%20a%20quote."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs uppercase tracking-wider shadow-lg hover:shadow-amber-500/30 transition-all cursor-pointer"
-                >
-                  <span>{data.quickAction.button}</span>
-                  <ArrowUpRight className="w-4 h-4" />
-                </motion.a>
-              </div>
+              <a
+                href="https://wa.me/917406296116?text=Hi%20Byalance%2C%20I%20want%20to%20send%20a%20product%20link%20for%20a%20quote."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-green-600 hover:bg-green-700 text-white font-bold text-xs uppercase tracking-wider shadow-sm transition-colors cursor-pointer shrink-0 whitespace-nowrap"
+              >
+                <span>{data.quickAction.button}</span>
+                <ArrowUpRight className="w-4 h-4" />
+              </a>
             </motion.div>
           </div>
         </section>
@@ -2327,41 +2527,42 @@ export default function Procurement() {
           {/* Unique Procurement Edge Doodles */}
           <div className="absolute inset-0 pointer-events-none select-none z-0 overflow-hidden">
             {/* Top-Left: Dockside Port Gantry Crane */}
-            <div className="hidden lg:block absolute left-[2.5%] top-[8%] animate-float-1 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.crane}>
-              <svg viewBox="0 0 110 100" className="w-18 h-16 text-slate-700 fill-none">
-                <line x1="12" y1="88" x2="96" y2="88" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
-                <line x1="26" y1="88" x2="32" y2="24" stroke="currentColor" strokeWidth="2.4" />
-                <line x1="48" y1="88" x2="42" y2="24" stroke="currentColor" strokeWidth="2.4" />
-                <line x1="28" y1="68" x2="46" y2="54" stroke="currentColor" strokeWidth="1.5" />
-                <line x1="46" y1="68" x2="29" y2="54" stroke="currentColor" strokeWidth="1.5" />
-                <path d="M16,28 L94,16 L94,24 L16,34 Z" stroke="currentColor" strokeWidth="2" fill="white" />
-                <rect x="68" y="23" width="14" height="6" rx="1.5" stroke="currentColor" strokeWidth="1.6" />
-                <line x1="75" y1="29" x2="75" y2="54" stroke="currentColor" strokeWidth="1.8" strokeDasharray="3 2" />
-                <rect x="66" y="54" width="18" height="14" rx="2" stroke="currentColor" strokeWidth="2" fill="white" />
+            <div className="hidden lg:block absolute left-[2.5%] top-[8%] animate-float-1 opacity-[0.16] hover:opacity-80 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.crane}>
+              <svg viewBox="0 0 110 100" className="w-18 h-16 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="12" y="84" width="84" height="5" rx="2.5" fill="currentColor" fillOpacity="0.25" />
+                <path d="M26,84 L33,24 H43 L48,84" fill="currentColor" fillOpacity="0.08" stroke="currentColor" strokeWidth="1.9" strokeLinejoin="round" />
+                <line x1="29" y1="64" x2="46" y2="50" stroke="currentColor" strokeWidth="1.3" />
+                <line x1="46" y1="64" x2="30" y2="50" stroke="currentColor" strokeWidth="1.3" />
+                <path d="M16,28 L94,16 L94,25 L16,35 Z" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
+                <rect x="66" y="23" width="16" height="7" rx="2" fill="currentColor" fillOpacity="0.3" />
+                <line x1="74" y1="30" x2="74" y2="52" stroke="currentColor" strokeWidth="1.6" strokeDasharray="3 2" />
+                <rect x="64" y="52" width="22" height="15" rx="3" fill="currentColor" fillOpacity="0.14" stroke="currentColor" strokeWidth="1.7" />
               </svg>
             </div>
 
             {/* Bottom-Left: Global Supply Chain Waypoints Route */}
-            <div className="hidden lg:block absolute left-[2.5%] bottom-[8%] animate-float-3 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.waypoints}>
-              <svg viewBox="0 0 110 80" className="w-18 h-14 text-slate-700 fill-none">
-                <path d="M18,56 C32,20 56,64 72,30 C80,16 90,22 94,26" stroke="currentColor" strokeWidth="2.2" strokeDasharray="4 3" strokeLinecap="round" />
-                <circle cx="18" cy="56" r="6" stroke="currentColor" strokeWidth="2.2" fill="white" />
-                <circle cx="52" cy="44" r="5" stroke="currentColor" strokeWidth="2" fill="white" />
-                <circle cx="94" cy="26" r="7" stroke="currentColor" strokeWidth="2.4" fill="white" />
-                <circle cx="94" cy="26" r="2.5" fill="currentColor" />
+            <div className="hidden lg:block absolute left-[2.5%] bottom-[8%] animate-float-3 opacity-[0.16] hover:opacity-80 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.waypoints}>
+              <svg viewBox="0 0 110 80" className="w-18 h-14 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M18,56 C32,20 56,64 72,30 C80,16 90,22 94,26" stroke="currentColor" strokeWidth="1.9" strokeDasharray="4 4" strokeLinecap="round" />
+                <circle cx="18" cy="56" r="7" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.9" />
+                <circle cx="18" cy="56" r="2.5" fill="currentColor" fillOpacity="0.45" />
+                <circle cx="52" cy="44" r="6" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.7" />
+                <circle cx="94" cy="26" r="8" fill="currentColor" fillOpacity="0.16" stroke="currentColor" strokeWidth="1.9" />
+                <circle cx="94" cy="26" r="3" fill="currentColor" />
               </svg>
             </div>
 
             {/* Top-Right: Quadcopter Drone / Embedded Hardware */}
-            <div className="hidden lg:block absolute right-[2.5%] top-[8%] animate-float-2 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.droneWing}>
-              <svg viewBox="0 0 110 100" className="w-16 h-15 text-slate-700 fill-none">
-                <line x1="28" y1="26" x2="82" y2="74" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
-                <line x1="82" y1="26" x2="28" y2="74" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
-                <rect x="44" y="40" width="22" height="20" rx="5" stroke="currentColor" strokeWidth="2.2" fill="white" />
-                <circle cx="28" cy="26" r="14" stroke="currentColor" strokeWidth="1.8" strokeDasharray="4 2" fill="white" />
-                <circle cx="82" cy="26" r="14" stroke="currentColor" strokeWidth="1.8" strokeDasharray="4 2" fill="white" />
-                <circle cx="28" cy="74" r="14" stroke="currentColor" strokeWidth="1.8" strokeDasharray="4 2" fill="white" />
-                <circle cx="82" cy="74" r="14" stroke="currentColor" strokeWidth="1.8" strokeDasharray="4 2" fill="white" />
+            <div className="hidden lg:block absolute right-[2.5%] top-[8%] animate-float-2 opacity-[0.16] hover:opacity-80 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.droneWing}>
+              <svg viewBox="0 0 110 100" className="w-16 h-15 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="28" y1="26" x2="82" y2="74" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" />
+                <line x1="82" y1="26" x2="28" y2="74" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" />
+                <circle cx="28" cy="26" r="14" fill="currentColor" fillOpacity="0.08" stroke="currentColor" strokeWidth="1.5" strokeDasharray="4 3" />
+                <circle cx="82" cy="26" r="14" fill="currentColor" fillOpacity="0.08" stroke="currentColor" strokeWidth="1.5" strokeDasharray="4 3" />
+                <circle cx="28" cy="74" r="14" fill="currentColor" fillOpacity="0.08" stroke="currentColor" strokeWidth="1.5" strokeDasharray="4 3" />
+                <circle cx="82" cy="74" r="14" fill="currentColor" fillOpacity="0.08" stroke="currentColor" strokeWidth="1.5" strokeDasharray="4 3" />
+                <rect x="43" y="39" width="24" height="22" rx="6" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.9" />
+                <circle cx="55" cy="50" r="4" fill="currentColor" fillOpacity="0.4" />
               </svg>
             </div>
           </div>
@@ -2369,8 +2570,9 @@ export default function Procurement() {
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div>
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-green-50 text-green-700 border border-green-200 mb-4">
-                  <Award className="w-3.5 h-3.5" /> {data.benefits.badge}
+                <span className="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.16em] text-emerald-700 mb-4">
+                  <span className="w-5 h-[2px] bg-emerald-600 shrink-0" aria-hidden="true" />
+                  {data.benefits.badge}
                 </span>
                 <h2 className="text-3xl md:text-4xl font-display font-extrabold text-slate-900 tracking-tight mb-6">
                   {data.benefits.title}
@@ -2393,8 +2595,16 @@ export default function Procurement() {
 
               {/* TARGET CUSTOMERS CARD */}
               <div className="bg-gradient-to-br from-amber-500 to-amber-600 rounded-3xl p-8 md:p-10 text-white shadow-xl relative overflow-hidden">
-                <div className="absolute top-0 right-0 transform translate-x-10 -translate-y-10 opacity-10 pointer-events-none">
-                  <Globe className="w-64 h-64 text-white" />
+                <div className="absolute -top-8 -right-8 opacity-[0.14] pointer-events-none">
+                  <svg viewBox="0 0 220 220" className="w-64 h-64 text-white" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="110" cy="110" r="88" stroke="currentColor" strokeWidth="1.5" strokeDasharray="6 6" />
+                    <circle cx="110" cy="110" r="62" stroke="currentColor" strokeWidth="1.5" />
+                    <ellipse cx="110" cy="110" rx="30" ry="88" stroke="currentColor" strokeWidth="1.3" />
+                    <line x1="22" y1="84" x2="198" y2="84" stroke="currentColor" strokeWidth="1.2" />
+                    <line x1="22" y1="136" x2="198" y2="136" stroke="currentColor" strokeWidth="1.2" />
+                    <circle cx="152" cy="70" r="6" fill="currentColor" />
+                    <circle cx="74" cy="144" r="5" fill="currentColor" />
+                  </svg>
                 </div>
                 <h3 className="text-2xl md:text-3xl font-display font-black mb-3">{data.targetCustomers.cardTitle}</h3>
                 <p className="text-amber-100 text-sm leading-relaxed mb-8 font-medium">
@@ -2429,29 +2639,32 @@ export default function Procurement() {
         {/* FAQS */}
         <section id="faqs" className="py-16 md:py-24 bg-slate-50 border-t border-slate-200/80 relative overflow-hidden">
           <div className="absolute inset-0 pointer-events-none select-none z-0 overflow-hidden">
-            <div className="hidden lg:block absolute left-[2.5%] top-[12%] animate-float-4 opacity-[0.12] hover:opacity-70 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.caliperMeasure}>
-              <svg viewBox="0 0 110 90" className="w-18 h-14 text-slate-700 fill-none">
-                <path d="M16,18 L24,18 L24,62 L14,48 L14,22 Z" stroke="currentColor" strokeWidth="2.2" strokeLinejoin="round" fill="white" />
-                <rect x="24" y="28" width="76" height="14" rx="2" stroke="currentColor" strokeWidth="2.2" fill="white" />
-                <path d="M44,24 L64,24 L64,46 L52,46 L44,62 L40,56 L40,46 Z" stroke="currentColor" strokeWidth="2.2" strokeLinejoin="round" fill="white" />
-                <line x1="74" y1="28" x2="74" y2="35" stroke="currentColor" strokeWidth="1.5" />
-                <line x1="84" y1="28" x2="84" y2="35" stroke="currentColor" strokeWidth="1.5" />
+            <div className="hidden lg:block absolute left-[2.5%] top-[12%] animate-float-4 opacity-[0.15] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.caliperMeasure}>
+              <svg viewBox="0 0 110 90" className="w-18 h-14 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16,18 L24,18 L24,62 L14,48 L14,22 Z" fill="currentColor" fillOpacity="0.14" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+                <rect x="24" y="28" width="76" height="14" rx="3" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.8" />
+                <path d="M44,24 L64,24 L64,46 L52,46 L44,62 L40,56 L40,46 Z" fill="currentColor" fillOpacity="0.14" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+                <line x1="74" y1="28" x2="74" y2="35" stroke="currentColor" strokeWidth="1.4" />
+                <line x1="84" y1="28" x2="84" y2="35" stroke="currentColor" strokeWidth="1.4" />
               </svg>
             </div>
-            <div className="hidden lg:block absolute right-[2.5%] bottom-[12%] animate-float-2 opacity-[0.12] hover:opacity-70 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.originCert}>
-              <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
-                <path d="M24,16 L76,16 C80,16 80,24 74,26 L74,78 C74,84 68,86 64,86 L20,86 C26,82 26,76 26,72 L26,24 C26,18 20,16 24,16 Z" stroke="currentColor" strokeWidth="2.4" strokeLinejoin="round" fill="white" />
-                <line x1="36" y1="34" x2="64" y2="34" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-                <line x1="36" y1="46" x2="60" y2="46" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-                <circle cx="58" cy="68" r="10" stroke="currentColor" strokeWidth="2.2" fill="white" />
-                <path d="M53,77 L50,90 L58,85 L66,90 L63,77" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
+            <div className="hidden lg:block absolute right-[2.5%] bottom-[12%] animate-float-2 opacity-[0.15] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={doodleTips.originCert}>
+              <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="22" y="14" width="54" height="70" rx="8" fill="currentColor" fillOpacity="0.09" stroke="currentColor" strokeWidth="1.8" />
+                <rect x="32" y="28" width="32" height="5" rx="2.5" fill="currentColor" fillOpacity="0.35" />
+                <rect x="32" y="40" width="24" height="3.5" rx="1.75" fill="currentColor" fillOpacity="0.22" />
+                <circle cx="62" cy="68" r="10.5" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.9" />
+                <circle cx="62" cy="68" r="6" fill="currentColor" fillOpacity="0.18" />
+                <path d="M57,78 L54,91 L62,86 L70,91 L67,78" fill="currentColor" fillOpacity="0.2" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" />
               </svg>
             </div>
           </div>
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div className="text-center mb-12 md:mb-16">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-700 border border-amber-200 mb-3">
-                <HelpCircle className="w-3.5 h-3.5" /> {data.faq.badge}
+              <span className="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.18em] text-amber-700 mb-3">
+                <span className="w-5 h-[1.5px] bg-amber-600 shrink-0" aria-hidden="true" />
+                {data.faq.badge}
+                <span className="w-5 h-[1.5px] bg-amber-600 shrink-0" aria-hidden="true" />
               </span>
               <h2 className="text-3xl md:text-4xl font-display font-extrabold text-slate-900 tracking-tight">
                 {data.faq.title}

@@ -1,6 +1,5 @@
 import React from 'react';
 import { 
-  ShieldCheck, 
   Cpu, 
   Layers, 
   GraduationCap, 
@@ -490,6 +489,80 @@ const importDoodleTooltips: Record<Language, {
   }
 };
 
+function CategoryVectorIcon({ idx }: { idx: number }) {
+  switch (idx) {
+    case 0:
+      // Precision Sensing & Wireless Nodes
+      return (
+        <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="12" cy="12" r="3.2" fill="currentColor" fillOpacity="0.35" stroke="currentColor" strokeWidth="1.7" />
+          <path d="M6.5 6.5C4.5 9 4.5 15 6.5 17.5M17.5 6.5C19.5 9 19.5 15 17.5 17.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+          <path d="M3.8 4C1 7.8 1 16.2 3.8 20M20.2 4C23 7.8 23 16.2 20.2 20" stroke="currentColor" strokeOpacity="0.5" strokeWidth="1.5" strokeLinecap="round" />
+        </svg>
+      );
+    case 1:
+      // Semiconductors & Custom PCBs
+      return (
+        <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="6" y="6" width="12" height="12" rx="2.5" fill="currentColor" fillOpacity="0.22" stroke="currentColor" strokeWidth="1.7" />
+          <rect x="9.5" y="9.5" width="5" height="5" rx="1" fill="currentColor" fillOpacity="0.55" />
+          <path d="M9 3V6M15 3V6M9 18V21M15 18V21M3 9H6M3 15H6M18 9H21M18 15H21" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+        </svg>
+      );
+    case 2:
+      // STEM Kits & Prototyping
+      return (
+        <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 3L21 7.5L12 12L3 7.5L12 3Z" fill="currentColor" fillOpacity="0.25" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
+          <path d="M6 10.5V16C6 17.8 8.7 19.5 12 19.5C15.3 19.5 18 17.8 18 16V10.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+          <path d="M21 8V14.5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+        </svg>
+      );
+    case 3:
+      // CNC Machinery & Mechanical Actuators
+      return (
+        <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" fill="currentColor" fillOpacity="0.3" stroke="currentColor" strokeWidth="1.7" />
+          <path d="M12 2.5V5M12 19V21.5M4.5 7.5L6.7 8.8M17.3 15.2L19.5 16.5M4.5 16.5L6.7 15.2M17.3 8.8L19.5 7.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+          <circle cx="12" cy="12" r="7.5" stroke="currentColor" strokeOpacity="0.45" strokeWidth="1.4" strokeDasharray="3 2.5" />
+        </svg>
+      );
+    case 4:
+      // Robotics & Edge AI Compute
+      return (
+        <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="4.5" y="7" width="15" height="12" rx="3.5" fill="currentColor" fillOpacity="0.22" stroke="currentColor" strokeWidth="1.7" />
+          <circle cx="9.2" cy="12.5" r="1.4" fill="currentColor" />
+          <circle cx="14.8" cy="12.5" r="1.4" fill="currentColor" />
+          <path d="M9.5 16H14.5M12 3.5V7" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+          <circle cx="12" cy="3" r="1.3" fill="currentColor" />
+        </svg>
+      );
+    case 5:
+      // Hardware Lab & Calibration Tools
+      return (
+        <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="3" y="4.5" width="18" height="14" rx="3" fill="currentColor" fillOpacity="0.2" stroke="currentColor" strokeWidth="1.7" />
+          <path d="M5.5 12H8.5L10.5 8.5L13 15L15 11H18.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M8.5 21H15.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+        </svg>
+      );
+    case 6:
+    default:
+      // Drones & UAV Avionics
+      return (
+        <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M6.5 6.5L17.5 17.5M17.5 6.5L6.5 17.5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+          <rect x="9.5" y="9.5" width="5" height="5" rx="1.5" fill="currentColor" fillOpacity="0.4" stroke="currentColor" strokeWidth="1.5" />
+          <circle cx="5.5" cy="5.5" r="2.8" fill="currentColor" fillOpacity="0.18" stroke="currentColor" strokeWidth="1.4" />
+          <circle cx="18.5" cy="5.5" r="2.8" fill="currentColor" fillOpacity="0.18" stroke="currentColor" strokeWidth="1.4" />
+          <circle cx="5.5" cy="18.5" r="2.8" fill="currentColor" fillOpacity="0.18" stroke="currentColor" strokeWidth="1.4" />
+          <circle cx="18.5" cy="18.5" r="2.8" fill="currentColor" fillOpacity="0.18" stroke="currentColor" strokeWidth="1.4" />
+        </svg>
+      );
+  }
+}
+
 export default function ImportCategories() {
   const { language } = useLanguage();
   const currentLang = (language as Language) in importCategoriesI18n ? (language as Language) : 'en';
@@ -501,80 +574,65 @@ export default function ImportCategories() {
       {/* Unique Hardware & Engineering Edge Doodles */}
       <div className="absolute inset-0 pointer-events-none select-none z-0 overflow-hidden">
         {/* Top-Left: Quadcopter Drone / UAV */}
-        <div className="hidden lg:block absolute left-[2.5%] top-[7%] animate-float-2 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.drone}>
-          <svg viewBox="0 0 110 100" className="w-16 h-15 text-slate-700 fill-none">
-            <line x1="28" y1="26" x2="82" y2="74" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
-            <line x1="82" y1="26" x2="28" y2="74" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
-            <rect x="44" y="40" width="22" height="20" rx="5" stroke="currentColor" strokeWidth="2.2" fill="white" />
-            <circle cx="55" cy="50" r="4" fill="currentColor" />
-            <circle cx="28" cy="26" r="14" stroke="currentColor" strokeWidth="1.8" strokeDasharray="4 2" fill="white" />
-            <circle cx="82" cy="26" r="14" stroke="currentColor" strokeWidth="1.8" strokeDasharray="4 2" fill="white" />
-            <circle cx="28" cy="74" r="14" stroke="currentColor" strokeWidth="1.8" strokeDasharray="4 2" fill="white" />
-            <circle cx="82" cy="74" r="14" stroke="currentColor" strokeWidth="1.8" strokeDasharray="4 2" fill="white" />
-            <circle cx="28" cy="26" r="3" fill="currentColor" />
-            <circle cx="82" cy="26" r="3" fill="currentColor" />
-            <circle cx="28" cy="74" r="3" fill="currentColor" />
-            <circle cx="82" cy="74" r="3" fill="currentColor" />
+        <div className="hidden lg:block absolute left-[2.5%] top-[7%] animate-float-2 opacity-[0.16] hover:opacity-80 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.drone}>
+          <svg viewBox="0 0 110 100" className="w-16 h-15 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+            <line x1="28" y1="26" x2="82" y2="74" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" />
+            <line x1="82" y1="26" x2="28" y2="74" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" />
+            <circle cx="28" cy="26" r="14" fill="currentColor" fillOpacity="0.08" stroke="currentColor" strokeWidth="1.5" strokeDasharray="4 3" />
+            <circle cx="82" cy="26" r="14" fill="currentColor" fillOpacity="0.08" stroke="currentColor" strokeWidth="1.5" strokeDasharray="4 3" />
+            <circle cx="28" cy="74" r="14" fill="currentColor" fillOpacity="0.08" stroke="currentColor" strokeWidth="1.5" strokeDasharray="4 3" />
+            <circle cx="82" cy="74" r="14" fill="currentColor" fillOpacity="0.08" stroke="currentColor" strokeWidth="1.5" strokeDasharray="4 3" />
+            <rect x="43" y="39" width="24" height="22" rx="6" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.9" />
+            <circle cx="55" cy="50" r="4" fill="currentColor" fillOpacity="0.4" />
           </svg>
         </div>
 
         {/* Top-Right: Articulated Robotic Arm */}
-        <div className="hidden lg:block absolute right-[2.5%] top-[7%] animate-float-1 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.robotics}>
-          <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
-            <rect x="18" y="80" width="44" height="10" rx="3" stroke="currentColor" strokeWidth="2.4" fill="white" />
-            <path d="M32,80 L32,68 C32,64 48,64 48,68 L48,80" stroke="currentColor" strokeWidth="2.2" fill="white" />
-            <line x1="40" y1="68" x2="26" y2="38" stroke="currentColor" strokeWidth="4" strokeLinecap="round" />
-            <circle cx="40" cy="68" r="5" stroke="currentColor" strokeWidth="2" fill="white" />
-            <line x1="26" y1="38" x2="62" y2="24" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" />
-            <circle cx="26" cy="38" r="5" stroke="currentColor" strokeWidth="2" fill="white" />
-            <circle cx="64" cy="24" r="4.5" stroke="currentColor" strokeWidth="2" fill="white" />
-            {/* Servo Claw Gripper */}
-            <path d="M68,21 L82,16 L86,22" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
-            <path d="M68,27 L82,32 L86,26" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+        <div className="hidden lg:block absolute right-[2.5%] top-[7%] animate-float-1 opacity-[0.16] hover:opacity-80 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.robotics}>
+          <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="18" y="80" width="44" height="10" rx="4" fill="currentColor" fillOpacity="0.14" stroke="currentColor" strokeWidth="1.8" />
+            <path d="M32,80 L32,68 C32,64 48,64 48,68 L48,80" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.8" />
+            <line x1="40" y1="68" x2="26" y2="38" stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" />
+            <circle cx="40" cy="68" r="5" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.8" />
+            <line x1="26" y1="38" x2="62" y2="24" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" />
+            <circle cx="26" cy="38" r="5" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.8" />
+            <circle cx="64" cy="24" r="4.5" fill="currentColor" fillOpacity="0.25" stroke="currentColor" strokeWidth="1.8" />
+            <path d="M68,21 L82,16 L86,22" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M68,27 L82,32 L86,26" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
 
         {/* Bottom-Left: Printed Circuit Board (PCB) with Traces & Gold Edge Connector */}
-        <div className="hidden lg:block absolute left-[2.5%] bottom-[7%] animate-float-3 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.pcb}>
-          <svg viewBox="0 0 110 90" className="w-18 h-14 text-slate-700 fill-none">
-            <rect x="12" y="14" width="86" height="56" rx="5" stroke="currentColor" strokeWidth="2.4" fill="white" />
-            {/* Mounting holes */}
-            <circle cx="20" cy="22" r="3" stroke="currentColor" strokeWidth="1.6" />
-            <circle cx="90" cy="22" r="3" stroke="currentColor" strokeWidth="1.6" />
-            <circle cx="20" cy="62" r="3" stroke="currentColor" strokeWidth="1.6" />
-            <circle cx="90" cy="62" r="3" stroke="currentColor" strokeWidth="1.6" />
-            {/* Copper routing traces & via pads */}
-            <path d="M32,24 L48,24 L58,36 L78,36" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-            <path d="M32,44 L44,44 L54,54 L78,54" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-            <circle cx="32" cy="24" r="2.5" fill="currentColor" />
-            <circle cx="78" cy="36" r="2.5" fill="currentColor" />
-            <circle cx="32" cy="44" r="2.5" fill="currentColor" />
-            <circle cx="78" cy="54" r="2.5" fill="currentColor" />
-            {/* Gold Edge Connector Fingers */}
-            <rect x="34" y="70" width="42" height="10" rx="2" stroke="currentColor" strokeWidth="2" fill="white" />
-            <line x1="41" y1="70" x2="41" y2="80" stroke="currentColor" strokeWidth="1.6" />
-            <line x1="48" y1="70" x2="48" y2="80" stroke="currentColor" strokeWidth="1.6" />
-            <line x1="55" y1="70" x2="55" y2="80" stroke="currentColor" strokeWidth="1.6" />
-            <line x1="62" y1="70" x2="62" y2="80" stroke="currentColor" strokeWidth="1.6" />
-            <line x1="69" y1="70" x2="69" y2="80" stroke="currentColor" strokeWidth="1.6" />
+        <div className="hidden lg:block absolute left-[2.5%] bottom-[7%] animate-float-3 opacity-[0.16] hover:opacity-80 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.pcb}>
+          <svg viewBox="0 0 110 90" className="w-18 h-14 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="12" y="14" width="86" height="56" rx="8" fill="currentColor" fillOpacity="0.09" stroke="currentColor" strokeWidth="1.8" />
+            <circle cx="20" cy="22" r="2.8" stroke="currentColor" strokeWidth="1.4" />
+            <circle cx="90" cy="22" r="2.8" stroke="currentColor" strokeWidth="1.4" />
+            <circle cx="20" cy="62" r="2.8" stroke="currentColor" strokeWidth="1.4" />
+            <circle cx="90" cy="62" r="2.8" stroke="currentColor" strokeWidth="1.4" />
+            <path d="M32,26 L48,26 L58,38 L78,38" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M32,46 L44,46 L54,56 L78,56" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+            <circle cx="32" cy="26" r="2.5" fill="currentColor" />
+            <circle cx="78" cy="38" r="2.5" fill="currentColor" />
+            <rect x="34" y="70" width="42" height="10" rx="2.5" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.7" />
+            <line x1="42" y1="70" x2="42" y2="80" stroke="currentColor" strokeWidth="1.5" />
+            <line x1="50" y1="70" x2="50" y2="80" stroke="currentColor" strokeWidth="1.5" />
+            <line x1="58" y1="70" x2="58" y2="80" stroke="currentColor" strokeWidth="1.5" />
+            <line x1="66" y1="70" x2="66" y2="80" stroke="currentColor" strokeWidth="1.5" />
           </svg>
         </div>
 
         {/* Bottom-Right: Precision Vernier Caliper */}
-        <div className="hidden lg:block absolute right-[2.5%] bottom-[7%] animate-float-4 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.caliper}>
-          <svg viewBox="0 0 110 90" className="w-18 h-14 text-slate-700 fill-none">
-            {/* Fixed jaw & main scale beam */}
-            <path d="M16,18 L24,18 L24,62 L14,48 L14,22 Z" stroke="currentColor" strokeWidth="2.2" strokeLinejoin="round" fill="white" />
-            <rect x="24" y="28" width="76" height="14" rx="2" stroke="currentColor" strokeWidth="2.2" fill="white" />
-            {/* Vernier slider carriage & moving jaw */}
-            <path d="M44,24 L64,24 L64,46 L52,46 L44,62 L40,56 L40,46 Z" stroke="currentColor" strokeWidth="2.2" strokeLinejoin="round" fill="white" />
-            {/* Scale tick marks */}
-            <line x1="70" y1="28" x2="70" y2="34" stroke="currentColor" strokeWidth="1.5" />
-            <line x1="77" y1="28" x2="77" y2="36" stroke="currentColor" strokeWidth="1.5" />
-            <line x1="84" y1="28" x2="84" y2="34" stroke="currentColor" strokeWidth="1.5" />
-            <line x1="91" y1="28" x2="91" y2="36" stroke="currentColor" strokeWidth="1.5" />
-            {/* Thumb wheel */}
-            <circle cx="62" cy="49" r="3.5" stroke="currentColor" strokeWidth="1.6" fill="white" />
+        <div className="hidden lg:block absolute right-[2.5%] bottom-[7%] animate-float-4 opacity-[0.16] hover:opacity-80 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.caliper}>
+          <svg viewBox="0 0 110 90" className="w-18 h-14 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16,18 L24,18 L24,62 L14,48 L14,22 Z" fill="currentColor" fillOpacity="0.14" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+            <rect x="24" y="28" width="76" height="14" rx="3" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.8" />
+            <path d="M44,24 L64,24 L64,46 L52,46 L44,62 L40,56 L40,46 Z" fill="currentColor" fillOpacity="0.14" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+            <line x1="70" y1="28" x2="70" y2="34" stroke="currentColor" strokeWidth="1.4" />
+            <line x1="77" y1="28" x2="77" y2="36" stroke="currentColor" strokeWidth="1.4" />
+            <line x1="84" y1="28" x2="84" y2="34" stroke="currentColor" strokeWidth="1.4" />
+            <line x1="91" y1="28" x2="91" y2="36" stroke="currentColor" strokeWidth="1.4" />
+            <circle cx="62" cy="49" r="3.5" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.5" />
           </svg>
         </div>
       </div>
@@ -583,9 +641,15 @@ export default function ImportCategories() {
         
         {/* SECTION HEADER */}
         <div className="text-center max-w-3xl mx-auto mb-14">
-          <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-emerald-100 text-emerald-900 border border-emerald-300 mb-3.5 shadow-sm">
-            <ShieldCheck className="w-4 h-4 text-emerald-700" /> {t.legalBadge}
-          </span>
+          <div className="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.18em] text-emerald-700 mb-3.5">
+            <span className="w-5 h-[1.5px] bg-emerald-600 shrink-0" aria-hidden="true" />
+            <svg viewBox="0 0 20 20" className="w-4 h-4 text-emerald-700 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M10 2.5L16.5 5.2V10.5C16.5 14.3 13.7 17.3 10 18.6C6.3 17.3 3.5 14.3 3.5 10.5V5.2L10 2.5Z" fill="currentColor" fillOpacity="0.18" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" />
+              <path d="M7.3 10.4L9.2 12.3L12.9 8.6" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+            <span>{t.legalBadge}</span>
+            <span className="w-5 h-[1.5px] bg-emerald-600 shrink-0" aria-hidden="true" />
+          </div>
           <h2 className="text-3xl md:text-4xl font-display font-black text-slate-900 tracking-tight mb-4">
             {t.title}
           </h2>
@@ -596,21 +660,19 @@ export default function ImportCategories() {
 
         {/* CATEGORIES GRID */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
-          {t.categories.map((cat, idx) => {
-            const Icon = cat.icon;
-            return (
+          {t.categories.map((cat, idx) => (
               <div 
                 key={idx}
                 className="bg-white border border-slate-200/90 rounded-2xl p-6 shadow-sm hover:shadow-md hover:border-amber-400/80 transition-all duration-200 flex flex-col justify-between relative group"
               >
                 {cat.badge && (
-                  <span className="absolute top-4 right-4 text-[10px] font-extrabold uppercase tracking-wider bg-amber-100 text-amber-900 border border-amber-300 px-2 py-0.5 rounded-full">
+                  <span className="absolute top-4 right-4 text-[10px] font-bold uppercase tracking-wider bg-amber-50 text-amber-800 border border-amber-200 px-2.5 py-0.5 rounded-md">
                     {cat.badge}
                   </span>
                 )}
                 <div>
-                  <div className="w-12 h-12 rounded-xl bg-slate-900 text-amber-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
-                    <Icon className="w-6 h-6" />
+                  <div className="w-12 h-12 rounded-xl bg-amber-50/90 border border-amber-200/80 text-amber-700 flex items-center justify-center mb-4 group-hover:bg-amber-600 group-hover:text-white group-hover:border-amber-600 group-hover:scale-105 transition-all">
+                    <CategoryVectorIcon idx={idx} />
                   </div>
                   <h3 className="text-lg font-bold text-slate-900 mb-1">
                     {cat.title}
@@ -627,38 +689,38 @@ export default function ImportCategories() {
                   <span>{cat.tag}</span>
                 </div>
               </div>
-            );
-          })}
+          ))}
 
           {/* COMPLIANCE ASSURANCE CARD (8th box to balance grid) */}
-          <div className="bg-slate-900 text-white rounded-2xl p-6 shadow-md border border-slate-800 flex flex-col justify-between md:col-span-2 lg:col-span-2">
+          <div className="bg-gradient-to-br from-emerald-50/75 via-white to-white text-slate-900 rounded-2xl p-6 md:p-7 shadow-[0_8px_30px_-12px_rgba(5,150,105,0.12)] border border-emerald-200/90 border-t-[3px] border-t-emerald-600 flex flex-col justify-between md:col-span-2 lg:col-span-2">
             <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 text-xs font-bold uppercase tracking-wider mb-4">
-                <ShieldCheck className="w-4 h-4 text-emerald-400" /> {t.complianceBadge}
+              <div className="inline-flex items-center gap-2 text-emerald-700 text-[11px] font-bold uppercase tracking-[0.16em] mb-4">
+                <span className="w-4 h-[1.5px] bg-emerald-600 shrink-0" aria-hidden="true" />
+                <span>{t.complianceBadge}</span>
               </div>
-              <h3 className="text-xl md:text-2xl font-bold text-white mb-2">
+              <h3 className="text-xl md:text-2xl font-display font-extrabold text-slate-900 mb-2">
                 {t.complianceTitle}
               </h3>
-              <p className="text-slate-300 text-xs sm:text-sm leading-relaxed mb-4">
+              <p className="text-slate-600 text-xs sm:text-sm leading-relaxed mb-5">
                 {t.complianceDesc}
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 {t.compliancePoints.map((point, pIdx) => (
-                  <div key={pIdx} className="flex items-center gap-2 text-xs text-slate-200">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+                  <div key={pIdx} className="flex items-center gap-2.5 text-xs text-slate-800 font-medium bg-white border border-emerald-100 rounded-xl px-3.5 py-2.5">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                     <span>{point}</span>
                   </div>
                 ))}
               </div>
             </div>
 
-            <div className="mt-6 pt-4 border-t border-slate-800 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-              <span className="text-xs text-slate-400 font-medium">{t.ctaQuestion}</span>
+            <div className="mt-6 pt-4 border-t border-emerald-100 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <span className="text-xs text-slate-600 font-medium">{t.ctaQuestion}</span>
               <a
                 href="https://wa.me/917406296116?text=Hi%20Byalance%2C%20I%20want%20to%20check%20if%20a%20product%20can%20be%20imported%20to%20India."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-black uppercase tracking-wider px-4 py-2.5 rounded-xl shadow transition-all shrink-0 whitespace-nowrap"
+                className="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider px-5 py-2.5 rounded-xl shadow-sm transition-colors shrink-0 whitespace-nowrap"
               >
                 {t.ctaButton} <ArrowRight className="w-3.5 h-3.5" />
               </a>

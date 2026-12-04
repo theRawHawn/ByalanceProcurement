@@ -1,4 +1,4 @@
-import { Check, X, TrendingDown, ArrowRight, Scale } from "lucide-react";
+import { Check, X, TrendingDown, ArrowRight } from "lucide-react";
 import { useLanguage, type Language } from "../../context/LanguageContext";
 
 /**
@@ -282,75 +282,81 @@ export default function LandedCostTeardown() {
       {/* Unique Procurement Edge Doodles */}
       <div className="absolute inset-0 pointer-events-none select-none z-0 overflow-hidden">
         {/* Top-Left: Multi-Currency Forex Conversion ($ / € -> ₹) */}
-        <div className="hidden lg:block absolute left-[2.5%] top-[8%] animate-float-1 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.forex}>
-          <svg viewBox="0 0 110 100" className="w-16 h-14 text-slate-700 fill-none">
-            <circle cx="32" cy="34" r="20" stroke="currentColor" strokeWidth="2.2" fill="white" />
-            <text x="32" y="41" fontFamily="sans-serif" fontWeight="900" fontSize="18" fill="currentColor" textAnchor="middle">$</text>
-            <circle cx="76" cy="64" r="22" stroke="currentColor" strokeWidth="2.2" fill="white" />
-            <text x="76" y="72" fontFamily="sans-serif" fontWeight="900" fontSize="19" fill="currentColor" textAnchor="middle">₹</text>
-            <path d="M56,30 C68,30 74,34 75,38" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeDasharray="3 2" />
-            <path d="M71,35 L75,39 L79,34" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-            <path d="M50,68 C38,68 33,64 32,59" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeDasharray="3 2" />
-            <path d="M28,63 L32,58 L36,63" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+        <div className="hidden lg:block absolute left-[2.5%] top-[8%] animate-float-1 opacity-[0.16] hover:opacity-80 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.forex}>
+          <svg viewBox="0 0 110 100" className="w-16 h-14 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="33" cy="35" r="20" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.8" />
+            <circle cx="33" cy="35" r="15" fill="currentColor" fillOpacity="0.1" />
+            <text x="33" y="41" fontFamily="sans-serif" fontWeight="900" fontSize="16" fill="currentColor" textAnchor="middle">$</text>
+            <circle cx="76" cy="64" r="22" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.8" />
+            <circle cx="76" cy="64" r="16" fill="currentColor" fillOpacity="0.12" />
+            <text x="76" y="71" fontFamily="sans-serif" fontWeight="900" fontSize="18" fill="currentColor" textAnchor="middle">₹</text>
+            <path d="M56,30 C68,30 74,34 75,38" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeDasharray="3 3" />
+            <path d="M71,35 L75,39 L79,34" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M50,68 C38,68 33,64 32,59" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeDasharray="3 3" />
+            <path d="M28,63 L32,58 L36,63" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
 
         {/* Top-Right: HSN Barcode Tag */}
-        <div className="hidden lg:block absolute right-[2.5%] top-[8%] animate-float-3 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.hsn}>
-          <svg viewBox="0 0 110 86" className="w-16 h-13 text-slate-700 fill-none">
-            <rect x="8" y="10" width="94" height="66" rx="6" stroke="currentColor" strokeWidth="2.2" fill="white" />
-            <line x1="20" y1="22" x2="20" y2="48" stroke="currentColor" strokeWidth="2.6" />
-            <line x1="27" y1="22" x2="27" y2="48" stroke="currentColor" strokeWidth="1.2" />
-            <line x1="34" y1="22" x2="34" y2="48" stroke="currentColor" strokeWidth="3" />
-            <line x1="42" y1="22" x2="42" y2="48" stroke="currentColor" strokeWidth="1.4" />
-            <line x1="50" y1="22" x2="50" y2="48" stroke="currentColor" strokeWidth="2.6" />
-            <line x1="58" y1="22" x2="58" y2="48" stroke="currentColor" strokeWidth="1.2" />
-            <line x1="65" y1="22" x2="65" y2="48" stroke="currentColor" strokeWidth="2.8" />
-            <line x1="74" y1="22" x2="74" y2="48" stroke="currentColor" strokeWidth="1.4" />
-            <line x1="82" y1="22" x2="82" y2="48" stroke="currentColor" strokeWidth="2.4" />
-            <line x1="90" y1="22" x2="90" y2="48" stroke="currentColor" strokeWidth="1.8" />
-            <line x1="14" y1="35" x2="96" y2="35" stroke="currentColor" strokeWidth="1.4" strokeDasharray="3 2" />
-            <text x="55" y="65" fontFamily="sans-serif" fontWeight="900" fontSize="9.5" fill="currentColor" textAnchor="middle">HSN CODE</text>
+        <div className="hidden lg:block absolute right-[2.5%] top-[8%] animate-float-3 opacity-[0.16] hover:opacity-80 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.hsn}>
+          <svg viewBox="0 0 110 86" className="w-16 h-13 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="10" width="94" height="66" rx="10" fill="currentColor" fillOpacity="0.08" stroke="currentColor" strokeWidth="1.8" />
+            <rect x="14" y="16" width="82" height="36" rx="5" fill="#FFFFFF" stroke="currentColor" strokeOpacity="0.35" strokeWidth="1.2" />
+            <line x1="22" y1="22" x2="22" y2="46" stroke="currentColor" strokeWidth="2.4" />
+            <line x1="29" y1="22" x2="29" y2="46" stroke="currentColor" strokeWidth="1.2" />
+            <line x1="36" y1="22" x2="36" y2="46" stroke="currentColor" strokeWidth="2.8" />
+            <line x1="44" y1="22" x2="44" y2="46" stroke="currentColor" strokeWidth="1.3" />
+            <line x1="52" y1="22" x2="52" y2="46" stroke="currentColor" strokeWidth="2.4" />
+            <line x1="60" y1="22" x2="60" y2="46" stroke="currentColor" strokeWidth="1.2" />
+            <line x1="67" y1="22" x2="67" y2="46" stroke="currentColor" strokeWidth="2.6" />
+            <line x1="76" y1="22" x2="76" y2="46" stroke="currentColor" strokeWidth="1.3" />
+            <line x1="84" y1="22" x2="84" y2="46" stroke="currentColor" strokeWidth="2.2" />
+            <line x1="16" y1="34" x2="94" y2="34" stroke="currentColor" strokeWidth="1.3" strokeDasharray="3 3" />
+            <text x="55" y="67" fontFamily="sans-serif" fontWeight="900" fontSize="9" fill="currentColor" textAnchor="middle">HSN CODE</text>
           </svg>
         </div>
 
         {/* Bottom-Left: Corrugated Steel Freight Container */}
-        <div className="hidden lg:block absolute left-[2.5%] bottom-[8%] animate-float-2 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.container}>
-          <svg viewBox="0 0 120 80" className="w-20 h-14 text-slate-700 fill-none">
-            <rect x="8" y="16" width="104" height="48" rx="3" stroke="currentColor" strokeWidth="2.4" fill="white" />
-            <rect x="8" y="16" width="8" height="7" stroke="currentColor" strokeWidth="1.5" />
-            <rect x="104" y="16" width="8" height="7" stroke="currentColor" strokeWidth="1.5" />
-            <rect x="8" y="57" width="8" height="7" stroke="currentColor" strokeWidth="1.5" />
-            <rect x="104" y="57" width="8" height="7" stroke="currentColor" strokeWidth="1.5" />
-            <line x1="26" y1="24" x2="26" y2="56" stroke="currentColor" strokeWidth="1.8" />
-            <line x1="36" y1="24" x2="36" y2="56" stroke="currentColor" strokeWidth="1.8" />
-            <line x1="46" y1="24" x2="46" y2="56" stroke="currentColor" strokeWidth="1.8" />
-            <line x1="56" y1="24" x2="56" y2="56" stroke="currentColor" strokeWidth="1.8" />
-            <line x1="66" y1="24" x2="66" y2="56" stroke="currentColor" strokeWidth="1.8" />
-            <line x1="76" y1="24" x2="76" y2="56" stroke="currentColor" strokeWidth="1.8" />
-            <line x1="86" y1="16" x2="86" y2="64" stroke="currentColor" strokeWidth="2" />
-            <line x1="95" y1="22" x2="95" y2="58" stroke="currentColor" strokeWidth="1.8" />
-            <line x1="103" y1="22" x2="103" y2="58" stroke="currentColor" strokeWidth="1.8" />
+        <div className="hidden lg:block absolute left-[2.5%] bottom-[8%] animate-float-2 opacity-[0.16] hover:opacity-80 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.container}>
+          <svg viewBox="0 0 120 80" className="w-20 h-14 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="16" width="104" height="48" rx="6" fill="currentColor" fillOpacity="0.09" stroke="currentColor" strokeWidth="1.9" />
+            <rect x="16" y="23" width="62" height="34" rx="3" fill="#FFFFFF" stroke="currentColor" strokeOpacity="0.3" strokeWidth="1.1" />
+            <line x1="26" y1="26" x2="26" y2="54" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+            <line x1="36" y1="26" x2="36" y2="54" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+            <line x1="46" y1="26" x2="46" y2="54" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+            <line x1="56" y1="26" x2="56" y2="54" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+            <line x1="66" y1="26" x2="66" y2="54" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+            <line x1="86" y1="16" x2="86" y2="64" stroke="currentColor" strokeWidth="1.7" />
+            <line x1="95" y1="23" x2="95" y2="57" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+            <line x1="103" y1="23" x2="103" y2="57" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
           </svg>
         </div>
 
         {/* Bottom-Right: DGFT / IEC Customs Security Padlock */}
-        <div className="hidden lg:block absolute right-[2.5%] bottom-[8%] animate-float-4 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.padlock}>
-          <svg viewBox="0 0 100 100" className="w-15 h-15 text-slate-700 fill-none">
-            <path d="M32,44 L32,30 C32,19 40,12 50,12 C60,12 68,19 68,30 L68,44" stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
-            <rect x="20" y="44" width="60" height="42" rx="7" stroke="currentColor" strokeWidth="2.5" fill="white" />
-            <circle cx="50" cy="61" r="6" stroke="currentColor" strokeWidth="2" />
-            <line x1="50" y1="67" x2="50" y2="76" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
-            <text x="50" y="83" fontFamily="sans-serif" fontWeight="900" fontSize="6.5" fill="currentColor" textAnchor="middle">IEC · DGFT</text>
+        <div className="hidden lg:block absolute right-[2.5%] bottom-[8%] animate-float-4 opacity-[0.16] hover:opacity-80 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.padlock}>
+          <svg viewBox="0 0 100 100" className="w-15 h-15 text-slate-700 fill-none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32,44 L32,30 C32,19 40,12 50,12 C60,12 68,19 68,30 L68,44" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" />
+            <rect x="20" y="44" width="60" height="42" rx="10" fill="currentColor" fillOpacity="0.1" stroke="currentColor" strokeWidth="1.9" />
+            <circle cx="50" cy="60" r="6" fill="#FFFFFF" stroke="currentColor" strokeWidth="1.8" />
+            <line x1="50" y1="66" x2="50" y2="73" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+            <text x="50" y="82" fontFamily="sans-serif" fontWeight="900" fontSize="6.5" fill="currentColor" textAnchor="middle">IEC · DGFT</text>
           </svg>
         </div>
       </div>
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-800 border border-amber-200 mb-3">
-            <Scale className="w-3.5 h-3.5" /> {t.badge}
-          </span>
+          <div className="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase tracking-[0.18em] text-amber-700 mb-3">
+            <span className="w-5 h-[1.5px] bg-amber-600 shrink-0" aria-hidden="true" />
+            <svg viewBox="0 0 20 20" className="w-4 h-4 text-amber-600 shrink-0" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M10 3V16.5M6 16.5H14" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+              <path d="M3.5 6.5H16.5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+              <path d="M4.5 6.5L2.5 11.5C2.5 12.88 3.62 14 5 14C6.38 14 7.5 12.88 7.5 11.5L5.5 6.5" fill="currentColor" fillOpacity="0.16" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" />
+              <path d="M14.5 6.5L12.5 11.5C12.5 12.88 13.62 14 15 14C16.38 14 17.5 12.88 17.5 11.5L15.5 6.5" fill="currentColor" fillOpacity="0.16" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" />
+            </svg>
+            <span>{t.badge}</span>
+            <span className="w-5 h-[1.5px] bg-amber-600 shrink-0" aria-hidden="true" />
+          </div>
           <h2 className="text-3xl md:text-4xl font-display font-black text-slate-900 tracking-tight mb-4">
             {t.title}
           </h2>

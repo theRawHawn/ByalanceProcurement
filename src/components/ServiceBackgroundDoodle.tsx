@@ -208,79 +208,68 @@ export const ServiceBackgroundDoodle: React.FC<ServiceBackgroundDoodleProps> = (
       return (
         <div className="absolute inset-0 pointer-events-none overflow-hidden select-none z-0">
           {/* Top-Right: Trade Compass Rose & Corrugated Intermodal Freight Container */}
-          <div className="hidden sm:block absolute right-6 top-8 w-64 h-64 md:w-80 md:h-80 opacity-[0.045] md:opacity-[0.065] animate-float-1">
-            <svg viewBox="0 0 220 220" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-amber-900 w-full h-full">
+          <div className="hidden sm:block absolute right-6 top-8 w-64 h-64 md:w-80 md:h-80 opacity-[0.06] md:opacity-[0.08] animate-float-1">
+            <svg viewBox="0 0 220 220" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-amber-900 w-full h-full" xmlns="http://www.w3.org/2000/svg">
               {/* 8-Point Global Trade Compass Rose */}
-              <circle cx="145" cy="68" r="44" strokeWidth="1.5" strokeDasharray="4 4" />
-              <circle cx="145" cy="68" r="32" strokeWidth="1" />
-              <polygon points="145,20 153,58 145,68 137,58" fill="currentColor" opacity="0.35" />
-              <polygon points="145,116 153,78 145,68 137,78" strokeWidth="1.4" />
-              <polygon points="97,68 135,60 145,68 135,76" strokeWidth="1.4" />
-              <polygon points="193,68 155,60 145,68 155,76" fill="currentColor" opacity="0.2" />
-              <circle cx="145" cy="68" r="5" fill="#FFFFFF" strokeWidth="2" />
+              <circle cx="145" cy="68" r="44" fill="currentColor" fillOpacity="0.06" strokeWidth="1.4" strokeDasharray="4 4" />
+              <circle cx="145" cy="68" r="30" fill="#FFFFFF" strokeWidth="1.2" />
+              <polygon points="145,22 152,58 145,68 138,58" fill="currentColor" fillOpacity="0.45" stroke="none" />
+              <polygon points="145,114 152,78 145,68 138,78" fill="currentColor" fillOpacity="0.16" strokeWidth="1.2" />
+              <polygon points="99,68 135,61 145,68 135,75" fill="currentColor" fillOpacity="0.16" strokeWidth="1.2" />
+              <polygon points="191,68 155,61 145,68 155,75" fill="currentColor" fillOpacity="0.28" stroke="none" />
+              <circle cx="145" cy="68" r="5" fill="#FFFFFF" strokeWidth="1.8" />
 
-              {/* Corrugated Steel ISO Intermodal Container (side elevation) */}
-              <rect x="20" y="114" width="166" height="76" rx="4" strokeWidth="2.4" fill="#FFFFFF" />
-              {/* Corner Castings */}
-              <rect x="20" y="114" width="12" height="10" strokeWidth="1.8" />
-              <rect x="174" y="114" width="12" height="10" strokeWidth="1.8" />
-              <rect x="20" y="180" width="12" height="10" strokeWidth="1.8" />
-              <rect x="174" y="180" width="12" height="10" strokeWidth="1.8" />
-              {/* Vertical Corrugated Ribs */}
-              <line x1="44" y1="126" x2="44" y2="178" strokeWidth="1.8" />
-              <line x1="58" y1="126" x2="58" y2="178" strokeWidth="1.8" />
-              <line x1="72" y1="126" x2="72" y2="178" strokeWidth="1.8" />
-              <line x1="86" y1="126" x2="86" y2="178" strokeWidth="1.8" />
-              <line x1="100" y1="126" x2="100" y2="178" strokeWidth="1.8" />
-              <line x1="114" y1="126" x2="114" y2="178" strokeWidth="1.8" />
-              <line x1="128" y1="126" x2="128" y2="178" strokeWidth="1.8" />
-              {/* Container Locking Doors Panel */}
-              <line x1="142" y1="114" x2="142" y2="190" strokeWidth="2" />
-              <line x1="154" y1="122" x2="154" y2="182" strokeWidth="2" />
-              <line x1="168" y1="122" x2="168" y2="182" strokeWidth="2" />
-              <rect x="40" y="138" width="52" height="20" rx="2" fill="#FFFFFF" strokeWidth="1.5" />
-              <text x="66" y="152" fontSize="9.5" fill="currentColor" textAnchor="middle" fontWeight="900">40HC · FCL</text>
+              {/* Corrugated Steel ISO Intermodal Container (duotone elevation) */}
+              <rect x="20" y="114" width="166" height="76" rx="8" fill="#FFFFFF" strokeWidth="2" />
+              <rect x="28" y="122" width="108" height="60" rx="4" fill="currentColor" fillOpacity="0.08" stroke="none" />
+              <line x1="42" y1="128" x2="42" y2="176" strokeWidth="1.8" />
+              <line x1="56" y1="128" x2="56" y2="176" strokeWidth="1.8" />
+              <line x1="70" y1="128" x2="70" y2="176" strokeWidth="1.8" />
+              <line x1="84" y1="128" x2="84" y2="176" strokeWidth="1.8" />
+              <line x1="98" y1="128" x2="98" y2="176" strokeWidth="1.8" />
+              <line x1="112" y1="128" x2="112" y2="176" strokeWidth="1.8" />
+              <line x1="126" y1="128" x2="126" y2="176" strokeWidth="1.8" />
+              <line x1="142" y1="114" x2="142" y2="190" strokeWidth="1.8" />
+              <line x1="154" y1="124" x2="154" y2="180" strokeWidth="1.6" />
+              <line x1="168" y1="124" x2="168" y2="180" strokeWidth="1.6" />
+              <rect x="40" y="138" width="54" height="20" rx="4" fill="#FFFFFF" strokeWidth="1.4" />
+              <text x="67" y="151.5" fontSize="9" fill="currentColor" stroke="none" textAnchor="middle" fontWeight="900">40HC · FCL</text>
             </svg>
           </div>
 
           {/* Bottom-Left: Port Gantry Crane & HSN Barcode Classification Tag */}
-          <div className="hidden sm:block absolute left-6 bottom-6 w-60 h-60 md:w-72 md:h-72 opacity-[0.04] md:opacity-[0.06] animate-float-2">
-            <svg viewBox="0 0 220 220" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-amber-900 w-full h-full">
-              {/* Port Gantry Crane */}
-              <line x1="18" y1="194" x2="150" y2="194" strokeWidth="2.4" />
-              <line x1="42" y1="194" x2="54" y2="48" strokeWidth="2.5" />
-              <line x1="88" y1="194" x2="76" y2="48" strokeWidth="2.5" />
-              {/* Cross bracing on crane tower */}
-              <line x1="45" y1="160" x2="84" y2="132" strokeWidth="1.4" />
-              <line x1="85" y1="160" x2="47" y2="132" strokeWidth="1.4" />
-              <line x1="49" y1="120" x2="81" y2="92" strokeWidth="1.4" />
-              <line x1="82" y1="120" x2="51" y2="92" strokeWidth="1.4" />
-              {/* Crane Boom Arm & Counterweight */}
-              <path d="M26,56 L178,34 L178,48 L26,64 Z" strokeWidth="2" fill="#FFFFFF" />
-              <line x1="65" y1="22" x2="32" y2="56" strokeWidth="1.8" />
-              <line x1="65" y1="22" x2="165" y2="35" strokeWidth="1.8" />
-              <rect x="24" y="44" width="16" height="12" rx="1.5" fill="currentColor" opacity="0.25" />
-              {/* Trolley & Cables hoisting Hook */}
-              <rect x="132" y="44" width="22" height="8" rx="1.5" strokeWidth="1.8" />
-              <line x1="138" y1="52" x2="138" y2="92" strokeWidth="1.5" strokeDasharray="3 2" />
-              <line x1="148" y1="52" x2="148" y2="92" strokeWidth="1.5" strokeDasharray="3 2" />
-              <rect x="128" y="92" width="30" height="8" rx="2" strokeWidth="2" />
+          <div className="hidden sm:block absolute left-6 bottom-6 w-60 h-60 md:w-72 md:h-72 opacity-[0.055] md:opacity-[0.075] animate-float-2">
+            <svg viewBox="0 0 220 220" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-amber-900 w-full h-full" xmlns="http://www.w3.org/2000/svg">
+              <rect x="18" y="191" width="132" height="6" rx="3" fill="currentColor" fillOpacity="0.28" stroke="none" />
+              <path d="M42,191 L54,48 H76 L88,191" fill="currentColor" fillOpacity="0.07" strokeWidth="2.1" />
+              <line x1="46" y1="158" x2="84" y2="132" strokeWidth="1.3" />
+              <line x1="84" y1="158" x2="47" y2="132" strokeWidth="1.3" />
+              <line x1="50" y1="118" x2="80" y2="92" strokeWidth="1.3" />
+              <line x1="81" y1="118" x2="51" y2="92" strokeWidth="1.3" />
+              <path d="M26,56 L178,34 L178,48 L26,64 Z" fill="#FFFFFF" strokeWidth="1.8" />
+              <line x1="65" y1="22" x2="32" y2="56" strokeWidth="1.6" />
+              <line x1="65" y1="22" x2="165" y2="35" strokeWidth="1.6" />
+              <rect x="24" y="44" width="16" height="12" rx="2.5" fill="currentColor" fillOpacity="0.28" stroke="none" />
+              <rect x="132" y="44" width="22" height="8" rx="2.5" fill="currentColor" fillOpacity="0.25" strokeWidth="1.6" />
+              <line x1="138" y1="52" x2="138" y2="92" strokeWidth="1.4" strokeDasharray="3 2" />
+              <line x1="148" y1="52" x2="148" y2="92" strokeWidth="1.4" strokeDasharray="3 2" />
+              <rect x="128" y="92" width="30" height="8" rx="2.5" fill="#FFFFFF" strokeWidth="1.8" />
 
               {/* HSN Barcode Tag Card */}
-              <rect x="108" y="118" width="94" height="62" rx="6" strokeWidth="2.2" fill="#FFFFFF" />
-              <line x1="120" y1="132" x2="120" y2="154" strokeWidth="2.5" />
-              <line x1="126" y1="132" x2="126" y2="154" strokeWidth="1.2" />
-              <line x1="132" y1="132" x2="132" y2="154" strokeWidth="3" />
-              <line x1="140" y1="132" x2="140" y2="154" strokeWidth="1.5" />
-              <line x1="146" y1="132" x2="146" y2="154" strokeWidth="2.4" />
-              <line x1="154" y1="132" x2="154" y2="154" strokeWidth="1.2" />
-              <line x1="160" y1="132" x2="160" y2="154" strokeWidth="2.8" />
-              <line x1="168" y1="132" x2="168" y2="154" strokeWidth="1.4" />
-              <line x1="175" y1="132" x2="175" y2="154" strokeWidth="2.2" />
-              <line x1="183" y1="132" x2="183" y2="154" strokeWidth="1.5" />
-              <line x1="190" y1="132" x2="190" y2="154" strokeWidth="2.6" />
-              <line x1="114" y1="144" x2="196" y2="144" strokeWidth="1.4" strokeDasharray="3 2" />
-              <text x="155" y="170" fontSize="9.5" fill="currentColor" textAnchor="middle" fontWeight="900">HSN 8542 · 8D</text>
+              <rect x="108" y="118" width="94" height="62" rx="9" fill="#FFFFFF" strokeWidth="2" />
+              <rect x="114" y="124" width="82" height="34" rx="4" fill="currentColor" fillOpacity="0.06" stroke="none" />
+              <line x1="122" y1="131" x2="122" y2="152" strokeWidth="2.4" />
+              <line x1="128" y1="131" x2="128" y2="152" strokeWidth="1.2" />
+              <line x1="134" y1="131" x2="134" y2="152" strokeWidth="2.8" />
+              <line x1="142" y1="131" x2="142" y2="152" strokeWidth="1.4" />
+              <line x1="148" y1="131" x2="148" y2="152" strokeWidth="2.2" />
+              <line x1="156" y1="131" x2="156" y2="152" strokeWidth="1.2" />
+              <line x1="162" y1="131" x2="162" y2="152" strokeWidth="2.6" />
+              <line x1="170" y1="131" x2="170" y2="152" strokeWidth="1.4" />
+              <line x1="177" y1="131" x2="177" y2="152" strokeWidth="2.2" />
+              <line x1="186" y1="131" x2="186" y2="152" strokeWidth="2.5" />
+              <line x1="116" y1="142" x2="194" y2="142" strokeWidth="1.3" strokeDasharray="3 3" />
+              <text x="155" y="170" fontSize="9" fill="currentColor" stroke="none" textAnchor="middle" fontWeight="900">HSN 8542 · 8D</text>
             </svg>
           </div>
         </div>
