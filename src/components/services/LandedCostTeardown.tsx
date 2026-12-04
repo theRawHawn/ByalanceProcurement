@@ -26,6 +26,7 @@ interface TeardownI18n {
   traderLandedLabel: string;
   traderSummary: string;
   byalanceTitle: string;
+  bestOptionLabel: string;
   byalanceRows: TeardownRow[];
   byalanceLandedLabel: string;
   byalanceSummary: string;
@@ -53,6 +54,7 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     traderLandedLabel: "Landed cost / unit",
     traderSummary: "500 units · ₹5,81,000 total. You pay customs duty on their margin, and the original supplier invoice is withheld.",
     byalanceTitle: "Byalance · Transparent Direct Import",
+    bestOptionLabel: "Best Option",
     byalanceRows: [
       { label: "Factory Price (FOB)", value: "₹735", note: "Original factory invoice passed through" },
       { label: "Customs: BCD 7.5% + SWS + IGST 18%", value: "+₹204", note: "Assessed on actual ₹735 factory value" },
@@ -82,6 +84,7 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     traderLandedLabel: "लैंडेड लागत / यूनिट",
     traderSummary: "500 यूनिट्स · कुल ₹5,81,000। आप ट्रेडर के मुनाफ़े पर भी सीमा शुल्क देते हैं और मूल सप्लायर इनवॉइस नहीं देख पाते।",
     byalanceTitle: "Byalance · पारदर्शी प्रत्यक्ष आयात",
+    bestOptionLabel: "सर्वश्रेष्ठ विकल्प",
     byalanceRows: [
       { label: "फ़ैक्टरी मूल्य (FOB)", value: "₹735", note: "वास्तविक फ़ैक्टरी इनवॉइस आपके सामने" },
       { label: "सीमा शुल्क: BCD 7.5% + SWS + IGST 18%", value: "+₹204", note: "मूल ₹735 फ़ैक्टरी मूल्य पर ही ड्यूटी की गणना" },
@@ -111,6 +114,7 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     traderLandedLabel: "ಲ್ಯಾಂಡೆಡ್ ವೆಚ್ಚ / ಯೂನಿಟ್‌ಗೆ",
     traderSummary: "500 ಯೂನಿಟ್‌ಗಳು · ಒಟ್ಟು ₹5,81,000. ನೀವು ಅವರ ಲಾಭಾಂಶದ ಮೇಲೂ ಸುಂಕ ಪಾವತಿಸುತ್ತೀರಿ ಮತ್ತು ಮೂಲ ಇನ್‌ವಾಯ್ಸ್ ಸಿಗುವುದಿಲ್ಲ.",
     byalanceTitle: "Byalance · ಪಾರದರ್ಶಕ ನೇರ ಆಮದು",
+    bestOptionLabel: "ಅತ್ಯುತ್ತಮ ಆಯ್ಕೆ",
     byalanceRows: [
       { label: "ಕಾರ್ಖಾನೆಯ ಬೆಲೆ (FOB)", value: "₹735", note: "ಅಸಲಿ ಕಾರ್ಖಾನೆ ಇನ್‌ವಾಯ್ಸ್ ನೇರ ವರ್ಗಾವಣೆ" },
       { label: "ಕಸ್ಟಮ್ಸ್: BCD 7.5% + SWS + IGST 18%", value: "+₹204", note: "ಅಸಲಿ ₹735 ಕಾರ್ಖಾನೆ ಮೌಲ್ಯದ ಮೇಲೆ ಸುಂಕ ಲೆಕ್ಕಾಚಾರ" },
@@ -140,6 +144,7 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     traderLandedLabel: "ల్యాండెడ్ ఖర్చు / యూనిట్",
     traderSummary: "500 యూనిట్లు · మొత్తం ₹5,81,000. మీరు వారి లాభంపై కూడా సుంకం చెల్లిస్తారు మరియు అసలు ఇన్వాయిస్ చూడలేరు.",
     byalanceTitle: "Byalance · పారదర్శక ప్రత్యక్ష దిగుమతి",
+    bestOptionLabel: "ఉత్తమ ఎంపిక",
     byalanceRows: [
       { label: "ఫ్యాక్టరీ ధర (FOB)", value: "₹735", note: "వాస్తవ ఫ్యాక్టరీ ఇన్వాయిస్ మీకు నేరుగా అందుతుంది" },
       { label: "కస్టమ్స్: BCD 7.5% + SWS + IGST 18%", value: "+₹204", note: "నిజమైన ₹735 ఫ్యాక్టరీ విలువపై మాత్రమే డ్యూటీ లెక్కింపు" },
@@ -169,6 +174,7 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     traderLandedLabel: "लँडेड खर्च / युनिट",
     traderSummary: "500 युनिट्स · एकूण ₹5,81,000. तुम्ही त्यांच्या नफ्यावरही सीमाशुल्क भरता आणि मूळ सप्लायर इनव्हॉइस मिळत नाही.",
     byalanceTitle: "Byalance · पारदर्शक थेट आयात",
+    bestOptionLabel: "सर्वोत्तम पर्याय",
     byalanceRows: [
       { label: "फॅक्टरी किंमत (FOB)", value: "₹735", note: "मूळ फॅक्टरी इनव्हॉइस थेट तुमच्यासाठी" },
       { label: "कस्टम्स: BCD 7.5% + SWS + IGST 18%", value: "+₹204", note: "वास्तविक ₹735 फॅक्टरी किमतीवरच ड्युटीची गणना" },
@@ -198,6 +204,7 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     traderLandedLabel: "இறக்குமதி செலவு / யூனிட்",
     traderSummary: "500 யூனிட்கள் · மொத்தம் ₹5,81,000. நீங்கள் அவர்களின் லாபத்திற்கும் வரி செலுத்துகிறீர்கள், அசல் இன்வாய்ஸ் மறைக்கப்படுகிறது.",
     byalanceTitle: "Byalance · வெளிப்படையான நேரடி இறக்குமதி",
+    bestOptionLabel: "சிறந்த தேர்வு",
     byalanceRows: [
       { label: "தொழிற்சாலை விலை (FOB)", value: "₹735", note: "அசல் தொழிற்சாலை இன்வாய்ஸ் நேரடியாகக் காட்டப்படுகிறது" },
       { label: "சுங்க வரி: BCD 7.5% + SWS + IGST 18%", value: "+₹204", note: "உண்மையான ₹735 தொழிற்சாலை விலையில் சுங்க வரி கணக்கீடு" },
@@ -240,64 +247,68 @@ export default function LandedCostTeardown() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-6 md:gap-8">
+        <div className="grid md:grid-cols-2 gap-6 md:gap-8 items-stretch">
           {/* THROUGH A TRADITIONAL TRADER */}
-          <div className="bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-8 flex flex-col">
-            <div className="flex items-center gap-2 mb-6">
-              <div className="w-8 h-8 rounded-lg bg-rose-100 text-rose-600 flex items-center justify-center shrink-0">
+          <div className="bg-slate-50/90 border border-slate-200 rounded-3xl p-6 sm:p-8 flex flex-col">
+            <div className="flex items-center gap-2.5 mb-6">
+              <div className="w-8 h-8 rounded-lg bg-rose-100/80 text-rose-600 flex items-center justify-center shrink-0">
                 <X className="w-4 h-4" strokeWidth={3} />
               </div>
               <span className="text-xs font-bold uppercase tracking-widest text-slate-500">{t.traderTitle}</span>
             </div>
 
-            <ul className="space-y-3 mb-6 flex-1">
+            <ul className="space-y-3.5 mb-6 flex-1">
               {t.traderRows.map((row, idx) => (
-                <li key={idx} className="border-b border-slate-200 pb-3">
-                  <div className="flex items-center justify-between text-sm">
+                <li key={idx} className="border-b border-slate-200/80 pb-3.5">
+                  <div className="flex items-baseline justify-between gap-4 text-sm">
                     <span className="text-slate-600">{row.label}</span>
-                    <span className="font-bold text-slate-900">{row.value}</span>
+                    <span className="font-semibold text-slate-700 tabular-nums shrink-0">{row.value}</span>
                   </div>
-                  {row.note && <p className="text-xs text-slate-400 mt-0.5">{row.note}</p>}
+                  {row.note && <p className="text-xs text-slate-400 mt-1">{row.note}</p>}
                 </li>
               ))}
             </ul>
 
-            <div className="bg-white border border-slate-200 rounded-2xl p-4 flex items-center justify-between">
-              <span className="text-sm font-bold text-slate-700">{t.traderLandedLabel}</span>
-              <span className="text-2xl font-display font-black text-slate-900">{traderLanded}</span>
+            <div className="bg-slate-100/90 border border-slate-200 rounded-2xl p-4 sm:p-5 flex items-center justify-between gap-4">
+              <span className="text-sm font-semibold text-slate-600">{t.traderLandedLabel}</span>
+              <span className="text-2xl font-display font-bold text-slate-600 tabular-nums">{traderLanded}</span>
             </div>
-            <p className="text-xs text-slate-400 mt-3">
+            <p className="text-xs text-slate-500 leading-relaxed mt-3.5">
               {t.traderSummary}
             </p>
           </div>
 
           {/* BYALANCE DIRECT IMPORT */}
-          <div className="bg-slate-900 border border-amber-800/40 rounded-3xl p-6 sm:p-8 flex flex-col relative overflow-hidden shadow-xl">
-            <div className="absolute top-0 right-0 w-56 h-56 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
-            <div className="flex items-center gap-2 mb-6 relative z-10">
-              <div className="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center shrink-0">
-                <Check className="w-4 h-4" strokeWidth={3} />
+          <div className="bg-gradient-to-b from-emerald-50/60 via-white to-white border-2 border-emerald-500 rounded-3xl p-6 sm:p-8 flex flex-col shadow-xl shadow-emerald-900/[0.07] ring-4 ring-emerald-500/10">
+            <div className="flex items-center justify-between gap-3 mb-6">
+              <div className="flex items-center gap-2.5 min-w-0">
+                <div className="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-sm shadow-emerald-200">
+                  <Check className="w-4 h-4" strokeWidth={3} />
+                </div>
+                <span className="text-xs font-bold uppercase tracking-widest text-emerald-800">{t.byalanceTitle}</span>
               </div>
-              <span className="text-xs font-bold uppercase tracking-widest text-amber-400">{t.byalanceTitle}</span>
+              <span className="text-xs font-bold text-emerald-700 whitespace-nowrap shrink-0">
+                {t.bestOptionLabel}
+              </span>
             </div>
 
-            <ul className="space-y-3 mb-6 flex-1 relative z-10">
+            <ul className="space-y-3.5 mb-6 flex-1">
               {t.byalanceRows.map((row, idx) => (
-                <li key={idx} className="border-b border-slate-800 pb-3">
-                  <div className="flex items-center justify-between text-sm">
-                    <span className="text-slate-300">{row.label}</span>
-                    <span className="font-bold text-white">{row.value}</span>
+                <li key={idx} className="border-b border-emerald-100 pb-3.5">
+                  <div className="flex items-baseline justify-between gap-4 text-sm">
+                    <span className="text-slate-700 font-medium">{row.label}</span>
+                    <span className="font-bold text-slate-900 tabular-nums shrink-0">{row.value}</span>
                   </div>
-                  {row.note && <p className="text-xs text-slate-500 mt-0.5">{row.note}</p>}
+                  {row.note && <p className="text-xs text-emerald-700/90 font-medium mt-1">{row.note}</p>}
                 </li>
               ))}
             </ul>
 
-            <div className="bg-slate-950/80 border border-amber-700/40 rounded-2xl p-4 flex items-center justify-between relative z-10">
-              <span className="text-sm font-bold text-slate-200">{t.byalanceLandedLabel}</span>
-              <span className="text-2xl font-display font-black text-amber-400">{byalanceLanded}</span>
+            <div className="bg-emerald-50/90 border border-emerald-200 rounded-2xl p-4 sm:p-5 flex items-center justify-between gap-4">
+              <span className="text-sm font-bold text-emerald-950">{t.byalanceLandedLabel}</span>
+              <span className="text-3xl font-display font-black text-emerald-700 tabular-nums tracking-tight">{byalanceLanded}</span>
             </div>
-            <p className="text-xs text-slate-400 mt-3 relative z-10">
+            <p className="text-xs text-slate-600 font-medium leading-relaxed mt-3.5">
               {t.byalanceSummary}
             </p>
           </div>
