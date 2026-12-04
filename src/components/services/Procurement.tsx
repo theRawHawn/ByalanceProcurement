@@ -270,7 +270,7 @@ const procurementI18n: Record<Language, {
         { step: 3, title: "Approve & Pay", desc: "Approve the quote and transfer payment locally in INR to Byalance." },
         { step: 4, title: "We Procure Globally", desc: "We procure and import the items from international suppliers through our own Indian business entity." },
         { step: 5, title: "We Handle Customs & Compliance", desc: "We manage HSN classification, customs declarations, duty payments, and carrier clearance desks." },
-        { step: 6, title: "Delivered Anywhere in India", desc: "Your order arrives at your door with complete import documentation and a valid GST Tax Invoice." }
+        { step: 6, title: "Delivered Anywhere in India", desc: "Your order arrives at your door with a valid GST Tax Invoice only, with no import documentation for you to handle." }
       ]
     },
     quickAction: {
@@ -449,7 +449,7 @@ const procurementI18n: Record<Language, {
         { step: 3, title: "स्वीकृति दें और भुगतान करें", desc: "उद्धरण को मंजूरी दें और भुगतान स्थानीय रूप से INR में Byalance को स्थानांतरित करें।" },
         { step: 4, title: "हम वैश्विक स्तर पर खरीद करते हैं", desc: "हम अपने भारतीय व्यवसाय के माध्यम से अंतर्राष्ट्रीय आपूर्तिकर्ताओं से भुगतान और आयात करते हैं।" },
         { step: 5, title: "हम सीमा शुल्क और अनुपालन संभालते हैं", desc: "हम HSN वर्गीकरण, सीमा शुल्क घोषणाएं, शुल्क भुगतान और कूरियर क्लीयरेंस संभालते हैं।" },
-        { step: 6, title: "भारत में कहीं भी डिलीवरी", desc: "आपका ऑर्डर पूर्ण आयात दस्तावेजों और एक मान्य जीएसटी टैक्स चालान के साथ आपके द्वार पर पहुंचता है।" }
+        { step: 6, title: "भारत में कहीं भी डिलीवरी", desc: "आपका ऑर्डर केवल एक मान्य GST टैक्स चालान के साथ आपके द्वार पर पहुंचाया जाता है। आपको किसी आयात दस्तावेज से कोई लेना-देना नहीं होता।" }
       ]
     },
     quickAction: {

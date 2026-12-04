@@ -29,72 +29,163 @@ export default function Services() {
     {
       themeColor: 'amber',
       badgeBg: 'bg-amber-50 text-amber-800 border-amber-200',
-      activeTabBg: 'bg-amber-50/80 border-amber-500 text-amber-900',
+      activeTabBg: 'bg-amber-50/90 border-amber-500 text-amber-950 shadow-lg shadow-amber-500/10 ring-1 ring-amber-500/25',
       accentBorder: 'border-amber-500',
       iconBg: 'bg-amber-100 text-amber-800',
       btnPrimary: 'bg-amber-600 hover:bg-amber-700 text-white shadow-amber-200',
       tagBg: 'bg-amber-50 text-amber-800 border-amber-100',
-      dotBg: 'bg-amber-600'
+      dotBg: 'bg-amber-600',
+      expandedCard: 'bg-amber-50/60 border-amber-500 shadow-[0_16px_36px_-10px_rgba(217,119,6,0.28)] ring-4 ring-amber-500/15',
+      accentBar: 'bg-amber-500',
+      expandedHeader: 'bg-gradient-to-r from-amber-100/90 via-amber-50/80 to-amber-50/40',
+      expandedIcon: 'bg-amber-600 text-white shadow-md shadow-amber-600/30',
+      expandedChevron: 'bg-amber-600 text-white shadow-sm',
+      drawerDivider: 'border-amber-200/90',
+      drawerBg: 'bg-gradient-to-b from-amber-50/75 to-white',
+      deliverablesBox: 'bg-white border-amber-200 shadow-sm',
+      deliverablesTitle: 'text-amber-800',
+      deliverablesIcon: 'text-amber-600',
+      desktopStage: 'border-amber-300/90 shadow-xl shadow-amber-500/10 bg-gradient-to-br from-amber-50/50 via-white to-white',
+      accentText: 'text-amber-700 hover:text-amber-900',
+      accentArrow: 'text-amber-600',
     },
     {
       themeColor: 'blue',
       badgeBg: 'bg-blue-50 text-blue-700 border-blue-200',
-      activeTabBg: 'bg-blue-50/80 border-blue-500 text-blue-900',
+      activeTabBg: 'bg-blue-50/90 border-blue-500 text-blue-950 shadow-lg shadow-blue-500/10 ring-1 ring-blue-500/25',
       accentBorder: 'border-blue-500',
       iconBg: 'bg-blue-100 text-blue-700',
       btnPrimary: 'bg-blue-600 hover:bg-blue-700 text-white shadow-blue-200',
       tagBg: 'bg-blue-50 text-blue-700 border-blue-100',
-      dotBg: 'bg-blue-600'
+      dotBg: 'bg-blue-600',
+      expandedCard: 'bg-blue-50/60 border-blue-500 shadow-[0_16px_36px_-10px_rgba(37,99,235,0.25)] ring-4 ring-blue-500/15',
+      accentBar: 'bg-blue-600',
+      expandedHeader: 'bg-gradient-to-r from-blue-100/90 via-blue-50/80 to-blue-50/40',
+      expandedIcon: 'bg-blue-600 text-white shadow-md shadow-blue-600/30',
+      expandedChevron: 'bg-blue-600 text-white shadow-sm',
+      drawerDivider: 'border-blue-200/90',
+      drawerBg: 'bg-gradient-to-b from-blue-50/75 to-white',
+      deliverablesBox: 'bg-white border-blue-200 shadow-sm',
+      deliverablesTitle: 'text-blue-800',
+      deliverablesIcon: 'text-blue-600',
+      desktopStage: 'border-blue-300/90 shadow-xl shadow-blue-500/10 bg-gradient-to-br from-blue-50/50 via-white to-white',
+      accentText: 'text-blue-700 hover:text-blue-900',
+      accentArrow: 'text-blue-600',
     },
     {
       themeColor: 'indigo',
       badgeBg: 'bg-indigo-50 text-indigo-700 border-indigo-200',
-      activeTabBg: 'bg-indigo-50/80 border-indigo-500 text-indigo-900',
+      activeTabBg: 'bg-indigo-50/90 border-indigo-500 text-indigo-950 shadow-lg shadow-indigo-500/10 ring-1 ring-indigo-500/25',
       accentBorder: 'border-indigo-500',
       iconBg: 'bg-indigo-100 text-indigo-700',
       btnPrimary: 'bg-indigo-600 hover:bg-indigo-700 text-white shadow-indigo-200',
       tagBg: 'bg-indigo-50 text-indigo-700 border-indigo-100',
-      dotBg: 'bg-indigo-600'
+      dotBg: 'bg-indigo-600',
+      expandedCard: 'bg-indigo-50/60 border-indigo-500 shadow-[0_16px_36px_-10px_rgba(79,70,229,0.25)] ring-4 ring-indigo-500/15',
+      accentBar: 'bg-indigo-600',
+      expandedHeader: 'bg-gradient-to-r from-indigo-100/90 via-indigo-50/80 to-indigo-50/40',
+      expandedIcon: 'bg-indigo-600 text-white shadow-md shadow-indigo-600/30',
+      expandedChevron: 'bg-indigo-600 text-white shadow-sm',
+      drawerDivider: 'border-indigo-200/90',
+      drawerBg: 'bg-gradient-to-b from-indigo-50/75 to-white',
+      deliverablesBox: 'bg-white border-indigo-200 shadow-sm',
+      deliverablesTitle: 'text-indigo-800',
+      deliverablesIcon: 'text-indigo-600',
+      desktopStage: 'border-indigo-300/90 shadow-xl shadow-indigo-500/10 bg-gradient-to-br from-indigo-50/50 via-white to-white',
+      accentText: 'text-indigo-700 hover:text-indigo-900',
+      accentArrow: 'text-indigo-600',
     },
     {
       themeColor: 'sky',
       badgeBg: 'bg-sky-50 text-sky-700 border-sky-200',
-      activeTabBg: 'bg-sky-50/80 border-sky-500 text-sky-900',
+      activeTabBg: 'bg-sky-50/90 border-sky-500 text-sky-950 shadow-lg shadow-sky-500/10 ring-1 ring-sky-500/25',
       accentBorder: 'border-sky-500',
       iconBg: 'bg-sky-100 text-sky-700',
       btnPrimary: 'bg-sky-600 hover:bg-sky-700 text-white shadow-sky-200',
       tagBg: 'bg-sky-50 text-sky-700 border-sky-100',
-      dotBg: 'bg-sky-600'
+      dotBg: 'bg-sky-600',
+      expandedCard: 'bg-sky-50/60 border-sky-500 shadow-[0_16px_36px_-10px_rgba(2,132,199,0.25)] ring-4 ring-sky-500/15',
+      accentBar: 'bg-sky-600',
+      expandedHeader: 'bg-gradient-to-r from-sky-100/90 via-sky-50/80 to-sky-50/40',
+      expandedIcon: 'bg-sky-600 text-white shadow-md shadow-sky-600/30',
+      expandedChevron: 'bg-sky-600 text-white shadow-sm',
+      drawerDivider: 'border-sky-200/90',
+      drawerBg: 'bg-gradient-to-b from-sky-50/75 to-white',
+      deliverablesBox: 'bg-white border-sky-200 shadow-sm',
+      deliverablesTitle: 'text-sky-800',
+      deliverablesIcon: 'text-sky-600',
+      desktopStage: 'border-sky-300/90 shadow-xl shadow-sky-500/10 bg-gradient-to-br from-sky-50/50 via-white to-white',
+      accentText: 'text-sky-700 hover:text-sky-900',
+      accentArrow: 'text-sky-600',
     },
     {
       themeColor: 'teal',
       badgeBg: 'bg-teal-50 text-teal-700 border-teal-200',
-      activeTabBg: 'bg-teal-50/80 border-teal-500 text-teal-900',
+      activeTabBg: 'bg-teal-50/90 border-teal-500 text-teal-950 shadow-lg shadow-teal-500/10 ring-1 ring-teal-500/25',
       accentBorder: 'border-teal-500',
       iconBg: 'bg-teal-100 text-teal-700',
       btnPrimary: 'bg-teal-600 hover:bg-teal-700 text-white shadow-teal-200',
       tagBg: 'bg-teal-50 text-teal-700 border-teal-100',
-      dotBg: 'bg-teal-600'
+      dotBg: 'bg-teal-600',
+      expandedCard: 'bg-teal-50/60 border-teal-500 shadow-[0_16px_36px_-10px_rgba(13,148,136,0.25)] ring-4 ring-teal-500/15',
+      accentBar: 'bg-teal-600',
+      expandedHeader: 'bg-gradient-to-r from-teal-100/90 via-teal-50/80 to-teal-50/40',
+      expandedIcon: 'bg-teal-600 text-white shadow-md shadow-teal-600/30',
+      expandedChevron: 'bg-teal-600 text-white shadow-sm',
+      drawerDivider: 'border-teal-200/90',
+      drawerBg: 'bg-gradient-to-b from-teal-50/75 to-white',
+      deliverablesBox: 'bg-white border-teal-200 shadow-sm',
+      deliverablesTitle: 'text-teal-800',
+      deliverablesIcon: 'text-teal-600',
+      desktopStage: 'border-teal-300/90 shadow-xl shadow-teal-500/10 bg-gradient-to-br from-teal-50/50 via-white to-white',
+      accentText: 'text-teal-700 hover:text-teal-900',
+      accentArrow: 'text-teal-600',
     },
     {
       themeColor: 'violet',
       badgeBg: 'bg-violet-50 text-violet-700 border-violet-200',
-      activeTabBg: 'bg-violet-50/80 border-violet-500 text-violet-900',
+      activeTabBg: 'bg-violet-50/90 border-violet-500 text-violet-950 shadow-lg shadow-violet-500/10 ring-1 ring-violet-500/25',
       accentBorder: 'border-violet-500',
       iconBg: 'bg-violet-100 text-violet-700',
       btnPrimary: 'bg-violet-600 hover:bg-violet-700 text-white shadow-violet-200',
       tagBg: 'bg-violet-50 text-violet-700 border-violet-100',
-      dotBg: 'bg-violet-600'
+      dotBg: 'bg-violet-600',
+      expandedCard: 'bg-violet-50/60 border-violet-500 shadow-[0_16px_36px_-10px_rgba(124,58,237,0.25)] ring-4 ring-violet-500/15',
+      accentBar: 'bg-violet-600',
+      expandedHeader: 'bg-gradient-to-r from-violet-100/90 via-violet-50/80 to-violet-50/40',
+      expandedIcon: 'bg-violet-600 text-white shadow-md shadow-violet-600/30',
+      expandedChevron: 'bg-violet-600 text-white shadow-sm',
+      drawerDivider: 'border-violet-200/90',
+      drawerBg: 'bg-gradient-to-b from-violet-50/75 to-white',
+      deliverablesBox: 'bg-white border-violet-200 shadow-sm',
+      deliverablesTitle: 'text-violet-800',
+      deliverablesIcon: 'text-violet-600',
+      desktopStage: 'border-violet-300/90 shadow-xl shadow-violet-500/10 bg-gradient-to-br from-violet-50/50 via-white to-white',
+      accentText: 'text-violet-700 hover:text-violet-900',
+      accentArrow: 'text-violet-600',
     },
     {
       themeColor: 'emerald',
       badgeBg: 'bg-emerald-50 text-emerald-700 border-emerald-200',
-      activeTabBg: 'bg-emerald-50/80 border-emerald-500 text-emerald-900',
+      activeTabBg: 'bg-emerald-50/90 border-emerald-500 text-emerald-950 shadow-lg shadow-emerald-500/10 ring-1 ring-emerald-500/25',
       accentBorder: 'border-emerald-500',
       iconBg: 'bg-emerald-100 text-emerald-700',
       btnPrimary: 'bg-emerald-600 hover:bg-emerald-700 text-white shadow-emerald-200',
       tagBg: 'bg-emerald-50 text-emerald-700 border-emerald-100',
-      dotBg: 'bg-emerald-600'
+      dotBg: 'bg-emerald-600',
+      expandedCard: 'bg-emerald-50/60 border-emerald-500 shadow-[0_16px_36px_-10px_rgba(5,150,105,0.25)] ring-4 ring-emerald-500/15',
+      accentBar: 'bg-emerald-600',
+      expandedHeader: 'bg-gradient-to-r from-emerald-100/90 via-emerald-50/80 to-emerald-50/40',
+      expandedIcon: 'bg-emerald-600 text-white shadow-md shadow-emerald-600/30',
+      expandedChevron: 'bg-emerald-600 text-white shadow-sm',
+      drawerDivider: 'border-emerald-200/90',
+      drawerBg: 'bg-gradient-to-b from-emerald-50/75 to-white',
+      deliverablesBox: 'bg-white border-emerald-200 shadow-sm',
+      deliverablesTitle: 'text-emerald-800',
+      deliverablesIcon: 'text-emerald-600',
+      desktopStage: 'border-emerald-300/90 shadow-xl shadow-emerald-500/10 bg-gradient-to-br from-emerald-50/50 via-white to-white',
+      accentText: 'text-emerald-700 hover:text-emerald-900',
+      accentArrow: 'text-emerald-600',
     }
   ];
 
@@ -139,32 +230,42 @@ export default function Services() {
               return (
                 <div
                   key={idx}
-                  className={`rounded-2xl border transition-all duration-300 overflow-hidden ${
+                  className={`relative rounded-2xl border-2 transition-all duration-300 overflow-hidden ${
                     isExpanded
-                      ? 'bg-white border-indigo-500 shadow-lg ring-1 ring-indigo-500/20'
-                      : 'bg-slate-50/70 border-slate-200 hover:border-slate-300'
+                      ? style.expandedCard
+                      : 'bg-slate-50/80 border-slate-200/80 hover:bg-white hover:border-slate-300'
                   }`}
                 >
+                  {isExpanded && (
+                    <span
+                      aria-hidden="true"
+                      className={`pointer-events-none absolute left-0 top-0 bottom-0 w-1.5 z-10 ${style.accentBar}`}
+                    />
+                  )}
+
                   {/* ACCORDION HEADER TRIGGER */}
                   <button
                     onClick={() => toggleMobileExpand(idx)}
-                    className="w-full text-left p-4 flex items-center justify-between gap-3 active:bg-slate-100/60"
+                    aria-expanded={isExpanded}
+                    className={`w-full text-left p-4 pl-5 flex items-center justify-between gap-3 transition-colors duration-200 ${
+                      isExpanded ? style.expandedHeader : 'active:bg-slate-100/60'
+                    }`}
                   >
-                    <div className="flex items-center gap-3 min-w-0">
-                      <div className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${
-                        isExpanded ? style.iconBg : 'bg-slate-200/70 text-slate-600'
+                    <div className="flex items-center gap-3.5 min-w-0">
+                      <div className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 transition-all duration-300 ${
+                        isExpanded ? style.expandedIcon : 'bg-slate-200/70 text-slate-600'
                       }`}>
                         <IconComp className="w-5 h-5" />
                       </div>
                       <div className="min-w-0">
-                        <h3 className={`font-bold text-base truncate ${isExpanded ? 'text-indigo-950 font-extrabold' : 'text-slate-800'}`}>
+                        <h3 className={`text-base transition-colors ${isExpanded ? 'text-slate-950 font-extrabold leading-snug' : 'text-slate-700 font-semibold truncate'}`}>
                           {item.title}
                         </h3>
                       </div>
                     </div>
 
-                    <div className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-transform duration-300 ${
-                      isExpanded ? 'bg-indigo-50 text-indigo-600 rotate-180' : 'bg-slate-200/50 text-slate-500'
+                    <div className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-all duration-300 ${
+                      isExpanded ? `${style.expandedChevron} rotate-180` : 'bg-slate-200/60 text-slate-500'
                     }`}>
                       <ChevronDown className="w-4 h-4" />
                     </div>
@@ -179,22 +280,22 @@ export default function Services() {
                         exit={{ height: 0, opacity: 0 }}
                         transition={{ duration: 0.3, ease: 'easeInOut' }}
                       >
-                        <div className="px-4 pb-5 pt-2 border-t border-slate-100 space-y-4">
-                          <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                        <div className={`px-4 sm:px-5 pl-5 pb-5 pt-4 border-t ${style.drawerDivider} ${style.drawerBg} space-y-4`}>
+                          <p className="text-slate-700 text-xs sm:text-sm leading-relaxed">
                             {item.text}
                           </p>
 
                           {/* Features Grid */}
                           {item.features && (
-                            <div className="bg-slate-50 border border-slate-200/70 rounded-xl p-3.5 space-y-2">
-                              <span className="text-[11px] font-bold text-indigo-700 uppercase tracking-wider flex items-center gap-1.5">
-                                <CheckCircle2 className="w-3.5 h-3.5 text-indigo-600" /> {(t.services as any).keyDeliverables || 'Key Deliverables & Scope'}
+                            <div className={`${style.deliverablesBox} border rounded-xl p-3.5 sm:p-4 space-y-2.5`}>
+                              <span className={`text-[11px] font-bold ${style.deliverablesTitle} uppercase tracking-wider flex items-center gap-1.5`}>
+                                <CheckCircle2 className={`w-3.5 h-3.5 ${style.deliverablesIcon}`} /> {(t.services as any).keyDeliverables || 'Key Deliverables & Scope'}
                               </span>
                               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                                 {item.features.map((feat: string, fIdx: number) => (
                                   <div key={fIdx} className="flex items-start gap-2">
                                     <span className={`w-1.5 h-1.5 rounded-full ${style.dotBg} mt-1.5 shrink-0`} />
-                                    <span className="text-xs text-slate-700 font-medium">{feat}</span>
+                                    <span className="text-xs text-slate-700 font-medium leading-relaxed">{feat}</span>
                                   </div>
                                 ))}
                               </div>
@@ -205,7 +306,7 @@ export default function Services() {
                           <div className="pt-1">
                             <Link
                               to={link}
-                              className={`w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-bold text-xs uppercase tracking-wider transition-all ${style.btnPrimary}`}
+                              className={`w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-bold text-xs uppercase tracking-wider shadow-md transition-all ${style.btnPrimary}`}
                             >
                               {(t.services as any).serviceDetails || 'Service Details'} <ArrowRight className="w-3.5 h-3.5" />
                             </Link>
@@ -233,30 +334,30 @@ export default function Services() {
                   <button
                     key={idx}
                     onClick={() => setActiveTab(idx)}
-                    className={`w-full text-left p-4 md:p-5 rounded-2xl transition-all duration-300 relative border flex items-center justify-between group ${
+                    className={`w-full text-left p-4 md:p-5 rounded-2xl transition-all duration-300 relative border-2 flex items-center justify-between group overflow-hidden ${
                       isSelected
-                        ? 'bg-white border-indigo-500 shadow-xl text-slate-900 ring-1 ring-indigo-500/20'
+                        ? style.activeTabBg
                         : 'bg-slate-50/70 border-slate-200/70 hover:bg-white hover:border-slate-300 text-slate-600 hover:text-slate-900'
                     }`}
                   >
                     {isSelected && (
                       <motion.div
                         layoutId="activeTabIndicatorDesktop"
-                        className="absolute left-0 top-3 bottom-3 w-1.5 bg-indigo-600 rounded-r-full"
+                        className={`absolute left-0 top-0 bottom-0 w-1.5 ${style.accentBar}`}
                       />
                     )}
                     
                     <div className="flex items-center gap-4 pl-2">
                       <div className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 font-bold transition-all ${
                         isSelected 
-                          ? style.iconBg 
+                          ? style.expandedIcon 
                           : 'bg-slate-200/60 text-slate-500 group-hover:text-slate-800'
                       }`}>
                         <IconComp className="w-5 h-5" />
                       </div>
                       <div>
                         <h3 className={`font-bold text-base md:text-lg transition-colors ${
-                          isSelected ? 'text-slate-900 font-extrabold' : 'text-slate-700'
+                          isSelected ? 'text-slate-950 font-extrabold' : 'text-slate-700'
                         }`}>
                           {item.title}
                         </h3>
@@ -264,7 +365,7 @@ export default function Services() {
                     </div>
 
                     <ArrowRight className={`w-4 h-4 transition-transform duration-300 ${
-                      isSelected ? 'text-indigo-600 translate-x-1' : 'text-slate-400 group-hover:text-slate-600'
+                      isSelected ? `${style.accentArrow} translate-x-1` : 'text-slate-400 group-hover:text-slate-600'
                     }`} />
                   </button>
                 );
@@ -272,7 +373,7 @@ export default function Services() {
             </div>
 
             {/* RIGHT SHOWCASE STAGE */}
-            <div className="lg:col-span-7 bg-white border border-slate-200/90 rounded-3xl p-6 md:p-10 shadow-xl relative min-h-[520px] flex flex-col justify-between">
+            <div className={`lg:col-span-7 border-2 rounded-3xl p-6 md:p-10 relative min-h-[520px] flex flex-col justify-between transition-colors duration-300 ${activeStyle.desktopStage}`}>
               <AnimatePresence mode="wait">
                 <motion.div
                   key={activeTab}
@@ -283,9 +384,9 @@ export default function Services() {
                   className="space-y-6"
                 >
                   {/* Top Bar */}
-                  <div className="flex items-center justify-between border-b border-slate-100 pb-4">
+                  <div className={`flex items-center justify-between border-b ${activeStyle.drawerDivider} pb-4`}>
                     <div className="flex items-center gap-3">
-                      <div className={`p-2.5 rounded-xl ${activeStyle.iconBg}`}>
+                      <div className={`p-2.5 rounded-xl ${activeStyle.expandedIcon}`}>
                         <ActiveIcon className="w-6 h-6" />
                       </div>
                       <div>
@@ -297,7 +398,7 @@ export default function Services() {
 
                     <Link
                       to={serviceLinks[activeTab]}
-                      className="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 hover:text-indigo-800 transition-colors"
+                      className={`inline-flex items-center gap-1.5 text-xs font-bold transition-colors ${activeStyle.accentText}`}
                     >
                       {(t.services as any).fullDetails || 'Full Details'} <ExternalLink className="w-3.5 h-3.5" />
                     </Link>
@@ -315,9 +416,9 @@ export default function Services() {
 
                   {/* Highlights / Features Grid */}
                   {activeService.features && (
-                    <div className="bg-slate-50/80 border border-slate-200/80 rounded-2xl p-5 md:p-6 space-y-3">
-                      <h4 className="text-xs font-bold text-indigo-700 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                        <CheckCircle2 className="w-4 h-4 text-indigo-600" /> {(t.services as any).deliverablesScope || 'Deliverables & Scope'}
+                    <div className={`${activeStyle.deliverablesBox} border rounded-2xl p-5 md:p-6 space-y-3`}>
+                      <h4 className={`text-xs font-bold ${activeStyle.deliverablesTitle} uppercase tracking-wider mb-2 flex items-center gap-1.5`}>
+                        <CheckCircle2 className={`w-4 h-4 ${activeStyle.deliverablesIcon}`} /> {(t.services as any).deliverablesScope || 'Deliverables & Scope'}
                       </h4>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         {activeService.features.map((feat: string, fIdx: number) => (
