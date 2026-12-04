@@ -16,12 +16,12 @@ export default function Footer() {
   const isProcure = isProcureSubdomain();
 
   const quickLinks = isProcure ? [
-    { name: "Overview", href: '#' },
-    { name: "What We Import", href: '#import-categories' },
-    { name: "Landed Cost Breakdown", href: '#landed-cost-teardown' },
-    { name: "How It Works", href: '#how-it-works' },
-    { name: "FAQs", href: '#faqs' },
-    { name: "Main Website", href: 'https://byalance.in' },
+    { name: (t.nav as any).procureOverview || "Overview", href: '#' },
+    { name: (t.nav as any).procureWhatWeImport || "What We Import", href: '#import-categories' },
+    { name: (t.nav as any).procureLandedCostFull || "Landed Cost Breakdown", href: '#landed-cost-teardown' },
+    { name: (t.nav as any).procureHowItWorks || "How It Works", href: '#how-it-works' },
+    { name: (t.nav as any).procureFaqs || "FAQs", href: '#faqs' },
+    { name: (t.nav as any).procureMainWebsite || "Main Website", href: 'https://byalance.in' },
   ] : [
     { name: t.nav.home, href: '/' },
     { name: t.nav.about, href: '/#about' },
@@ -30,13 +30,13 @@ export default function Footer() {
   ];
 
   const serviceLinks = isProcure ? [
-    { name: 'Procurement & Import Compliance', href: '/', isExternal: false },
-    { name: 'Accounting & Bookkeeping', href: 'https://byalance.in/services/accounting-bookkeeping', isExternal: true },
-    { name: 'ITR Services', href: 'https://byalance.in/services/itr-services', isExternal: true },
-    { name: 'GST Services', href: 'https://byalance.in/services/gst-services', isExternal: true },
-    { name: 'TDS Services', href: 'https://byalance.in/services/tds-services', isExternal: true },
-    { name: 'Payroll Processing', href: 'https://byalance.in/services/payroll-processing', isExternal: true },
-    { name: 'Employer of Record (EOR) India', href: 'https://byalance.in/services/eor-services-india', isExternal: true },
+    { name: t.services.items[0]?.title || 'Procurement & Import Compliance', href: '/', isExternal: false },
+    { name: t.services.items[1]?.title || 'Accounting & Bookkeeping', href: 'https://byalance.in/services/accounting-bookkeeping', isExternal: true },
+    { name: t.services.items[2]?.title || 'ITR Services', href: 'https://byalance.in/services/itr-services', isExternal: true },
+    { name: t.services.items[3]?.title || 'GST Services', href: 'https://byalance.in/services/gst-services', isExternal: true },
+    { name: t.services.items[4]?.title || 'TDS Services', href: 'https://byalance.in/services/tds-services', isExternal: true },
+    { name: t.services.items[5]?.title || 'Payroll Processing', href: 'https://byalance.in/services/payroll-processing', isExternal: true },
+    { name: t.services.items[6]?.title || 'Employer of Record (EOR) India', href: 'https://byalance.in/services/eor-services-india', isExternal: true },
   ] : [
     { name: t.services.items[0]?.title || 'Procurement & Import Compliance', href: '/services/procurement-import-compliance', isExternal: false },
     { name: t.services.items[1]?.title || 'Accounting & Bookkeeping', href: '/services/accounting-bookkeeping', isExternal: false },
@@ -124,10 +124,6 @@ export default function Footer() {
               4th Phase, JP Nagar<br />
               Bengaluru, Karnataka 560078
             </p>
-            <div className="flex items-center gap-2 text-[9px] font-bold text-indigo-400 uppercase tracking-widest bg-indigo-500/10 px-2 py-1 rounded-md border border-indigo-500/20 inline-block font-sans">
-              <span className="w-1 h-1 bg-indigo-400 rounded-full animate-pulse"></span>
-              GSTIN: PENDING
-            </div>
           </div>
         </div>
 

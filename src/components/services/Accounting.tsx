@@ -1,21 +1,134 @@
 import SEO from '../SEO';
 import React from 'react';
 import { Calculator, Check, ArrowRight, ArrowLeft } from "lucide-react";
-import { useLanguage, translations } from "../../context/LanguageContext";
+import { useLanguage, translations, Language } from "../../context/LanguageContext";
 import FAQSchema from '../FAQSchema';
-import { accountingFAQs } from '../../data/faqData';
+import { getLocalizedFAQs, getLocalizedFAQTitle } from '../../data/faqData';
 import { motion } from 'motion/react';
 import { Link } from 'react-router-dom';
 import BreadcrumbSchema from '../BreadcrumbSchema';
 import { ServiceBackgroundDoodle } from '../ServiceBackgroundDoodle';
 
-function AccountingIllustration() {
+const accountingSvgI18n: Record<Language, {
+  debits: string;
+  credits: string;
+  companyBooks: string;
+  bankStatement: string;
+  taxInvoice: string;
+  itemSummary: string;
+  amount: string;
+  profServices: string;
+  cgst: string;
+  sgst: string;
+  grandTotal: string;
+  sigVerified: string;
+  revenue: string;
+  operatingCost: string;
+}> = {
+  en: {
+    debits: "Debits (Dr)",
+    credits: "Credits (Cr)",
+    companyBooks: "Company Books",
+    bankStatement: "Bank Statement",
+    taxInvoice: "TAX INVOICE",
+    itemSummary: "Item Summary",
+    amount: "Amount",
+    profServices: "Professional Services",
+    cgst: "CGST @ 9%",
+    sgst: "SGST @ 9%",
+    grandTotal: "Grand Total",
+    sigVerified: "✓ Digital Signature Verified",
+    revenue: "Business Revenue",
+    operatingCost: "Operating Cost"
+  },
+  hi: {
+    debits: "डेबिट (Dr)",
+    credits: "क्रेडिट (Cr)",
+    companyBooks: "कंपनी बही-खाता",
+    bankStatement: "बैंक स्टेटमेंट",
+    taxInvoice: "टैक्स चालान",
+    itemSummary: "मद विवरण",
+    amount: "राशि",
+    profServices: "व्यावसायिक सेवाएं",
+    cgst: "CGST @ 9%",
+    sgst: "SGST @ 9%",
+    grandTotal: "कुल योग",
+    sigVerified: "✓ डिजिटल हस्ताक्षर सत्यापित",
+    revenue: "व्यावसायिक आय",
+    operatingCost: "संचालन लागत"
+  },
+  kn: {
+    debits: "ಡೆಬಿಟ್ (Dr)",
+    credits: "ಕ್ರೆಡಿಟ್ (Cr)",
+    companyBooks: "ಕಂಪನಿ ಖಾತೆಗಳು",
+    bankStatement: "ಬ್ಯಾಂಕ್ ಸ್ಟೇಟ್‌ಮೆಂಟ್",
+    taxInvoice: "ತೆರಿಗೆ ಇನ್‌ವಾಯ್ಸ್",
+    itemSummary: "ವಿವರಗಳು",
+    amount: "ಮೊತ್ತ",
+    profServices: "ವೃತ್ತಿಪರ ಸೇವೆಗಳು",
+    cgst: "CGST @ 9%",
+    sgst: "SGST @ 9%",
+    grandTotal: "ಒಟ್ಟು ಮೊತ್ತ",
+    sigVerified: "✓ ಡಿಜಿಟಲ್ ಸಹಿ ದೃಢೀಕರಿಸಲಾಗಿದೆ",
+    revenue: "ವ್ಯಾಪಾರ ಆದಾಯ",
+    operatingCost: "ಕಾರ್ಯಾಚರಣಾ ವೆಚ್ಚ"
+  },
+  te: {
+    debits: "డెబిట్లు (Dr)",
+    credits: "క్రెడిట్లు (Cr)",
+    companyBooks: "కంపెనీ ఖాతాలు",
+    bankStatement: "బ్యాంక్ స్టేట్‌మెంట్",
+    taxInvoice: "పన్ను ఇన్వాయిస్",
+    itemSummary: "అంశాల వివరాలు",
+    amount: "మొత్తం",
+    profServices: "ప్రొఫెషనల్ సేవలు",
+    cgst: "CGST @ 9%",
+    sgst: "SGST @ 9%",
+    grandTotal: "మొత్తం విలువ",
+    sigVerified: "✓ డిజిటల్ సంతకం ధృవీకరించబడింది",
+    revenue: "వ్యాపార ఆదాయం",
+    operatingCost: "నిర్వహణ ఖర్చు"
+  },
+  mr: {
+    debits: "नावे (Dr)",
+    credits: "जमा (Cr)",
+    companyBooks: "कंपनी खातेवही",
+    bankStatement: "बँक स्टेटमेंट",
+    taxInvoice: "कर बीजक (TAX INVOICE)",
+    itemSummary: "तपशील",
+    amount: "रक्कम",
+    profServices: "व्यावसायिक सेवा",
+    cgst: "CGST @ 9%",
+    sgst: "SGST @ 9%",
+    grandTotal: "एकूण रक्कम",
+    sigVerified: "✓ डिजिटल स्वाक्षरी प्रमाणित",
+    revenue: "व्यवसाय उत्पन्न",
+    operatingCost: "संचालन खर्च"
+  },
+  ta: {
+    debits: "பற்று (Dr)",
+    credits: "வரவு (Cr)",
+    companyBooks: "நிறுவன கணக்குகள்",
+    bankStatement: "வங்கி அறிக்கை",
+    taxInvoice: "வரி இன்வாய்ஸ்",
+    itemSummary: "விவரம்",
+    amount: "தொகை",
+    profServices: "தொழில்முறை சேவைகள்",
+    cgst: "CGST @ 9%",
+    sgst: "SGST @ 9%",
+    grandTotal: "மொத்த தொகை",
+    sigVerified: "✓ டிஜிட்டல் கையொப்பம் சரிபார்க்கப்பட்டது",
+    revenue: "வணிக வருவாய்",
+    operatingCost: "செயல்பாட்டு செலவு"
+  }
+};
+
+function AccountingIllustration({ lang }: { lang: Language }) {
   const [activeSlide, setActiveSlide] = React.useState(0);
+  const svgText = accountingSvgI18n[lang] || accountingSvgI18n.en;
 
   const slides = [
     {
-      title: "Double-Entry Ledger",
-      subtitle: "Organized journals categorizing transactional debits & credits automatically.",
       svg: (
         <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="Accounting Ledger Sheet">
           <rect width="440" height="220" rx="16" fill="#F8FAFC" />
@@ -24,10 +137,9 @@ function AccountingIllustration() {
           <g transform="translate(40, 20)">
             <rect x="0" y="30" width="170" height="130" rx="10" fill="#FFFFFF" stroke="#E2E8F0" strokeWidth="1" />
             <path d="M 0 60 L 170 60" stroke="#F1F5F9" strokeWidth="1.2" />
-            <text x="20" y="50" fontSize="10" fontWeight="bold" fill="#0F172A">Debits (Dr)</text>
+            <text x="20" y="50" fontSize="9.5" fontWeight="bold" fill="#0F172A">{svgText.debits}</text>
             <text x="150" y="50" fontSize="9" fontWeight="bold" fill="#3B82F6" textAnchor="end">₹1,44,200</text>
             
-            {/* Ledger lines */}
             <rect x="20" y="75" width="80" height="5" rx="2" fill="#E2E8F0" />
             <rect x="20" y="95" width="60" height="5" rx="2" fill="#E2E8F0" />
             <rect x="20" y="115" width="95" height="5" rx="2" fill="#E2E8F0" />
@@ -38,10 +150,9 @@ function AccountingIllustration() {
           <g transform="translate(230, 20)">
             <rect x="0" y="30" width="170" height="130" rx="10" fill="#FFFFFF" stroke="#E2E8F0" strokeWidth="1" />
             <path d="M 0 60 L 170 60" stroke="#F1F5F9" strokeWidth="1.2" />
-            <text x="20" y="50" fontSize="10" fontWeight="bold" fill="#0F172A">Credits (Cr)</text>
+            <text x="20" y="50" fontSize="9.5" fontWeight="bold" fill="#0F172A">{svgText.credits}</text>
             <text x="150" y="50" fontSize="9" fontWeight="bold" fill="#10B981" textAnchor="end">₹1,44,200</text>
             
-            {/* Ledger lines */}
             <rect x="20" y="75" width="90" height="5" rx="2" fill="#E2E8F0" />
             <rect x="20" y="95" width="70" height="5" rx="2" fill="#E2E8F0" />
             <rect x="20" y="115" width="50" height="5" rx="2" fill="#E2E8F0" />
@@ -54,15 +165,13 @@ function AccountingIllustration() {
       )
     },
     {
-      title: "Bank Reconciliation",
-      subtitle: "Effortless verification matching ledger entries with actual bank records.",
       svg: (
         <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="Book Reconciliation">
           <rect width="440" height="220" rx="16" fill="#F0F9FF" />
           
           <g transform="translate(60, 45)">
             <rect x="0" y="0" width="140" height="110" rx="12" fill="#FFFFFF" stroke="#93C5FD" strokeWidth="1" />
-            <text x="15" y="25" fontSize="10" fontWeight="bold" fill="#1E3A8A">Company Books</text>
+            <text x="15" y="25" fontSize="9" fontWeight="bold" fill="#1E3A8A">{svgText.companyBooks}</text>
             
             <g transform="translate(15, 45)">
               <rect x="0" y="0" width="110" height="18" rx="4" fill="#EFF6FF" />
@@ -77,7 +186,7 @@ function AccountingIllustration() {
 
           <g transform="translate(240, 45)">
             <rect x="0" y="0" width="140" height="110" rx="12" fill="#FFFFFF" stroke="#34D399" strokeWidth="1" />
-            <text x="15" y="25" fontSize="10" fontWeight="bold" fill="#064E3B">Bank Statement</text>
+            <text x="15" y="25" fontSize="9" fontWeight="bold" fill="#064E3B">{svgText.bankStatement}</text>
             
             <g transform="translate(15, 45)">
               <rect x="0" y="0" width="110" height="18" rx="4" fill="#ECFDF5" />
@@ -90,7 +199,6 @@ function AccountingIllustration() {
             </g>
           </g>
 
-          {/* Connectors and validation */}
           <path d="M 183 95 L 235 95" stroke="#34D399" strokeWidth="2" strokeDasharray="3 3" />
           <path d="M 183 113 L 235 113" stroke="#34D399" strokeWidth="2" strokeDasharray="3 3" />
           
@@ -100,59 +208,50 @@ function AccountingIllustration() {
       )
     },
     {
-      title: "Compliant Billing",
-      subtitle: "Accurate invoices prepared with complete tax breakups and terms.",
       svg: (
         <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="Compliant Invoice structure">
           <rect width="440" height="220" rx="16" fill="#F8FAFC" />
           <g transform="translate(120, 20)">
             <rect x="0" y="0" width="200" height="180" rx="12" fill="#FFFFFF" stroke="#E2E8F0" strokeWidth="1" />
-            <text x="20" y="25" fontSize="10" fontWeight="bold" fill="#0F172A">TAX INVOICE</text>
+            <text x="20" y="25" fontSize="9" fontWeight="bold" fill="#0F172A">{svgText.taxInvoice}</text>
             <text x="180" y="25" fontSize="8" fill="#64748B" textAnchor="end">#INV-2026-89</text>
             
             <line x1="20" y1="35" x2="180" y2="35" stroke="#F1F5F9" strokeWidth="1" />
             
-            {/* Table Header */}
-            <text x="20" y="52" fontSize="7.5" fontWeight="bold" fill="#475569">Item Summary</text>
-            <text x="180" y="52" fontSize="7.5" fontWeight="bold" fill="#475569" textAnchor="end">Amount</text>
+            <text x="20" y="52" fontSize="7.5" fontWeight="bold" fill="#475569">{svgText.itemSummary}</text>
+            <text x="180" y="52" fontSize="7.5" fontWeight="bold" fill="#475569" textAnchor="end">{svgText.amount}</text>
             <line x1="20" y1="58" x2="180" y2="58" stroke="#E2E8F0" strokeWidth="1" />
 
-            {/* Table Row */}
-            <text x="20" y="72" fontSize="7.5" fill="#1e293b">Professional Services</text>
+            <text x="20" y="72" fontSize="7.5" fill="#1e293b">{svgText.profServices}</text>
             <text x="180" y="72" fontSize="7.5" fontWeight="bold" fill="#1e293b" textAnchor="end">₹50,000</text>
             
-            <text x="20" y="86" fontSize="7" fill="#64748B">CGST @ 9%</text>
+            <text x="20" y="86" fontSize="7" fill="#64748B">{svgText.cgst}</text>
             <text x="180" y="86" fontSize="7" fill="#64748B" textAnchor="end">₹4,500</text>
             
-            <text x="20" y="98" fontSize="7" fill="#64748B">SGST @ 9%</text>
+            <text x="20" y="98" fontSize="7" fill="#64748B">{svgText.sgst}</text>
             <text x="180" y="98" fontSize="7" fill="#64748B" textAnchor="end">₹4,500</text>
             
             <line x1="20" y1="108" x2="180" y2="108" stroke="#F1F5F9" strokeWidth="1" />
             
-            {/* Grand Total */}
             <rect x="20" y="118" width="160" height="24" rx="4" fill="#EFF6FF" />
-            <text x="30" y="133" fontSize="8" fontWeight="bold" fill="#1E40AF">Grand Total</text>
+            <text x="30" y="133" fontSize="8" fontWeight="bold" fill="#1E40AF">{svgText.grandTotal}</text>
             <text x="170" y="133" fontSize="9.5" fontWeight="black" fill="#1E40AF" textAnchor="end">₹59,000</text>
             
-            <text x="100" y="165" fontSize="7" fontWeight="bold" fill="#10B981" textAnchor="middle">✓ Digital Signature Verified</text>
+            <text x="100" y="165" fontSize="6.5" fontWeight="bold" fill="#10B981" textAnchor="middle">{svgText.sigVerified}</text>
           </g>
         </svg>
       )
     },
     {
-      title: "Profit & Loss Reports",
-      subtitle: "Simple and transparent monthly monitoring of corporate revenues & expenses.",
       svg: (
         <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="Monthly P&L reporting charts">
           <rect width="440" height="220" rx="16" fill="#F5F3FF" />
           
           <g transform="translate(50, 40)">
-            {/* Grid Lines */}
             <line x1="40" y1="20" x2="350" y2="20" stroke="#E9D5FF" strokeWidth="1" strokeDasharray="3 3" />
             <line x1="40" y1="60" x2="350" y2="60" stroke="#E9D5FF" strokeWidth="1" strokeDasharray="3 3" />
             <line x1="40" y1="100" x2="350" y2="100" stroke="#D8B4FE" strokeWidth="1.2" />
 
-            {/* Income Card Representation (Green columns) */}
             <text x="100" y="125" fontSize="8" fontWeight="bold" fill="#6B21A8" textAnchor="middle">Q1</text>
             <rect x="85" y="40" width="12" height="60" rx="3" fill="#10B981" />
             <rect x="101" y="70" width="12" height="30" rx="3" fill="#F43F5E" />
@@ -165,12 +264,11 @@ function AccountingIllustration() {
             <rect x="245" y="20" width="12" height="80" rx="3" fill="#10B981" />
             <rect x="261" y="72" width="12" height="28" rx="3" fill="#F43F5E" />
 
-            {/* Chart Legend */}
             <rect x="40" y="142" width="8" height="8" rx="1.5" fill="#10B981" />
-            <text x="52" y="149" fontSize="8" fill="#4B5563">Business Revenue</text>
+            <text x="52" y="149" fontSize="7.5" fill="#4B5563">{svgText.revenue}</text>
 
-            <rect x="160" y="142" width="8" height="8" rx="1.5" fill="#F43F5E" />
-            <text x="172" y="149" fontSize="8" fill="#4B5563">Operating Cost</text>
+            <rect x="175" y="142" width="8" height="8" rx="1.5" fill="#F43F5E" />
+            <text x="187" y="149" fontSize="7.5" fill="#4B5563">{svgText.operatingCost}</text>
           </g>
         </svg>
       )
@@ -203,15 +301,9 @@ function AccountingIllustration() {
 const Accounting = () => {
   const { t, language } = useLanguage();
   const data = t.serviceDetail?.accounting || translations.en.serviceDetail.accounting;
-
-  const backText = {
-    en: 'Back to Services',
-    hi: 'सेवाओं पर वापस जाएं',
-    kn: 'ಸೇವೆಗಳಿಗೆ ಹಿಂತಿರುಗಿ',
-    te: 'సేవలకు తిరిగి వెళ్ళండి',
-    mr: 'सेवांवर वापस जा',
-    ta: 'சேவைகளுக்குத் திரும்பு'
-  }[language as string] || 'Back to Services';
+  const backText = t.common?.backToServices || 'Back to Services';
+  const faqs = getLocalizedFAQs('accounting', language);
+  const faqTitle = getLocalizedFAQTitle('accounting', language);
 
   return (
     <>
@@ -224,7 +316,7 @@ const Accounting = () => {
       />
       <BreadcrumbSchema
         items={[
-          { name: "Home", url: "/" },
+          { name: t.nav?.home || "Home", url: "/" },
           { name: data.title, url: "/services/accounting-bookkeeping" }
         ]}
       />
@@ -271,7 +363,7 @@ const Accounting = () => {
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.5, delay: 0.2 }}
               >
-                <AccountingIllustration />
+                <AccountingIllustration lang={language as Language} />
               </motion.div>
             </div>
           </div>
@@ -399,7 +491,7 @@ const Accounting = () => {
           </div>
         </div>
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
-          <FAQSchema faqs={accountingFAQs} title="Accounting & Bookkeeping: Frequently Asked Questions" />
+          <FAQSchema faqs={faqs} title={faqTitle} />
         </div>
       </div>
     </>

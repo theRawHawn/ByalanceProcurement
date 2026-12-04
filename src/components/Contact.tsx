@@ -2,11 +2,70 @@ import { Phone, Mail, MapPin, Clock, Send } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { WhatsAppIcon } from './icons/WhatsAppIcon';
 import { motion } from 'motion/react';
-import { useLanguage } from '../context/LanguageContext';
+import { useLanguage, Language } from '../context/LanguageContext';
 import { useState, ChangeEvent, FormEvent } from 'react';
 
+const contactDoodleTooltips: Record<Language, {
+  callWhatsapp: string;
+  location: string;
+  email: string;
+  deadline: string;
+  delivery: string;
+  safe: string;
+}> = {
+  en: {
+    callWhatsapp: "Call or WhatsApp Us",
+    location: "JP Nagar, Bengaluru",
+    email: "Email Us",
+    deadline: "Never Miss a Deadline",
+    delivery: "Doorstep Delivery Across India",
+    safe: "Your Data is Safe"
+  },
+  hi: {
+    callWhatsapp: "कॉल या व्हाट्सएप करें",
+    location: "जेपी नगर, बेंगलुरु",
+    email: "हमें ईमेल करें",
+    deadline: "समय सीमा न चूकें",
+    delivery: "पूरे भारत में डोरस्टेप डिलीवरी",
+    safe: "आपका डेटा सुरक्षित है"
+  },
+  kn: {
+    callWhatsapp: "ಕರೆ ಅಥವಾ ವಾಟ್ಸಾಪ್ ಮಾಡಿ",
+    location: "ಜೆಪಿ ನಗರ, ಬೆಂಗಳೂರು",
+    email: "ನಮಗೆ ಇಮೇಲ್ ಮಾಡಿ",
+    deadline: "ಗಡುವು ತಪ್ಪಿಸಿಕೊಳ್ಳಬೇಡಿ",
+    delivery: "ಭಾರತದಾದ್ಯಂತ ಮನೆಬಾಗಿಲಿಗೆ ವಿತರಣೆ",
+    safe: "ನಿಮ್ಮ ಡೇಟಾ ಸುರಕ್ಷಿತವಾಗಿದೆ"
+  },
+  te: {
+    callWhatsapp: "కాల్ లేదా వాట్సాప్ చేయండి",
+    location: "జెపి నగర్, బెంగళూరు",
+    email: "మాకు ఈమెయిల్ చేయండి",
+    deadline: "గడువును మిస్ అవ్వకండి",
+    delivery: "భారతదేశవ్యాప్తంగా డోర్‌స్టెప్ డెలివరీ",
+    safe: "మీ డేటా సురక్షితం"
+  },
+  mr: {
+    callWhatsapp: "कॉल किंवा व्हॉट्सॲप करा",
+    location: "जेपी नगर, बेंगळुरू",
+    email: "आम्हाला ईमेल करा",
+    deadline: "मुदत चुकवू नका",
+    delivery: "भारतभर दारापर्यंत डिलिव्हरी",
+    safe: "तुमचा डेटा सुरक्षित आहे"
+  },
+  ta: {
+    callWhatsapp: "அழைக்கவும் அல்லது வாட்ஸ்அப் செய்யவும்",
+    location: "ஜேபி நகர், பெங்களூரு",
+    email: "மின்னஞ்சல் அனுப்பவும்",
+    deadline: "கடைசி நாளை தவறவிடாதீர்கள்",
+    delivery: "இந்தியா முழுவதும் வீட்டு வாசலில் விநியோகம்",
+    safe: "உங்கள் தரவு பாதுகாப்பானது"
+  }
+};
+
 export default function Contact() {
-  const { t } = useLanguage();
+  const { language, t } = useLanguage();
+  const tips = contactDoodleTooltips[language] || contactDoodleTooltips.en;
   const [formData, setFormData] = useState({
     name: '',
     mobile: '',
@@ -24,7 +83,7 @@ export default function Contact() {
     { icon: Phone, title: t.contact.phone, text: '+91 74062 96116, +91 96111 93492' },
     { icon: Mail, title: t.contact.email, text: 'contact@byalance.in' },
     { icon: MapPin, title: t.contact.location, text: '4th Phase, JP Nagar, Bengaluru, KA 560078' },
-    { icon: Clock, title: t.common.businessHours, text: 'Mon – Sat, 9:00 AM – 5:30 PM' },
+    { icon: Clock, title: t.common.businessHours, text: (t.common as any).businessHoursValue || 'Mon - Sat, 9:00 AM - 5:30 PM' },
   ];
 
   const handleChange = (e: ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
@@ -85,7 +144,7 @@ export default function Contact() {
 
         {/* ── ROW 1: TOP ── */}
         {/* Mobile phone - edge left */}
-        <div className="absolute left-[3%] top-[5%] hidden md:block animate-float-2 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="Call or WhatsApp Us">
+        <div className="absolute left-[3%] top-[5%] hidden md:block animate-float-2 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.callWhatsapp}>
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <rect x="28" y="10" width="44" height="80" rx="8" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <line x1="28" y1="24" x2="72" y2="24" stroke="currentColor" strokeWidth="1.5" />
@@ -120,7 +179,7 @@ export default function Contact() {
           </svg>
         </div>
         {/* Location pin - edge right */}
-        <div className="absolute right-[3%] top-[6%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="JP Nagar, Bengaluru">
+        <div className="absolute right-[3%] top-[6%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.location}>
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <path d="M50,12 C34,12 20,26 20,42 C20,62 50,88 50,88 C50,88 80,62 80,42 C80,26 66,12 50,12 Z" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <circle cx="50" cy="42" r="12" stroke="currentColor" strokeWidth="2" />
@@ -130,7 +189,7 @@ export default function Contact() {
 
         {/* ── ROW 2: MIDDLE ── */}
         {/* Envelope - edge left */}
-        <div className="absolute left-[3%] top-[42%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="Email Us">
+        <div className="absolute left-[3%] top-[42%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.email}>
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <rect x="12" y="26" width="76" height="54" rx="5" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <path d="M12,26 L50,56 L88,26" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
@@ -148,33 +207,32 @@ export default function Contact() {
             <line x1="62" y1="14" x2="54" y2="22" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           </svg>
         </div>
-        {/* Currency note - center mid */}
-        <div className="absolute left-[43%] top-[45%] hidden lg:block animate-float-4 opacity-[0.07] rotate-2" style={{animationDelay:'0.8s'}}>
-          <svg viewBox="0 0 120 68" className="w-24 h-14 text-slate-700 fill-none">
-            <rect x="3" y="3" width="114" height="62" rx="4" stroke="currentColor" strokeWidth="2.5" fill="white" />
-            <rect x="3" y="3" width="22" height="62" stroke="currentColor" strokeWidth="1.5" />
-            <text x="8" y="38" fontFamily="sans-serif" fontWeight="900" fontSize="12" fill="currentColor">₹</text>
-            <text x="34" y="24" fontFamily="sans-serif" fontWeight="700" fontSize="8" fill="currentColor">ONE THOUSAND</text>
-            <text x="34" y="44" fontFamily="sans-serif" fontWeight="900" fontSize="18" fill="currentColor">1000</text>
-            <line x1="34" y1="52" x2="110" y2="52" stroke="currentColor" strokeWidth="1.5" />
+        {/* BOM / RFQ Quote Document - center mid (Procurement) */}
+        <div className="absolute left-[43%] top-[45%] hidden lg:block animate-float-4 opacity-[0.08] rotate-2" style={{animationDelay:'0.8s'}}>
+          <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
+            <rect x="18" y="10" width="64" height="80" rx="4" stroke="currentColor" strokeWidth="2.5" fill="white" />
+            <text x="50" y="27" fontFamily="sans-serif" fontWeight="900" fontSize="9.5" fill="currentColor" textAnchor="middle">RFQ / BOM</text>
+            <line x1="18" y1="33" x2="82" y2="33" stroke="currentColor" strokeWidth="1.5" />
+            <rect x="25" y="42" width="10" height="10" rx="1.5" stroke="currentColor" strokeWidth="1.5" />
+            <line x1="40" y1="47" x2="73" y2="47" stroke="currentColor" strokeWidth="1.5" />
+            <rect x="25" y="58" width="10" height="10" rx="1.5" stroke="currentColor" strokeWidth="1.5" />
+            <line x1="40" y1="63" x2="68" y2="63" stroke="currentColor" strokeWidth="1.5" />
+            <rect x="25" y="74" width="10" height="10" rx="1.5" stroke="currentColor" strokeWidth="1.5" />
+            <line x1="40" y1="79" x2="71" y2="79" stroke="currentColor" strokeWidth="1.5" />
           </svg>
         </div>
-        {/* Passbook - inner right mid */}
+        {/* Sealed Import Parcel Box - inner right mid (Procurement) */}
         <div className="absolute right-[22%] top-[43%] hidden lg:block animate-float-2 opacity-[0.08]" style={{animationDelay:'3.1s'}}>
-          <svg viewBox="0 0 80 110" className="w-12 h-16 text-slate-700 fill-none">
-            <rect x="4" y="4" width="72" height="102" rx="5" stroke="currentColor" strokeWidth="2.5" fill="white" />
-            <rect x="4" y="4" width="72" height="20" stroke="currentColor" strokeWidth="1.5" fill="white" />
-            <text x="10" y="18" fontFamily="sans-serif" fontWeight="900" fontSize="9" fill="currentColor">PASSBOOK</text>
-            <line x1="14" y1="38" x2="66" y2="38" stroke="currentColor" strokeWidth="1.5" />
-            <line x1="14" y1="50" x2="66" y2="50" stroke="currentColor" strokeWidth="1.5" />
-            <line x1="14" y1="62" x2="66" y2="62" stroke="currentColor" strokeWidth="1.5" />
-            <line x1="14" y1="74" x2="66" y2="74" stroke="currentColor" strokeWidth="1.5" />
-            <line x1="14" y1="86" x2="60" y2="86" stroke="currentColor" strokeWidth="1.5" />
-            <line x1="40" y1="24" x2="40" y2="106" stroke="currentColor" strokeWidth="1" />
+          <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
+            <path d="M18,32 L50,18 L82,32 L82,70 L50,84 L18,70 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
+            <path d="M18,32 L50,46 L82,32" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
+            <line x1="50" y1="46" x2="50" y2="84" stroke="currentColor" strokeWidth="2" />
+            <path d="M34,25 L66,39" stroke="currentColor" strokeWidth="2" strokeDasharray="3 2" />
+            <rect x="57" y="54" width="18" height="12" rx="1.5" stroke="currentColor" strokeWidth="1.5" />
           </svg>
         </div>
         {/* Calendar - edge right */}
-        <div className="absolute right-[3%] top-[40%] hidden md:block animate-float-5 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="Never Miss a Deadline">
+        <div className="absolute right-[3%] top-[40%] hidden md:block animate-float-5 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.deadline}>
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <rect x="16" y="24" width="68" height="58" rx="6" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <line x1="16" y1="42" x2="84" y2="42" stroke="currentColor" strokeWidth="2" />
@@ -189,18 +247,19 @@ export default function Contact() {
         </div>
 
         {/* ── ROW 3: BOTTOM ── */}
-        {/* ATM card - edge left */}
-        <div className="absolute left-[3%] bottom-[5%] hidden md:block animate-float-4 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="Easy Payments">
-          <svg viewBox="0 0 110 72" className="w-22 h-14 text-slate-700 fill-none">
-            <rect x="3" y="3" width="104" height="66" rx="8" stroke="currentColor" strokeWidth="2.5" fill="white" />
-            <rect x="14" y="18" width="22" height="16" rx="2" stroke="currentColor" strokeWidth="2" />
-            <line x1="14" y1="52" x2="60" y2="52" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-            <line x1="14" y1="42" x2="50" y2="42" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-            <circle cx="83" cy="38" r="11" stroke="currentColor" strokeWidth="2" />
-            <circle cx="95" cy="38" r="11" stroke="currentColor" strokeWidth="2" />
+        {/* Express Delivery Van - edge left (Procurement) */}
+        <div className="absolute left-[3%] bottom-[5%] hidden md:block animate-float-4 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.delivery}>
+          <svg viewBox="0 0 120 80" className="w-20 h-14 text-slate-700 fill-none">
+            <rect x="10" y="18" width="62" height="40" rx="4" stroke="currentColor" strokeWidth="2.5" fill="white" />
+            <path d="M72,30 L96,30 L108,44 L108,58 L72,58 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
+            <path d="M78,36 L93,36 L100,44 L78,44 Z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" />
+            <circle cx="32" cy="62" r="9" stroke="currentColor" strokeWidth="2.5" fill="white" />
+            <circle cx="90" cy="62" r="9" stroke="currentColor" strokeWidth="2.5" fill="white" />
+            <line x1="22" y1="32" x2="54" y2="32" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+            <line x1="22" y1="42" x2="46" y2="42" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
           </svg>
         </div>
-        {/* Form 16 - inner left bottom */}
+        {/* Form 16 - inner left bottom (Accounting) */}
         <div className="absolute left-[22%] bottom-[4%] hidden lg:block animate-float-2 opacity-[0.08]" style={{animationDelay:'2.5s'}}>
           <svg viewBox="0 0 100 100" className="w-12 h-12 text-slate-700 fill-none">
             <rect x="18" y="10" width="64" height="80" rx="4" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -213,20 +272,17 @@ export default function Contact() {
             <path d="M28,82 L33,87 L44,76" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
-        {/* Stacked rupee coins - inner right bottom */}
+        {/* Customs Cleared Stamp - inner right bottom (Procurement) */}
         <div className="absolute right-[22%] bottom-[4%] hidden lg:block animate-float-3 opacity-[0.08]" style={{animationDelay:'0.9s'}}>
-          <svg viewBox="0 0 100 100" className="w-12 h-12 text-slate-700 fill-none">
-            <ellipse cx="50" cy="76" rx="28" ry="9" stroke="currentColor" strokeWidth="2" fill="white" />
-            <ellipse cx="50" cy="64" rx="28" ry="9" stroke="currentColor" strokeWidth="2" fill="white" />
-            <ellipse cx="50" cy="52" rx="28" ry="9" stroke="currentColor" strokeWidth="2" fill="white" />
-            <ellipse cx="50" cy="40" rx="28" ry="9" stroke="currentColor" strokeWidth="2" fill="white" />
-            <line x1="22" y1="40" x2="22" y2="76" stroke="currentColor" strokeWidth="2" />
-            <line x1="78" y1="40" x2="78" y2="76" stroke="currentColor" strokeWidth="2" />
-            <text x="42" y="44" fontFamily="sans-serif" fontWeight="900" fontSize="11" fill="currentColor">₹</text>
+          <svg viewBox="0 0 100 100" className="w-13 h-13 text-slate-700 fill-none">
+            <circle cx="50" cy="50" r="34" stroke="currentColor" strokeWidth="2.2" strokeDasharray="5 3" fill="white" />
+            <circle cx="50" cy="50" r="24" stroke="currentColor" strokeWidth="1.5" />
+            <rect x="18" y="40" width="64" height="20" rx="3" stroke="currentColor" strokeWidth="2" fill="white" transform="rotate(-8 50 50)" />
+            <text x="50" y="53" fontFamily="sans-serif" fontWeight="900" fontSize="9.5" fill="currentColor" textAnchor="middle" transform="rotate(-8 50 50)">CLEARED</text>
           </svg>
         </div>
         {/* Safe/vault - edge right */}
-        <div className="absolute right-[3%] bottom-[5%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title="Your Data is Safe">
+        <div className="absolute right-[3%] bottom-[5%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.safe}>
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <rect x="14" y="12" width="72" height="72" rx="5" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <circle cx="50" cy="50" r="18" stroke="currentColor" strokeWidth="2" />
@@ -394,17 +450,19 @@ export default function Contact() {
                     : 'bg-slate-300 text-slate-500 hover:bg-slate-300 shadow-none cursor-not-allowed'
                 }`}
               >
-                {formStatus === 'sending' ? 'Sending...' : t.contact.send}
+                {formStatus === 'sending' ? ((t.contact as any).sending || 'Sending...') : t.contact.send}
               </button>
               {formStatus === 'success' && (
-                <p className="text-emerald-600 text-center font-semibold text-sm bg-emerald-50 py-3 px-4 rounded-xl border border-emerald-100 animate-fade-in">Form submitted successfully! We will get back to you soon.</p>
+                <p className="text-emerald-600 text-center font-semibold text-sm bg-emerald-50 py-3 px-4 rounded-xl border border-emerald-100 animate-fade-in">
+                  {(t.contact as any).successMessage || 'Form submitted successfully! We will get back to you soon.'}
+                </p>
               )}
               {formStatus === 'error' && (
                 <div className="text-rose-600 text-center text-xs bg-rose-50 py-4 px-5 rounded-xl border border-rose-100 space-y-2 animate-fade-in">
-                  <p className="font-bold uppercase tracking-wider">Submission Failed</p>
+                  <p className="font-bold uppercase tracking-wider">{(t.contact as any).errorTitle || 'Submission Failed'}</p>
                   <p className="opacity-90 leading-relaxed font-medium break-all">{errorDetail}</p>
                   <p className="text-[10px] text-slate-500 font-normal mt-2 leading-relaxed">
-                    Please try again after sometime.
+                    {(t.contact as any).errorHint || 'Please try again after sometime.'}
                   </p>
                 </div>
               )}

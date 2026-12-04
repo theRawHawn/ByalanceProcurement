@@ -188,7 +188,7 @@ export default function Services() {
                           {item.features && (
                             <div className="bg-slate-50 border border-slate-200/70 rounded-xl p-3.5 space-y-2">
                               <span className="text-[11px] font-bold text-indigo-700 uppercase tracking-wider flex items-center gap-1.5">
-                                <CheckCircle2 className="w-3.5 h-3.5 text-indigo-600" /> Key Deliverables & Scope
+                                <CheckCircle2 className="w-3.5 h-3.5 text-indigo-600" /> {(t.services as any).keyDeliverables || 'Key Deliverables & Scope'}
                               </span>
                               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                                 {item.features.map((feat: string, fIdx: number) => (
@@ -207,7 +207,7 @@ export default function Services() {
                               to={link}
                               className={`w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-bold text-xs uppercase tracking-wider transition-all ${style.btnPrimary}`}
                             >
-                              Service Details <ArrowRight className="w-3.5 h-3.5" />
+                              {(t.services as any).serviceDetails || 'Service Details'} <ArrowRight className="w-3.5 h-3.5" />
                             </Link>
                           </div>
                         </div>
@@ -299,7 +299,7 @@ export default function Services() {
                       to={serviceLinks[activeTab]}
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 hover:text-indigo-800 transition-colors"
                     >
-                      Full Details <ExternalLink className="w-3.5 h-3.5" />
+                      {(t.services as any).fullDetails || 'Full Details'} <ExternalLink className="w-3.5 h-3.5" />
                     </Link>
                   </div>
 
@@ -317,7 +317,7 @@ export default function Services() {
                   {activeService.features && (
                     <div className="bg-slate-50/80 border border-slate-200/80 rounded-2xl p-5 md:p-6 space-y-3">
                       <h4 className="text-xs font-bold text-indigo-700 uppercase tracking-wider mb-2 flex items-center gap-1.5">
-                        <CheckCircle2 className="w-4 h-4 text-indigo-600" /> Deliverables & Scope
+                        <CheckCircle2 className="w-4 h-4 text-indigo-600" /> {(t.services as any).deliverablesScope || 'Deliverables & Scope'}
                       </h4>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         {activeService.features.map((feat: string, fIdx: number) => (
@@ -336,7 +336,7 @@ export default function Services() {
                       to={serviceLinks[activeTab]}
                       className={`inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-bold text-xs uppercase tracking-wider transition-all shadow-md ${activeStyle.btnPrimary}`}
                     >
-                      Service Details <ArrowRight className="w-4 h-4" />
+                      {(t.services as any).serviceDetails || 'Service Details'} <ArrowRight className="w-4 h-4" />
                     </Link>
                   </div>
                 </motion.div>

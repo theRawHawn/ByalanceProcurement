@@ -207,26 +207,35 @@ export const ServiceBackgroundDoodle: React.FC<ServiceBackgroundDoodleProps> = (
     case 'procurement':
       return (
         <div className="absolute inset-0 pointer-events-none overflow-hidden select-none z-0">
-          {/* Cargo Ship, Plane & Package Box vectors */}
-          <div className="absolute right-4 top-10 w-96 h-96 opacity-[0.03] md:opacity-[0.05] transform translate-x-12 -translate-y-8">
-            <svg viewBox="0 0 200 200" fill="none" stroke="currentColor" strokeWidth="1" className="text-blue-900 w-full h-full">
-              {/* Shipping Container / Package */}
-              <rect x="40" y="50" width="120" height="90" rx="8" strokeWidth="2" />
-              <line x1="100" y1="50" x2="100" y2="140" strokeWidth="1.5" />
-              <path d="M 40 80 L 160 80" strokeWidth="1.5" />
-              <path d="M 60 50 L 100 20 L 140 50" strokeWidth="1.5" />
-              <path d="M 100 20 L 100 50" strokeWidth="1.5" />
-              {/* Airplane flight path */}
-              <path d="M 20 170 Q 100 120 180 30" strokeDasharray="4 4" strokeWidth="1.5" />
-              <polygon points="180,30 170,32 175,42" fill="currentColor" />
+          {/* Hand-drawn Air Freight Plane, Import Crate & Hardware Chip */}
+          <div className="absolute right-4 top-8 w-96 h-96 opacity-[0.04] md:opacity-[0.06] transform translate-x-10 -translate-y-6">
+            <svg viewBox="0 0 220 220" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-amber-900 w-full h-full">
+              {/* Isometric Sealed Cargo Box */}
+              <path d="M55,85 L110,60 L165,85 L165,150 L110,175 L55,150 Z" strokeWidth="2.5" />
+              <path d="M55,85 L110,110 L165,85" strokeWidth="2" />
+              <line x1="110" y1="110" x2="110" y2="175" strokeWidth="2" />
+              <path d="M82,72 L138,98" strokeDasharray="4 3" strokeWidth="2" />
+              {/* Airplane flight arc */}
+              <path d="M20,185 Q110,120 190,32" strokeDasharray="5 4" strokeWidth="2" />
+              <path d="M196,24 L172,34 L160,26 L154,30 L165,42 L154,52 L162,56 L172,46 L184,56 L188,50 L180,38 Z" fill="currentColor" opacity="0.5" />
             </svg>
           </div>
-          <div className="absolute left-6 bottom-10 w-80 h-80 opacity-[0.03] md:opacity-[0.04] transform -translate-x-16 translate-y-12">
-            <svg viewBox="0 0 200 200" fill="none" stroke="currentColor" strokeWidth="1" className="text-blue-900 w-full h-full">
-              {/* Customs Stamp & Globe */}
-              <circle cx="100" cy="100" r="60" strokeWidth="2" strokeDasharray="6 3" />
-              <rect x="70" y="85" width="60" height="30" rx="4" fill="#FFFFFF" stroke="currentColor" strokeWidth="2" />
-              <text x="100" y="104" fontSize="10" fill="currentColor" textAnchor="middle" fontWeight="black">CLEARED</text>
+          <div className="absolute left-4 bottom-8 w-80 h-80 opacity-[0.03] md:opacity-[0.05] transform -translate-x-12 translate-y-10">
+            <svg viewBox="0 0 220 220" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-amber-900 w-full h-full">
+              {/* Customs Stamp & Cargo Ship */}
+              <circle cx="95" cy="95" r="52" strokeWidth="2.2" strokeDasharray="6 3" />
+              <circle cx="95" cy="95" r="40" strokeWidth="1.2" />
+              <rect x="45" y="79" width="100" height="32" rx="4" fill="#FFFFFF" stroke="currentColor" strokeWidth="2" transform="rotate(-6 95 95)" />
+              <text x="95" y="99" fontSize="11" fill="currentColor" textAnchor="middle" fontWeight="900" transform="rotate(-6 95 95)">CLEARED</text>
+              {/* Small IC Chip sketch */}
+              <rect x="145" y="140" width="44" height="44" rx="4" strokeWidth="2" />
+              <rect x="155" y="150" width="24" height="24" rx="2" strokeWidth="1.4" />
+              <line x1="157" y1="130" x2="157" y2="140" />
+              <line x1="167" y1="130" x2="167" y2="140" />
+              <line x1="177" y1="130" x2="177" y2="140" />
+              <line x1="157" y1="184" x2="157" y2="194" />
+              <line x1="167" y1="184" x2="167" y2="194" />
+              <line x1="177" y1="184" x2="177" y2="194" />
             </svg>
           </div>
         </div>

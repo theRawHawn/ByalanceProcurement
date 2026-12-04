@@ -32,6 +32,8 @@ interface TeardownI18n {
   savingsUnit: string;
   savingsPct: string;
   savingsTotal: string;
+  savingsSavePrefix: string;
+  savingsBatchSuffix: string;
   quoteButton: string;
   disclaimer: string;
 }
@@ -61,6 +63,8 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     savingsUnit: "₹88/unit",
     savingsPct: "8%",
     savingsTotal: "₹44,000 saved",
+    savingsSavePrefix: "You save",
+    savingsBatchSuffix: "on this batch.",
     quoteButton: "Get Landed Cost Quote",
     disclaimer: "Illustrative comparison for Indian businesses. Customs duty shown as Basic Customs Duty (BCD 7.5%) + Social Welfare Surcharge (SWS) + IGST 18%, computed per Indian Customs & CBIC rules. Exact landed cost depends on your 8-digit HSN code and origin."
   },
@@ -88,6 +92,8 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     savingsUnit: "₹88/यूनिट",
     savingsPct: "8%",
     savingsTotal: "₹44,000 की बचत",
+    savingsSavePrefix: "आपकी बचत",
+    savingsBatchSuffix: "इस बैच पर।",
     quoteButton: "लैंडेड कॉस्ट कोटेशन प्राप्त करें",
     disclaimer: "भारतीय व्यवसायों के लिए उदाहरणात्मक तुलना। सीमा शुल्क की गणना भारतीय सीमा शुल्क एवं CBIC नियमों के अनुसार BCD (7.5%) + SWS + IGST (18%) के आधार पर की गई है। सटीक लागत 8-अंकीय HSN कोड पर निर्भर करती है।"
   },
@@ -115,6 +121,8 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     savingsUnit: "₹88/ಯೂನಿಟ್",
     savingsPct: "8%",
     savingsTotal: "₹44,000 ಉಳಿತಾಯ",
+    savingsSavePrefix: "ನಿಮ್ಮ ಉಳಿತಾಯ",
+    savingsBatchSuffix: "ಈ ಬ್ಯಾಚ್‌ನಲ್ಲಿ.",
     quoteButton: "ಲ್ಯಾಂಡೆಡ್ ವೆಚ್ಚದ ಕೋಟ್ ಪಡೆಯಿರಿ",
     disclaimer: "ಭಾರತೀಯ ವ್ಯವಹಾರಗಳಿಗಾಗಿ ವಿವರಣಾತ್ಮಕ ಹೋಲಿಕೆ. ಕಸ್ಟಮ್ಸ್ ಸುಂಕವನ್ನು BCD (7.5%) + SWS + IGST (18%) ಅಡಿಯಲ್ಲಿ CBIC ನಿಯಮಗಳಂತೆ ಲೆಕ್ಕಹಾಕಲಾಗಿದೆ. ನಿಖರವಾದ ವೆಚ್ಚವು 8-ಅಂಕಿಯ HSN ಕೋಡ್ ಅನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ."
   },
@@ -142,6 +150,8 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     savingsUnit: "₹88/యూనిట్",
     savingsPct: "8%",
     savingsTotal: "₹44,000 ఆదా",
+    savingsSavePrefix: "మీ ఆదా",
+    savingsBatchSuffix: "ఈ బ్యాచ్‌పై.",
     quoteButton: "ల్యాండెడ్ కాస్ట్ కొటేషన్ పొందండి",
     disclaimer: "భారతీయ వ్యాపారాల కోసం ఉదాహరణ పోలిక. కస్టమ్స్ డ్యూటీ BCD (7.5%) + SWS + IGST (18%) తో CBIC నిబంధనల ప్రకారం లెక్కించబడింది. ఖచ్చితమైన ఖర్చు 8-అంకెల HSN కోడ్‌పై ఆధారపడి ఉంటుంది."
   },
@@ -169,6 +179,8 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     savingsUnit: "₹88/युनिट",
     savingsPct: "8%",
     savingsTotal: "₹44,000 ची बचत",
+    savingsSavePrefix: "तुमची बचत",
+    savingsBatchSuffix: "या बॅचवर.",
     quoteButton: "लँडेड कॉस्ट कोट मिळवा",
     disclaimer: "भारतीय व्यवसायांसाठी मार्गदर्शक तुलना. सीमाशुल्क भारतीय सीमाशुल्क आणि CBIC नियमांनुसार BCD (7.5%) + SWS + IGST (18%) नुसार मोजले आहे. अचूक खर्च 8-अंकी HSN कोडवर अवलंबून असतो."
   },
@@ -196,15 +208,15 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     savingsUnit: "₹88/யூனிட்",
     savingsPct: "8%",
     savingsTotal: "₹44,000 சேமிப்பு",
+    savingsSavePrefix: "உங்கள் சேமிப்பு",
+    savingsBatchSuffix: "இந்த ஆர்டரில்.",
     quoteButton: "இறக்குமதி விலை விவரம் பெறவும்",
     disclaimer: "இந்திய வணிகங்களுக்கான மாதிரி ஒப்பீடு. சுங்க வரி BCD (7.5%) + SWS + IGST (18%) ஆகியவற்றுடன் இந்திய சுங்க விதிமுறைகளின்படி கணக்கிடப்பட்டுள்ளது. சரியான செலவு 8-இலக்க HSN குறியீட்டைப் பொறுத்தது."
   }
 };
 
 const traderLanded = "₹1,162";
-const traderTotal = `₹${(1162 * UNITS).toLocaleString("en-IN")}`;
 const byalanceLanded = "₹1,074";
-const byalanceTotal = `₹${(1074 * UNITS).toLocaleString("en-IN")}`;
 const perUnitSaving = 1162 - 1074;
 const totalSaving = `₹${(perUnitSaving * UNITS).toLocaleString("en-IN")}`;
 
@@ -255,7 +267,7 @@ export default function LandedCostTeardown() {
               <span className="text-2xl font-display font-black text-slate-900">{traderLanded}</span>
             </div>
             <p className="text-xs text-slate-400 mt-3">
-              {UNITS} units · {traderTotal} total. {t.traderSummary}
+              {t.traderSummary}
             </p>
           </div>
 
@@ -286,7 +298,7 @@ export default function LandedCostTeardown() {
               <span className="text-2xl font-display font-black text-amber-400">{byalanceLanded}</span>
             </div>
             <p className="text-xs text-slate-400 mt-3 relative z-10">
-              {UNITS} units · {byalanceTotal} total. {t.byalanceSummary}
+              {t.byalanceSummary}
             </p>
           </div>
         </div>
@@ -298,7 +310,7 @@ export default function LandedCostTeardown() {
               <TrendingDown className="w-5 h-5" strokeWidth={2.5} />
             </div>
             <p className="text-sm sm:text-base font-semibold text-emerald-900">
-              You save <span className="font-black">{t.savingsUnit} ({t.savingsPct})</span>: <span className="font-black">{totalSaving} ({t.savingsTotal})</span> on this batch.
+              {t.savingsSavePrefix} <span className="font-black">{t.savingsUnit} ({t.savingsPct})</span>: <span className="font-black">{totalSaving} ({t.savingsTotal})</span> {t.savingsBatchSuffix}
             </p>
           </div>
           <a

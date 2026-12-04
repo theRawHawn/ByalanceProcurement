@@ -5,6 +5,7 @@ import { useLanguage, Language } from '../context/LanguageContext';
 
 const processContent: Record<Language, {
   badge: string;
+  stepLabel: string;
   title: string;
   subtitle: string;
   steps: Array<{
@@ -14,6 +15,7 @@ const processContent: Record<Language, {
 }> = {
   en: {
     badge: 'Our Process',
+    stepLabel: 'Step',
     title: 'How We Work',
     subtitle: 'A streamlined workflow built for Global Procurement, Import Compliance, and ongoing Accounting, Tax, Payroll & EOR operations.',
     steps: [
@@ -37,6 +39,7 @@ const processContent: Record<Language, {
   },
   hi: {
     badge: 'हमारी प्रक्रिया',
+    stepLabel: 'चरण',
     title: 'हम कैसे काम करते हैं',
     subtitle: 'ग्लोबल प्रोक्योरमेंट, इम्पोर्ट अनुपालन और नियमित अकाउंटिंग, टैक्स, पेरोल व EOR संचालन के लिए एक सुव्यवस्थित कार्यप्रणाली।',
     steps: [
@@ -60,6 +63,7 @@ const processContent: Record<Language, {
   },
   kn: {
     badge: 'ನಮ್ಮ ಪ್ರಕ್ರಿಯೆ',
+    stepLabel: 'ಹಂತ',
     title: 'ನಮ್ಮ ಕೆಲಸದ ವಿಧಾನ',
     subtitle: 'ಜಾಗತಿಕ ಖರೀದಿ (Procurement), ಆಮದು ಅನುಸರಣೆ ಮತ್ತು ನಿಯಮಿತ ಅಕೌಂಟಿಂಗ್, ತೆರಿಗೆ, ಪೇರೋಲ್ ಹಾಗೂ EOR ಸೇವೆಗಳಿಗಾಗಿ ಸುಗಮ ಕಾರ್ಯವಿಧಾನ.',
     steps: [
@@ -83,6 +87,7 @@ const processContent: Record<Language, {
   },
   te: {
     badge: 'మా ప్రక్రియ',
+    stepLabel: 'దశ',
     title: 'మేము ఎలా పని చేస్తాం',
     subtitle: 'గ్లోబల్ ప్రోక్యూర్మెంట్, దిగుమతి సమ్మతి మరియు రెగ్యులర్ అకౌంటింగ్, ట్యాక్స్, పేరోల్ & EOR సేవల కోసం సులభమైన ప్రక్రియ.',
     steps: [
@@ -106,6 +111,7 @@ const processContent: Record<Language, {
   },
   mr: {
     badge: 'आमची प्रक्रिया',
+    stepLabel: 'टप्पा',
     title: 'आम्ही कसे काम करतो',
     subtitle: 'ग्लोबल प्रोक्युअरमेंट, आयात अनुपालन आणि नियमित अकाउंटिंग, टॅक्स, पेरोल व EOR कामकाजासाठी एक सुलभ कार्यपद्धती.',
     steps: [
@@ -129,6 +135,7 @@ const processContent: Record<Language, {
   },
   ta: {
     badge: 'எங்கள் செயல்முறை',
+    stepLabel: 'படி',
     title: 'நாங்கள் செயல்படும் விதம்',
     subtitle: 'உலகளாவிய கொள்முதல், இறக்குமதி இணக்கம் மற்றும் வழக்கமான கணக்கியல், வரி, பேரோல் & EOR செயல்பாடுகளுக்கான எளிய செயல்முறை.',
     steps: [
@@ -231,7 +238,7 @@ export default function Process() {
               >
                 {/* Step indicator pill */}
                 <div className="absolute top-4 right-4 text-xs font-mono font-bold px-2.5 py-1 bg-slate-50 text-slate-400 border border-slate-100/60 rounded-full">
-                  Step 0{index + 1}
+                  {content.stepLabel} 0{index + 1}
                 </div>
 
                 {/* Animated and styled icon container */}

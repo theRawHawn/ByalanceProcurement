@@ -1,21 +1,232 @@
 import SEO from '../SEO';
 import React from 'react';
 import { Receipt, Check, ArrowRight, ShieldAlert, CheckCircle, ArrowLeft } from "lucide-react";
-import { useLanguage, translations } from "../../context/LanguageContext";
+import { useLanguage, translations, Language } from "../../context/LanguageContext";
 import FAQSchema from '../FAQSchema';
-import { tdsFAQs } from '../../data/faqData';
+import { getLocalizedFAQs, getLocalizedFAQTitle } from '../../data/faqData';
 import { motion } from 'motion/react';
 import { Link } from 'react-router-dom';
 import BreadcrumbSchema from '../BreadcrumbSchema';
 import { ServiceBackgroundDoodle } from '../ServiceBackgroundDoodle';
 
-function TdsIllustration() {
+const tdsSvgI18n: Record<Language, {
+  form24Q: string;
+  salariedDed: string;
+  form26Q: string;
+  vendorDed: string;
+  invPay: string;
+  cut2Pct: string;
+  netVendor: string;
+  panTitle: string;
+  deducteePan: string;
+  validBadge: string;
+  secMatch: string;
+  matchOk: string;
+  penalFlag: string;
+  noInvalid: string;
+  passBadge: string;
+  panFooter: string;
+  challanTitle: string;
+  sectionDues: string;
+  paidAmt: string;
+  cinLabel: string;
+  nsdlFooter: string;
+  tracesTitle: string;
+  qPdf: string;
+  q1Verified: string;
+  activeBadge: string;
+  form16aGen: string;
+  certsExported: string;
+  tracesFooter: string;
+}> = {
+  en: {
+    form24Q: "Form 24Q",
+    salariedDed: "Salaried Deductions",
+    form26Q: "Form 26Q",
+    vendorDed: "Non-Salaried Vendor",
+    invPay: "Invoice payment",
+    cut2Pct: "Cut @ 2%",
+    netVendor: "Net vendor pay",
+    panTitle: "PAN Validation & Deductee Status",
+    deducteePan: "Deductee PAN",
+    validBadge: "VALID ✓",
+    secMatch: "Bilateral Section match",
+    matchOk: "MATCH OK",
+    penalFlag: "Penal Flag check (Sec 206AA)",
+    noInvalid: "No Invalid profiles",
+    passBadge: "PASS ✓",
+    panFooter: "✓ Validated successfully. 0 accounts marked for penal rate.",
+    challanTitle: "Challan ITNS-281 Confirmation",
+    sectionDues: "Filing Section dues",
+    paidAmt: "Paid Amount",
+    cinLabel: "Challan Identification (CIN)",
+    nsdlFooter: "✓ Tax credit deposited to Central NSDL network.",
+    tracesTitle: "TRACES Portal Link",
+    qPdf: "Quarterly PDF Downloads",
+    q1Verified: "Q1 Returns Verified",
+    activeBadge: "Active ✓",
+    form16aGen: "Form 16A PDF Generation",
+    certsExported: "24 Certificates Exported",
+    tracesFooter: "✓ All TRACES certificates digitally signed & ready."
+  },
+  hi: {
+    form24Q: "फॉर्म 24Q",
+    salariedDed: "वेतन कटौती",
+    form26Q: "फॉर्म 26Q",
+    vendorDed: "गैर-वेतन विक्रेता",
+    invPay: "चालान भुगतान",
+    cut2Pct: "कटौती @ 2%",
+    netVendor: "शुद्ध भुगतान",
+    panTitle: "PAN सत्यापन और कटौतीकर्ता स्थिति",
+    deducteePan: "कटौतीकर्ता PAN",
+    validBadge: "मान्य ✓",
+    secMatch: "धारा मिलान",
+    matchOk: "मिलान सही",
+    penalFlag: "दंड जांच (धारा 206AA)",
+    noInvalid: "कोई अमान्य नहीं",
+    passBadge: "पास ✓",
+    panFooter: "✓ सफलतापूर्वक सत्यापित। 0 खातों पर दंड दर।",
+    challanTitle: "चालान ITNS-281 पुष्टिकरण",
+    sectionDues: "दाखिल धारा देयता",
+    paidAmt: "भुगतान की गई राशि",
+    cinLabel: "चालान पहचान संख्या (CIN)",
+    nsdlFooter: "✓ कर क्रेडिट केंद्रीय NSDL नेटवर्क में जमा।",
+    tracesTitle: "TRACES पोर्टल लिंक",
+    qPdf: "तिमाही PDF डाउनलोड",
+    q1Verified: "Q1 रिटर्न सत्यापित",
+    activeBadge: "सक्रिय ✓",
+    form16aGen: "फॉर्म 16A PDF जनरेशन",
+    certsExported: "24 प्रमाणपत्र निर्यात किए गए",
+    tracesFooter: "✓ सभी TRACES प्रमाणपत्र डिजिटल रूप से हस्ताक्षरित।"
+  },
+  kn: {
+    form24Q: "ಫಾರ್ಮ್ 24Q",
+    salariedDed: "ವೇತನ ಕಡಿತಗಳು",
+    form26Q: "ಫಾರ್ಮ್ 26Q",
+    vendorDed: "ವೇತನೇತರ ಪೂರೈಕೆದಾರ",
+    invPay: "ಇನ್‌ವಾಯ್ಸ್ ಪಾವತಿ",
+    cut2Pct: "ಕಡಿತ @ 2%",
+    netVendor: "ನಿವ್ವಳ ಪಾವತಿ",
+    panTitle: "PAN ದೃಢೀಕರಣ ಮತ್ತು ಸ್ಥಿತಿ",
+    deducteePan: "ಕಡಿತದಾರರ PAN",
+    validBadge: "ಮಾನ್ಯ ✓",
+    secMatch: "ಸೆಕ್ಷನ್ ಹೊಂದಾಣಿಕೆ",
+    matchOk: "ಸರಿ ಇದೆ",
+    penalFlag: "ದಂಡ ಪರಿಶೀಲನೆ (206AA)",
+    noInvalid: "ಯಾವುದೇ ದೋಷವಿಲ್ಲ",
+    passBadge: "ಪಾಸ್ ✓",
+    panFooter: "✓ ಯಶಸ್ವಿಯಾಗಿ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. 0 ದಂಡ ದರಗಳು.",
+    challanTitle: "ಚಲನ್ ITNS-281 ದೃಢೀಕರಣ",
+    sectionDues: "ಫೈಲಿಂಗ್ ಸೆಕ್ಷನ್ ಬಾಕಿ",
+    paidAmt: "ಪಾವತಿಸಿದ ಮೊತ್ತ",
+    cinLabel: "ಚಲನ್ ಗುರುತು (CIN)",
+    nsdlFooter: "✓ ತೆರಿಗೆ ಕ್ರೆಡಿಟ್ NSDL ನೆಟ್‌ವರ್ಕ್‌ಗೆ ಜಮೆಯಾಗಿದೆ.",
+    tracesTitle: "TRACES ಪೋರ್ಟಲ್ ಲಿಂಕ್",
+    qPdf: "ತ್ರೈಮಾಸಿಕ PDF ಡೌನ್‌ಲೋಡ್",
+    q1Verified: "Q1 ರಿಟರ್ನ್ ದೃಢೀಕೃತ",
+    activeBadge: "ಸಕ್ರಿಯ ✓",
+    form16aGen: "ಫಾರ್ಮ್ 16A PDF ರಚನೆ",
+    certsExported: "24 ಪ್ರಮಾಣಪತ್ರಗಳು ರಫ್ತಾಗಿವೆ",
+    tracesFooter: "✓ ಎಲ್ಲಾ TRACES ಪ್ರಮಾಣಪತ್ರಗಳು ಡಿಜಿಟಲ್ ಸಹಿ ಹೊಂದಿವೆ."
+  },
+  te: {
+    form24Q: "ఫారమ్ 24Q",
+    salariedDed: "జీతం కోతలు",
+    form26Q: "ఫారమ్ 26Q",
+    vendorDed: "వెండర్ చెల్లింపులు",
+    invPay: "ఇన్వాయిస్ చెల్లింపు",
+    cut2Pct: "కోత @ 2%",
+    netVendor: "నికర చెల్లింపు",
+    panTitle: "PAN ధృవీకరణ & స్థితి",
+    deducteePan: "డిడక్టీ PAN",
+    validBadge: "చెల్లుబాటు ✓",
+    secMatch: "సెక్షన్ సరిపోలిక",
+    matchOk: "సరిపోయింది",
+    penalFlag: "పెనాల్టీ తనిఖీ (206AA)",
+    noInvalid: "తప్పులు లేవు",
+    passBadge: "పాస్ ✓",
+    panFooter: "✓ విజయవంతంగా ధృవీకరించబడింది. 0 పెనాల్టీ ఖాతాలు.",
+    challanTitle: "చలాన్ ITNS-281 నిర్ధారణ",
+    sectionDues: "ఫైలింగ్ సెక్షన్ బకాయిలు",
+    paidAmt: "చెల్లించిన మొత్తం",
+    cinLabel: "చలాన్ గుర్తింపు (CIN)",
+    nsdlFooter: "✓ పన్ను క్రెడిట్ NSDL నెట్‌వర్క్‌కు జమ అయింది.",
+    tracesTitle: "TRACES పోర్టల్ లింక్",
+    qPdf: "త్రైమాసిక PDF డౌన్‌లోడ్‌లు",
+    q1Verified: "Q1 రిటర్న్‌లు ధృవీకరించబడ్డాయి",
+    activeBadge: "యాక్టివ్ ✓",
+    form16aGen: "ఫారమ్ 16A PDF తయారీ",
+    certsExported: "24 సర్టిఫికేట్లు సిద్ధం",
+    tracesFooter: "✓ అన్ని TRACES సర్టిఫికేట్లు డిజిటల్ సంతకంతో సిద్ధంగా ఉన్నాయి."
+  },
+  mr: {
+    form24Q: "फॉर्म 24Q",
+    salariedDed: "पगार कपात",
+    form26Q: "फॉर्म 26Q",
+    vendorDed: "बिगर-पगारदार पुरवठादार",
+    invPay: "बिल पेमेंट",
+    cut2Pct: "कपात @ 2%",
+    netVendor: "निव्वळ पेमेंट",
+    panTitle: "PAN पडताळणी व स्थिती",
+    deducteePan: "कपातधारक PAN",
+    validBadge: "वैध ✓",
+    secMatch: "कलम जुळवणी",
+    matchOk: "जुळले",
+    penalFlag: "दंड तपासणी (206AA)",
+    noInvalid: "अवैध खाते नाही",
+    passBadge: "पास ✓",
+    panFooter: "✓ यशस्वीरित्या प्रमाणित. 0 दंड दर खाती.",
+    challanTitle: "चलन ITNS-281 पुष्टीकरण",
+    sectionDues: "कलम देयके",
+    paidAmt: "भरलेली रक्कम",
+    cinLabel: "चलन ओळख क्रमांक (CIN)",
+    nsdlFooter: "✓ कर जमा केंद्रीय NSDL नेटवर्कवर नोंदवली.",
+    tracesTitle: "TRACES पोर्टल लिंक",
+    qPdf: "तिमाही PDF डाउनलोड",
+    q1Verified: "Q1 रिटर्न्स प्रमाणित",
+    activeBadge: "सक्रिय ✓",
+    form16aGen: "फॉर्म 16A PDF निर्मिती",
+    certsExported: "24 प्रमाणपत्रे तयार",
+    tracesFooter: "✓ सर्व TRACES प्रमाणपत्रे डिजिटल स्वाक्षरीसह तयार."
+  },
+  ta: {
+    form24Q: "படிவம் 24Q",
+    salariedDed: "சம்பளப் பிடித்தம்",
+    form26Q: "படிவம் 26Q",
+    vendorDed: "விற்பனையாளர் பிடித்தம்",
+    invPay: "பில் தொகை",
+    cut2Pct: "பிடித்தம் @ 2%",
+    netVendor: "நிகர தொகை",
+    panTitle: "PAN சரிபார்ப்பு மற்றும் நிலை",
+    deducteePan: "பெறுநர் PAN",
+    validBadge: "செல்லும் ✓",
+    secMatch: "பிரிவு பொருத்தம்",
+    matchOk: "பொருந்தியது",
+    penalFlag: "அபராத சோதனை (206AA)",
+    noInvalid: "தவறான கணக்கு இல்லை",
+    passBadge: "தேர்ச்சி ✓",
+    panFooter: "✓ வெற்றிகரமாக சரிபார்க்கப்பட்டது. 0 அபராத கணக்குகள்.",
+    challanTitle: "சலான் ITNS-281 உறுதிப்படுத்தல்",
+    sectionDues: "தாக்கல் பிரிவு நிலுவை",
+    paidAmt: "செலுத்திய தொகை",
+    cinLabel: "சலான் எண் (CIN)",
+    nsdlFooter: "✓ வரி வரவு மத்திய NSDL வலையமைப்பில் செலுத்தப்பட்டது.",
+    tracesTitle: "TRACES இணையதள இணைப்பு",
+    qPdf: "காலாண்டு PDF பதிவிறக்கம்",
+    q1Verified: "Q1 ரிட்டர்ன்கள் சரிபார்க்கப்பட்டன",
+    activeBadge: "செயலில் ✓",
+    form16aGen: "படிவம் 16A PDF உருவாக்கம்",
+    certsExported: "24 சான்றிதழ்கள் தயார்",
+    tracesFooter: "✓ அனைத்து TRACES சான்றிதழ்களும் டிஜிட்டல் கையொப்பத்துடன் தயார்."
+  }
+};
+
+function TdsIllustration({ lang }: { lang: Language }) {
   const [activeSlide, setActiveSlide] = React.useState(0);
+  const svgText = tdsSvgI18n[lang] || tdsSvgI18n.en;
 
   const slides = [
     {
-      title: "Deductions Framework",
-      subtitle: "Accurate computation separating payments based on category sections (24Q/26Q/27Q).",
       svg: (
         <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="PAN rate engine matching">
           <rect width="440" height="220" rx="16" fill="#FFF1F2" />
@@ -23,38 +234,36 @@ function TdsIllustration() {
           <g transform="translate(15, 20)">
             <rect width="410" height="180" rx="12" fill="#FFFFFF" stroke="#FFE4E6" strokeWidth="1" />
             
-            {/* Return Type Badges */}
             <g transform="translate(25, 20)">
               <rect width="165" height="54" rx="8" fill="#FFFBFB" stroke="#FFE4E6" strokeWidth="1" />
-              <text x="20" y="24" fontSize="11" fontWeight="bold" fill="#B91C1C">Form 24Q</text>
-              <text x="20" y="38" fontSize="8" fill="#4B5563">Salaried Deductions</text>
-              <rect x="110" y="16" width="40" height="15" rx="4" fill="#FEE2E2" />
-              <text x="130" y="26" fontSize="7.5" fontWeight="bold" fill="#991B1B" textAnchor="middle">Sec 192</text>
+              <text x="15" y="24" fontSize="10" fontWeight="bold" fill="#B91C1C">{svgText.form24Q}</text>
+              <text x="15" y="38" fontSize="7.5" fill="#4B5563">{svgText.salariedDed}</text>
+              <rect x="115" y="16" width="40" height="15" rx="4" fill="#FEE2E2" />
+              <text x="135" y="26" fontSize="7.5" fontWeight="bold" fill="#991B1B" textAnchor="middle">Sec 192</text>
             </g>
 
             <g transform="translate(220, 20)">
               <rect width="165" height="54" rx="8" fill="#FFFBFB" stroke="#FFE4E6" strokeWidth="1" />
-              <text x="20" y="24" fontSize="11" fontWeight="bold" fill="#0F172A">Form 26Q</text>
-              <text x="20" y="38" fontSize="8" fill="#4B5563">Non-Salaried Vendor</text>
-              <rect x="110" y="16" width="40" height="15" rx="4" fill="#F3F4F6" />
-              <text x="130" y="26" fontSize="7.5" fontWeight="bold" fill="#374151" textAnchor="middle">Sec 194C</text>
+              <text x="15" y="24" fontSize="10" fontWeight="bold" fill="#0F172A">{svgText.form26Q}</text>
+              <text x="15" y="38" fontSize="7.5" fill="#4B5563">{svgText.vendorDed}</text>
+              <rect x="112" y="16" width="44" height="15" rx="4" fill="#F3F4F6" />
+              <text x="134" y="26" fontSize="7.5" fontWeight="bold" fill="#374151" textAnchor="middle">Sec 194C</text>
             </g>
 
-            {/* Central matching block */}
             <g transform="translate(15, 95)">
               <rect width="380" height="60" rx="10" fill="#FFF1F2" stroke="#FDA4AF" strokeWidth="1" />
               
               <circle cx="30" cy="30" r="14" fill="#2563EB" />
               <text x="30" y="34.5" fontSize="12" fontWeight="bold" fill="#FFFFFF" textAnchor="middle">₹</text>
-              <text x="55" y="28" fontSize="8" fontWeight="bold" fill="#1E293B">Invoice payment</text>
+              <text x="55" y="28" fontSize="8" fontWeight="bold" fill="#1E293B">{svgText.invPay}</text>
               <text x="55" y="40" fontSize="7.5" fill="#4B5563">₹1,00,000</text>
 
               <line x1="145" y1="30" x2="235" y2="30" stroke="#E11D48" strokeWidth="2" strokeDasharray="3 3" />
-              <text x="190" y="24" fontSize="8" fontWeight="bold" fill="#E11D48" textAnchor="middle">Cut @ 2%</text>
+              <text x="190" y="24" fontSize="8" fontWeight="bold" fill="#E11D48" textAnchor="middle">{svgText.cut2Pct}</text>
 
               <circle cx="350" cy="30" r="14" fill="#10B981" />
               <text x="350" y="34.5" fontSize="12" fontWeight="bold" fill="#FFFFFF" textAnchor="middle">₹</text>
-              <text x="325" y="28" fontSize="8" fontWeight="bold" fill="#1E293B" textAnchor="end">Net vendor pay</text>
+              <text x="325" y="28" fontSize="8" fontWeight="bold" fill="#1E293B" textAnchor="end">{svgText.netVendor}</text>
               <text x="325" y="40" fontSize="7.5" fill="#4B5563" textAnchor="end">₹98,000</text>
             </g>
           </g>
@@ -62,8 +271,6 @@ function TdsIllustration() {
       )
     },
     {
-      title: "PAN Match Verification",
-      subtitle: "Live checking validation ensuring 20% penal rates are avoided with valid PAN profiles.",
       svg: (
         <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="PAN Validation ledger">
           <rect width="440" height="220" rx="16" fill="#F8FAFC" />
@@ -71,33 +278,31 @@ function TdsIllustration() {
           <g transform="translate(45, 30)">
             <rect width="350" height="155" rx="12" fill="#FFFFFF" stroke="#E2E8F0" strokeWidth="1" />
             <rect width="350" height="32" rx="12" fill="#0F172A" />
-            <text x="15" y="20" fontSize="10.5" fontWeight="bold" fill="#FFFFFF">PAN Validation & Deductee Status</text>
+            <text x="15" y="20" fontSize="9.5" fontWeight="bold" fill="#FFFFFF">{svgText.panTitle}</text>
             
-            <g transform="translate(15, 48)" fontSize="8.5" fill="#334155">
-              <text x="0" y="15">Deductee PAN</text>
-              <text x="200" y="15" fontWeight="mono" fill="#0F172A">*****1828K</text>
-              <text x="320" y="15" fontWeight="bold" fill="#10B981" textAnchor="end">VALID ✓</text>
+            <g transform="translate(15, 48)" fontSize="8" fill="#334155">
+              <text x="0" y="15">{svgText.deducteePan}</text>
+              <text x="190" y="15" fontWeight="mono" fill="#0F172A">*****1828K</text>
+              <text x="320" y="15" fontWeight="bold" fill="#10B981" textAnchor="end">{svgText.validBadge}</text>
               <line x1="0" y1="21" x2="320" y2="21" stroke="#F1F5F9" />
 
-              <text x="0" y="35">Bilateral Section match</text>
-              <text x="200" y="35" fill="#0F172A">Section 194J (10%)</text>
-              <text x="320" y="35" fontWeight="bold" fill="#10B981" textAnchor="end">MATCH OK</text>
+              <text x="0" y="35">{svgText.secMatch}</text>
+              <text x="190" y="35" fill="#0F172A">Section 194J (10%)</text>
+              <text x="320" y="35" fontWeight="bold" fill="#10B981" textAnchor="end">{svgText.matchOk}</text>
               <line x1="0" y1="41" x2="320" y2="41" stroke="#F1F5F9" />
 
-              <text x="0" y="55">Penal Flag check (Sec 206AA)</text>
-              <text x="200" y="55" fill="#64748B">No Invalid profiles</text>
-              <text x="320" y="55" fontWeight="bold" fill="#10B981" textAnchor="end">PASS ✓</text>
+              <text x="0" y="55">{svgText.penalFlag}</text>
+              <text x="190" y="55" fill="#64748B">{svgText.noInvalid}</text>
+              <text x="320" y="55" fontWeight="bold" fill="#10B981" textAnchor="end">{svgText.passBadge}</text>
               
               <rect y="72" width="320" height="24" rx="4" fill="#ECFDF5" />
-              <text x="160" y="87" fontSize="8" fontWeight="bold" fill="#047857" textAnchor="middle">✓ Validated successfully. 0 accounts marked for penal rate.</text>
+              <text x="160" y="87" fontSize="7.2" fontWeight="bold" fill="#047857" textAnchor="middle">{svgText.panFooter}</text>
             </g>
           </g>
         </svg>
       )
     },
     {
-      title: "Challan ITNS 281 Receipt",
-      subtitle: "Official tax payment receipt loaded with secure CIN and bank references successfully verified.",
       svg: (
         <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="TDS Challan Receipt">
           <rect width="440" height="220" rx="16" fill="#FFF1F2" />
@@ -105,52 +310,50 @@ function TdsIllustration() {
           <g transform="translate(60, 25)">
             <rect width="320" height="170" rx="14" fill="#FFFFFF" stroke="#F43F5E" strokeWidth="1" />
             <path d="M 0 14 Q 0 0 14 0 L 306 0 Q 320 0 320 14 L 320 38 L 0 38 Z" fill="#E11D48" />
-            <text x="20" y="24" fontSize="10.5" fontWeight="bold" fill="#FFFFFF">Challan ITNS-281 Confirmation</text>
+            <text x="20" y="24" fontSize="9.5" fontWeight="bold" fill="#FFFFFF">{svgText.challanTitle}</text>
             
-            <g transform="translate(20, 55)" fontSize="8.5" fill="#334155">
-              <text x="0" y="15">Filing Section dues</text>
+            <g transform="translate(20, 55)" fontSize="8" fill="#334155">
+              <text x="0" y="15">{svgText.sectionDues}</text>
               <text x="280" y="15" fontWeight="bold" textAnchor="end">Section 194C / 194J</text>
               <line x1="0" y1="22" x2="280" y2="22" stroke="#F1F5F9" />
 
-              <text x="0" y="38">Paid Amount</text>
+              <text x="0" y="38">{svgText.paidAmt}</text>
               <text x="280" y="38" fontWeight="black" fill="#111827" textAnchor="end">₹18,440</text>
               <line x1="0" y1="45" x2="280" y2="45" stroke="#F1F5F9" />
 
-              <text x="0" y="61">Challan Identification (CIN)</text>
+              <text x="0" y="61">{svgText.cinLabel}</text>
               <text x="280" y="61" fontWeight="mono" fill="#B91C1C" textAnchor="end">0281482200626084K</text>
               <line x1="0" y1="68" x2="280" y2="68" stroke="#F1F5F9" />
 
               <rect y="76" width="280" height="24" rx="4" fill="#ECFDF5" />
-              <text x="140" y="91" fontSize="8" fontWeight="bold" fill="#047857" textAnchor="middle">✓ Tax credit deposited to Central NSDL network.</text>
+              <text x="140" y="91" fontSize="7.2" fontWeight="bold" fill="#047857" textAnchor="middle">{svgText.nsdlFooter}</text>
             </g>
           </g>
         </svg>
       )
     },
     {
-      title: "Form 16A Digital Generation",
-      subtitle: "Official certificate files exported from secure TRACES portals ready for deductees.",
       svg: (
         <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="TRACES Certificate Extraction">
           <rect width="440" height="220" rx="16" fill="#FFF5F5" />
           
           <g transform="translate(80, 25)">
             <rect width="280" height="170" rx="12" fill="#FFFFFF" stroke="#FDA4AF" strokeWidth="1" />
-            <text x="20" y="24" fontSize="10" fontWeight="bold" fill="#111827">TRACES Portal Link</text>
+            <text x="20" y="24" fontSize="9.5" fontWeight="bold" fill="#111827">{svgText.tracesTitle}</text>
             
-            <g transform="translate(20, 42)" fontSize="8">
+            <g transform="translate(20, 42)" fontSize="7.5">
               <rect width="240" height="34" rx="6" fill="#F8FAFC" stroke="#E2E8F0" strokeWidth="1" />
-              <text x="10" y="16" fontWeight="bold" fill="#1E293B">Quarterly PDF Downloads</text>
-              <text x="10" y="26" fontSize="7" fill="#64748B">Q1 Returns Verified</text>
-              <text x="230" y="22" textAnchor="end" fontWeight="black" fill="#10B981">Active ✓</text>
+              <text x="10" y="16" fontWeight="bold" fill="#1E293B">{svgText.qPdf}</text>
+              <text x="10" y="26" fontSize="6.8" fill="#64748B">{svgText.q1Verified}</text>
+              <text x="230" y="22" textAnchor="end" fontWeight="black" fill="#10B981">{svgText.activeBadge}</text>
 
               <rect y="44" width="240" height="34" rx="6" fill="#F8FAFC" stroke="#E2E8F0" strokeWidth="1" />
-              <text x="10" y="60" fontWeight="bold" fill="#1E293B">Form 16A PDF Generation</text>
-              <text x="10" y="70" fontSize="7" fill="#64748B">24 Certificates Exported</text>
-              <text x="230" y="66" textAnchor="end" fontWeight="black" fill="#10B981">Active ✓</text>
+              <text x="10" y="60" fontWeight="bold" fill="#1E293B">{svgText.form16aGen}</text>
+              <text x="10" y="70" fontSize="6.8" fill="#64748B">{svgText.certsExported}</text>
+              <text x="230" y="66" textAnchor="end" fontWeight="black" fill="#10B981">{svgText.activeBadge}</text>
 
               <rect y="84" width="240" height="24" rx="4" fill="#FFF1F2" />
-              <text x="120" y="99" fontSize="7.5" fontWeight="bold" fill="#E11D48" textAnchor="middle">✓ All TRACES certificates digitally signed &amp; ready.</text>
+              <text x="120" y="99" fontSize="6.8" fontWeight="bold" fill="#E11D48" textAnchor="middle">{svgText.tracesFooter}</text>
             </g>
           </g>
         </svg>
@@ -185,16 +388,9 @@ const TDS = () => {
   const { t, language } = useLanguage();
   const data = t.serviceDetail?.tds || translations.en.serviceDetail.tds;
   const common = t.common || translations.en.common;
-  const services = t.services?.items || translations.en.services.items;
-
-  const backText = {
-    en: 'Back to Services',
-    hi: 'सेवाओं पर वापस जाएं',
-    kn: 'ಸೇವೆಗಳಿಗೆ ಹಿಂತಿರುಗಿ',
-    te: 'సేవలకు తిరిగి వెళ్ళండి',
-    mr: 'सेवांवर वापस जा',
-    ta: 'சேவைகளுக்குத் திரும்பு'
-  }[language as string] || 'Back to Services';
+  const backText = common.backToServices || 'Back to Services';
+  const faqs = getLocalizedFAQs('tds', language);
+  const faqTitle = getLocalizedFAQTitle('tds', language);
 
   return (
     <>
@@ -207,7 +403,7 @@ const TDS = () => {
       />
       <BreadcrumbSchema
         items={[
-          { name: "Home", url: "/" },
+          { name: t.nav?.home || "Home", url: "/" },
           { name: data.title || "TDS Return Filing", url: "/services/tds-services" }
         ]}
       />
@@ -238,7 +434,7 @@ const TDS = () => {
                 </div>
                 <p className="text-xl text-gray-600 max-w-3xl mt-4">{data.desc}</p>
               </div>
-              <div className="block md:block"><TdsIllustration /></div>
+              <div className="block md:block"><TdsIllustration lang={language as Language} /></div>
             </div>
           </div>
         </section>
@@ -294,10 +490,10 @@ const TDS = () => {
               <h3 className="text-lg font-bold text-gray-900 mb-3">{common.relatedServices}</h3>
               <ul className="space-y-2">
                 {[
-                  { label: services[0]?.title, to: "/services/accounting-bookkeeping" },
-                  { label: services[2]?.title, to: "/services/gst-services" },
-                  { label: services[1]?.title, to: "/services/itr-services" },
-                  { label: services[4]?.title, to: "/services/payroll-processing" },
+                  { label: t.serviceDetail?.accounting?.title || "Accounting & Bookkeeping", to: "/services/accounting-bookkeeping" },
+                  { label: t.serviceDetail?.gst?.title || "GST Services", to: "/services/gst-services" },
+                  { label: t.serviceDetail?.itr?.title || "Income Tax Return (ITR) Filing", to: "/services/itr-services" },
+                  { label: t.serviceDetail?.payroll?.title || "Payroll & Statutory Compliance", to: "/services/payroll-processing" },
                 ].map(({ label, to }) => (
                   <li key={to}>
                     <a href={to} className="text-blue-600 hover:text-blue-700 text-sm font-medium flex items-center gap-1">
@@ -310,7 +506,7 @@ const TDS = () => {
           </div>
         </div>
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
-          <FAQSchema faqs={tdsFAQs} title="TDS Services: Frequently Asked Questions" />
+          <FAQSchema faqs={faqs} title={faqTitle} />
         </div>
       </div>
     </>

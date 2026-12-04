@@ -5,6 +5,9 @@ import { useLanguage } from '../context/LanguageContext';
 
 // Import high-quality, compressed JPG slideshow assets
 import slideOverall from '../assets/images/about_overall.jpg';
+import slideProcurementSourcing from '../assets/images/about_procurement_sourcing_1796270753761.jpg';
+import slideProcurementCustoms from '../assets/images/about_procurement_customs_1796270754132.jpg';
+import slideProcurementDelivery from '../assets/images/about_procurement_delivery_1796270754974.jpg';
 import slideAccounting from '../assets/images/about_accounting.jpg';
 import slideGst from '../assets/images/about_gst.jpg';
 import slideTds from '../assets/images/about_tds.jpg';
@@ -12,15 +15,30 @@ import slidePayroll from '../assets/images/about_payroll.jpg';
 
 const aboutLocalTranslations = {
   en: {
-    subtitle: "Pioneering excellence in financial and compliance services to empower your business.",
+    subtitle: "Pioneering excellence in global procurement and compliance services to empower your business.",
+    prevSlide: "Previous Slide",
+    nextSlide: "Next Slide",
+    goToSlide: "Go to slide",
     slides: [
       {
-        alt: "Byalance Professional Compliance Team",
-        caption: "Our expert professional compliance team coordinating company audits and filings."
+        alt: "Byalance Operations & Compliance Team",
+        caption: "Our Bengaluru operations and compliance team coordinating global procurement and statutory filings."
+      },
+      {
+        alt: "Global Hardware Sourcing & Supplier Verification",
+        caption: "End-to-end global sourcing, supplier verification, and transparent INR landed quotes for Indian hardware teams."
+      },
+      {
+        alt: "Import Customs Clearance & HSN Documentation",
+        caption: "Seamless customs compliance, Bill of Entry filing, HSN classification, and ICEGATE clearance."
+      },
+      {
+        alt: "Doorstep Delivery with Valid GST Tax Invoice",
+        caption: "Insured doorstep delivery across India backed by compliant GST Tax Invoices for 100% ITC claims."
       },
       {
         alt: "Accounting & Bookkeeping Services",
-        caption: "End-to-end bookkeeping, balance sheet finalization, and expert financial modeling consultation."
+        caption: "End-to-end bookkeeping, balance sheet finalization, and financial modeling consultation."
       },
       {
         alt: "Goods & Services Tax (GST) Compliance",
@@ -31,7 +49,7 @@ const aboutLocalTranslations = {
         caption: "Accurate TDS calculations, quarterly return filings (24Q/26Q), and advisory services."
       },
       {
-        alt: "Payroll & Component Compliances",
+        alt: "Payroll & Statutory Compliances",
         caption: "Complete payroll processing including PF, ESI, and Professional Tax (PT) compliance."
       }
     ],
@@ -45,11 +63,26 @@ const aboutLocalTranslations = {
     }
   },
   hi: {
-    subtitle: "आपके व्यवसाय को सशक्त बनाने के लिए वित्तीय और अनुपालन सेवाओं में अग्रणी उत्कृष्टता।",
+    subtitle: "आपके व्यवसाय को सशक्त बनाने के लिए वैश्विक खरीद और अनुपालन सेवाओं में अग्रणी उत्कृष्टता।",
+    prevSlide: "पिछली स्लाइड",
+    nextSlide: "अगली स्लाइड",
+    goToSlide: "स्लाइड पर जाएं",
     slides: [
       {
-        alt: "Byalance व्यावसायिक अनुपालन टीम",
-        caption: "कंपनी ऑडिट और फाइलिंग के समन्वय में हमारी विशेषज्ञ अनुपालन टीम।"
+        alt: "Byalance संचालन एवं अनुपालन टीम",
+        caption: "ग्लोबल प्रोक्योरमेंट और वैधानिक फाइलिंग का समन्वय करती हमारी बेंगलुरु विशेषज्ञ टीम।"
+      },
+      {
+        alt: "वैश्विक हार्डवेयर सोर्सिंग और आपूर्तिकर्ता सत्यापन",
+        caption: "भारतीय हार्डवेयर टीमों के लिए एंड-टू-एंड ग्लोबल सोर्सिंग, सप्लायर जांच और पारदर्शी INR लैंडेड कोट्स।"
+      },
+      {
+        alt: "आयात कस्टम्स क्लीयरेंस और HSN दस्तावेज़",
+        caption: "सुगम कस्टम्स अनुपालन, बिल ऑफ एंट्री फाइलिंग, HSN वर्गीकरण और ICEGATE निकासी।"
+      },
+      {
+        alt: "वैध जीएसटी टैक्स इनवॉइस के साथ डोरस्टेप डिलीवरी",
+        caption: "100% ITC क्लेम के लिए वैध GST टैक्स इनवॉइस के साथ पूरे भारत में सुरक्षित डोरस्टेप डिलीवरी।"
       },
       {
         alt: "लेखा और बहीखाता सेवाएँ",
@@ -78,11 +111,26 @@ const aboutLocalTranslations = {
     }
   },
   kn: {
-    subtitle: "ನಿಮ್ಮ ವ್ಯವಹಾರವನ್ನು ಸಬಲೀಕರಣಗೊಳಿಸಲು ಹಣಕಾಸು ಮತ್ತು ಇಣುಕು ನಿಯಮಗಳ ಸೇವೆಗಳಲ್ಲಿ ಅತ್ಯುತ್ತಮ ಪ್ರಗತಿ.",
+    subtitle: "ನಿಮ್ಮ ವ್ಯವಹಾರವನ್ನು ಸಬಲೀಕರಣಗೊಳಿಸಲು ಜಾಗತಿಕ ಖರೀದಿ ಮತ್ತು ನಿಯಮಗಳ ಸೇವೆಗಳಲ್ಲಿ ಅತ್ಯುತ್ತಮ ಪ್ರಗತಿ.",
+    prevSlide: "ಹಿಂದಿನ ಸ್ಲೈಡ್",
+    nextSlide: "ಮುಂದಿನ ಸ್ಲೈಡ್",
+    goToSlide: "ಸ್ಲೈಡ್‌ಗೆ ಹೋಗಿ",
     slides: [
       {
-        alt: "Byalance ವೃತ್ತಿಪರ ನಿಯಂತ್ರಣ ತಂಡ",
-        caption: "ಕಂಪನಿಯ ಆಡಿಟ್‌ಗಳು ಮತ್ತು ಸಲ್ಲಿಕೆಗಳನ್ನು ಸಮನ್ವಯಗೊಳಿಸುವ ನಮ್ಮ ತಜ್ಞ ವೃತ್ತಿಪರ ತಂಡ."
+        alt: "Byalance ಕಾರ್ಯಾಚರಣೆ ಮತ್ತು ನಿಯಂತ್ರಣ ತಂಡ",
+        caption: "ಜಾಗತಿಕ ಖರೀದಿ ಮತ್ತು ಶಾಸನಬದ್ಧ ಸಲ್ಲಿಕೆಗಳನ್ನು ಸಮನ್ವಯಗೊಳಿಸುವ ನಮ್ಮ ಬೆಂಗಳೂರು ತಜ್ಞ ತಂಡ."
+      },
+      {
+        alt: "ಜಾಗತಿಕ ಹಾರ್ಡ್‌ವೇರ್ ಸೋರ್ಸಿಂಗ್ ಮತ್ತು ಪೂರೈಕೆದಾರರ ಪರಿಶೀಲನೆ",
+        caption: "ಭಾರತೀಯ ಹಾರ್ಡ್‌ವೇರ್ ತಂಡಗಳಿಗೆ ಎಂಡ್-ಟು-ಎಂಡ್ ಜಾಗತಿಕ ಸೋರ್ಸಿಂಗ್, ಪೂರೈಕೆದಾರರ ಪರಿಶೀಲನೆ ಮತ್ತು ಪಾರದರ್ಶಕ INR ಕೋಟ್‌ಗಳು."
+      },
+      {
+        alt: "ಆಮದು ಕಸ್ಟಮ್ಸ್ ಕ್ಲಿಯರೆನ್ಸ್ ಮತ್ತು HSN ದಾಖಲೆ",
+        caption: "ತಡೆರಹಿತ ಕಸ್ಟಮ್ಸ್ ಅನುಸರಣೆ, ಬಿಲ್ ಆಫ್ ಎಂಟ್ರಿ ಸಲ್ಲಿಕೆ, HSN ವರ್ಗೀಕರಣ ಮತ್ತು ICEGATE ಕ್ಲಿಯರೆನ್ಸ್."
+      },
+      {
+        alt: "ಮಾನ್ಯ GST ತೆರಿಗೆ ಇನ್‌ವಾಯ್ಸ್‌ನೊಂದಿಗೆ ಮನೆಬಾಗಿಲಿಗೆ ವಿತರಣೆ",
+        caption: "100% ITC ಕ್ಲೈಮ್‌ಗಾಗಿ ಮಾನ್ಯ GST ತೆರಿಗೆ ಇನ್‌ವಾಯ್ಸ್‌ನೊಂದಿಗೆ ಭಾರತದಾದ್ಯಂತ ಸುರಕ್ಷಿತ ವಿತರಣೆ."
       },
       {
         alt: "ಲೆಕ್ಕಪತ್ರ ನಿರ್ವಹಣೆ ಹಾಗೂ ಬುಕ್ಕೀಪಿಂಗ್ ಸೇವೆಗಳು",
@@ -111,11 +159,26 @@ const aboutLocalTranslations = {
     }
   },
   te: {
-    subtitle: "మీ వ్యాపారాన్ని బలోపేతం చేయడానికి ఆర్థిక మరియు నియంత్రణ సేవలలో అగ్రగామి శ్రేష్ఠత.",
+    subtitle: "మీ వ్యాపారాన్ని బలోపేతం చేయడానికి గ్లోబల్ ప్రోక్యూర్మెంట్ మరియు నియంత్రణ సేవలలో అగ్రగామి శ్రేష్ఠత.",
+    prevSlide: "మునుపటి స్లైడ్",
+    nextSlide: "తదుపరి స్లైడ్",
+    goToSlide: "స్లైడ్‌కు వెళ్ళండి",
     slides: [
       {
-        alt: "Byalance ప్రొఫెషనల్ కంప్లైన్స్ బృందం",
-        caption: "కంపెనీ ఆడిట్లు మరియు ఫైలింగ్‌లను పర్యవేక్షించే మా నిపుణుల బృందం."
+        alt: "Byalance ఆపరేషన్స్ & కంప్లైన్స్ బృందం",
+        caption: "గ్లోబల్ ప్రోక్యూర్మెంట్ మరియు చట్టబద్ధమైన ఫైలింగ్‌లను పర్యవేక్షించే మా బెంగళూరు నిపుణుల బృందం."
+      },
+      {
+        alt: "గ్లోబల్ హార్డ్‌వేర్ సోర్సింగ్ & సప్లయర్ ధృవీకరణ",
+        caption: "భారతీయ హార్డ్‌వేర్ బృందాల కోసం ఎండ్-టు-ఎండ్ గ్లోబల్ సోర్సింగ్, సప్లయర్ ధృవీకరణ మరియు పారదర్శక INR ల్యాండెడ్ కోట్‌లు."
+      },
+      {
+        alt: "దిగుమతి కస్టమ్స్ క్లియరెన్స్ & HSN డాక్యుమెంటేషన్",
+        caption: "సులభమైన కస్టమ్స్ సమ్మతి, బిల్ ఆఫ్ ఎంట్రీ ఫైలింగ్, HSN వర్గీకరణ మరియు ICEGATE క్లియరెన్స్."
+      },
+      {
+        alt: "చెల్లుబాటు అయ్యే GST టాక్స్ ఇన్వాయిస్‌తో డోర్‌స్టెప్ డెలివరీ",
+        caption: "100% ITC క్లెయిమ్‌ల కోసం చెల్లుబాటు అయ్యే GST టాక్స్ ఇన్వాయిస్‌తో భారతదేశవ్యాప్తంగా డోర్‌స్టెప్ డెలివరీ."
       },
       {
         alt: "అకౌంటింగ్ మరియు బుక్ కీపింగ్ సేవలు",
@@ -144,11 +207,26 @@ const aboutLocalTranslations = {
     }
   },
   mr: {
-    subtitle: "तुमच्या व्यवसायाला सक्षम करण्यासाठी आर्थिक आणि नियमावली सेवांमध्ये अग्रगण्य उत्कृष्टता.",
+    subtitle: "तुमच्या व्यवसायाला सक्षम करण्यासाठी जागतिक खरेदी आणि नियमावली सेवांमध्ये अग्रगण्य उत्कृष्टता.",
+    prevSlide: "मागील स्लाइड",
+    nextSlide: "पुढील स्लाइड",
+    goToSlide: "स्लाइडवर जा",
     slides: [
       {
-        alt: "Byalance व्यावसायिक अनुपालन टीम",
-        caption: "कंपनी ऑडिट आणि फायलिंगचे समन्वय साधणारी आमची तज्ज्ञ व्यावसायिक टीम."
+        alt: "Byalance ऑपरेशन्स आणि अनुपालन टीम",
+        caption: "जागतिक खरेदी आणि वैधानिक फायलिंगचे समन्वय साधणारी आमची बेंगळुरू तज्ज्ञ टीम."
+      },
+      {
+        alt: "जागतिक हार्डवेअर सोर्सिंग आणि पुरवठादार पडताळणी",
+        caption: "भारतीय हार्डवेअर टीम्ससाठी एंड-टू-एंड ग्लोबल सोर्सिंग, पुरवठादार तपासणी आणि पारदर्शक INR लँडेड कोट्स."
+      },
+      {
+        alt: "आयात कस्टम्स क्लिअरन्स आणि HSN दस्तऐवजीकरण",
+        caption: "सुरळीत कस्टम्स अनुपालन, बिल ऑफ एंट्री फायलिंग, HSN वर्गीकरण आणि ICEGATE क्लिअरन्स."
+      },
+      {
+        alt: "वैध GST टॅक्स इनव्हॉइससह घरपोच डिलिव्हरी",
+        caption: "१००% ITC क्लेमसाठी वैध GST टॅक्स इनव्हॉइससह भारतभर विमाकृत घरपोच डिलिव्हरी."
       },
       {
         alt: "लेखा आणि बहीखाते सेवा",
@@ -177,11 +255,26 @@ const aboutLocalTranslations = {
     }
   },
   ta: {
-    subtitle: "உங்கள் வணிகத்தை மேம்படுத்துவதற்காக நிதி மற்றும் இணக்க சேவைகளில் முன்னோடி சிறப்பு.",
+    subtitle: "உங்கள் வணிகத்தை மேம்படுத்துவதற்காக உலகளாவிய கொள்முதல் மற்றும் இணக்க சேவைகளில் முன்னோடி சிறப்பு.",
+    prevSlide: "முந்தைய ஸ்லைடு",
+    nextSlide: "அடுத்த ஸ்லைடு",
+    goToSlide: "ஸ்லைடுக்குச் செல்லவும்",
     slides: [
       {
-        alt: "Byalance நிபுணத்துவ இணக்கக் குழு",
-        caption: "நிறுவனத்தின் தணிக்கைகள் மற்றும் வரித்தாக்கல் பணிகளை ஒருங்கிணைக்கும் எங்கள் நிபுணத்துவக் குழு."
+        alt: "Byalance செயல்பாடு மற்றும் இணக்கக் குழு",
+        caption: "உலகளாவிய கொள்முதல் மற்றும் சட்டப்பூர்வ தாக்கல்களை ஒருங்கிணைக்கும் எங்கள் பெங்களூரு நிபுணர் குழு."
+      },
+      {
+        alt: "உலகளாவிய வன்பொருள் சோர்சிங் & சப்ளையர் சரிபார்ப்பு",
+        caption: "இந்திய வன்பொருள் குழுக்களுக்கான முழுமையான உலகளாவிய சோர்சிங், சப்ளையர் சரிபார்ப்பு மற்றும் வெளிப்படையான INR லேண்டட் விலைகள்."
+      },
+      {
+        alt: "இறக்குமதி சுங்க அனுமதி & HSN ஆவணங்கள்",
+        caption: "தடையற்ற சுங்க இணக்கம், பில் ஆஃப் என்ட்ரி தாக்கல், HSN வகைப்பாடு மற்றும் ICEGATE அனுமதி."
+      },
+      {
+        alt: "செல்லுபடியாகும் GST வரி இன்வாய்ஸுடன் வீட்டு விநியோகம்",
+        caption: "100% ITC சலுகைக்கு செல்லுபடியாகும் GST வரி இன்வாய்ஸுடன் இந்தியா முழுவதும் பாதுகாப்பான வீட்டு விநியோகம்."
       },
       {
         alt: "கணக்குப்பதிவு மற்றும் புத்தக மேலாண்மை சேவைகள்",
@@ -222,24 +315,39 @@ export default function About() {
       caption: localTranslation.slides[0].caption
     },
     {
-      src: slideAccounting,
+      src: slideProcurementSourcing,
       alt: localTranslation.slides[1].alt,
       caption: localTranslation.slides[1].caption
     },
     {
-      src: slideGst,
+      src: slideProcurementCustoms,
       alt: localTranslation.slides[2].alt,
       caption: localTranslation.slides[2].caption
     },
     {
-      src: slideTds,
+      src: slideProcurementDelivery,
       alt: localTranslation.slides[3].alt,
       caption: localTranslation.slides[3].caption
     },
     {
-      src: slidePayroll,
+      src: slideAccounting,
       alt: localTranslation.slides[4].alt,
       caption: localTranslation.slides[4].caption
+    },
+    {
+      src: slideGst,
+      alt: localTranslation.slides[5].alt,
+      caption: localTranslation.slides[5].caption
+    },
+    {
+      src: slideTds,
+      alt: localTranslation.slides[6].alt,
+      caption: localTranslation.slides[6].caption
+    },
+    {
+      src: slidePayroll,
+      alt: localTranslation.slides[7].alt,
+      caption: localTranslation.slides[7].caption
     }
   ];
 
@@ -297,30 +405,26 @@ export default function About() {
             <text x="34" y="62" fontFamily="sans-serif" fontWeight="900" fontSize="28" fill="currentColor">₹</text>
           </svg>
         </div>
-        {/* Passbook - center top */}
+        {/* Bill of Entry / Import Folder - center top (Procurement) */}
         <div className="absolute left-[43%] top-[3%] hidden lg:block animate-float-3 opacity-[0.07]" style={{animationDelay:'0.6s'}}>
-          <svg viewBox="0 0 80 110" className="w-12 h-16 text-slate-700 fill-none">
-            <rect x="4" y="4" width="72" height="102" rx="5" stroke="currentColor" strokeWidth="2.5" fill="white" />
-            <rect x="4" y="4" width="72" height="20" stroke="currentColor" strokeWidth="1.5" fill="white" />
-            <text x="10" y="18" fontFamily="sans-serif" fontWeight="900" fontSize="9" fill="currentColor">PASSBOOK</text>
-            <line x1="14" y1="38" x2="66" y2="38" stroke="currentColor" strokeWidth="1.5" />
-            <line x1="14" y1="50" x2="66" y2="50" stroke="currentColor" strokeWidth="1.5" />
-            <line x1="14" y1="62" x2="66" y2="62" stroke="currentColor" strokeWidth="1.5" />
-            <line x1="14" y1="74" x2="66" y2="74" stroke="currentColor" strokeWidth="1.5" />
-            <line x1="14" y1="86" x2="60" y2="86" stroke="currentColor" strokeWidth="1.5" />
-            <line x1="40" y1="24" x2="40" y2="106" stroke="currentColor" strokeWidth="1" />
+          <svg viewBox="0 0 90 110" className="w-12 h-16 text-slate-700 fill-none">
+            <path d="M12,18 L40,18 L48,26 L78,26 L78,94 L12,94 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
+            <rect x="22" y="40" width="46" height="14" rx="2" stroke="currentColor" strokeWidth="1.5" />
+            <text x="45" y="50" fontFamily="sans-serif" fontWeight="900" fontSize="8" fill="currentColor" textAnchor="middle">IMPORT BOE</text>
+            <line x1="22" y1="64" x2="68" y2="64" stroke="currentColor" strokeWidth="1.5" />
+            <line x1="22" y1="74" x2="62" y2="74" stroke="currentColor" strokeWidth="1.5" />
+            <line x1="22" y1="84" x2="54" y2="84" stroke="currentColor" strokeWidth="1.5" />
           </svg>
         </div>
-        {/* Bank building - inner right top */}
+        {/* Container Cargo Ship - inner right top (Procurement) */}
         <div className="absolute right-[20%] top-[5%] hidden lg:block animate-float-5 opacity-[0.08]" style={{animationDelay:'2.1s'}}>
-          <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
-            <path d="M8,36 L50,10 L92,36 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
-            <rect x="14" y="36" width="72" height="48" stroke="currentColor" strokeWidth="2" fill="white" />
-            <line x1="8" y1="84" x2="92" y2="84" stroke="currentColor" strokeWidth="2.5" />
-            <rect x="20" y="44" width="10" height="28" stroke="currentColor" strokeWidth="1.5" />
-            <rect x="36" y="44" width="10" height="28" stroke="currentColor" strokeWidth="1.5" />
-            <rect x="52" y="44" width="10" height="28" stroke="currentColor" strokeWidth="1.5" />
-            <rect x="68" y="44" width="10" height="28" stroke="currentColor" strokeWidth="1.5" />
+          <svg viewBox="0 0 120 80" className="w-16 h-11 text-slate-700 fill-none">
+            <rect x="28" y="24" width="18" height="12" stroke="currentColor" strokeWidth="2" fill="white" />
+            <rect x="50" y="24" width="18" height="12" stroke="currentColor" strokeWidth="2" fill="white" />
+            <rect x="39" y="12" width="18" height="12" stroke="currentColor" strokeWidth="2" fill="white" />
+            <rect x="74" y="18" width="12" height="18" stroke="currentColor" strokeWidth="2" fill="white" />
+            <path d="M12,38 L106,38 L94,58 L24,58 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
+            <path d="M8,67 Q22,61 36,67 T64,67 T92,67 T112,67" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           </svg>
         </div>
         {/* Target bullseye - edge right */}
@@ -356,15 +460,11 @@ export default function About() {
             <path d="M30,38 L30,62 C30,65 33,68 36,66 L50,58 L64,66 C67,68 70,65 70,62 L70,38" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
-        {/* Currency note - center mid */}
-        <div className="absolute left-[43%] top-[45%] hidden lg:block animate-float-4 opacity-[0.07] rotate-3" style={{animationDelay:'0.9s'}}>
-          <svg viewBox="0 0 120 68" className="w-24 h-14 text-slate-700 fill-none">
-            <rect x="3" y="3" width="114" height="62" rx="4" stroke="currentColor" strokeWidth="2.5" fill="white" />
-            <rect x="3" y="3" width="22" height="62" stroke="currentColor" strokeWidth="1.5" />
-            <text x="8" y="38" fontFamily="sans-serif" fontWeight="900" fontSize="12" fill="currentColor">₹</text>
-            <text x="34" y="22" fontFamily="sans-serif" fontWeight="700" fontSize="8" fill="currentColor">ONE HUNDRED</text>
-            <text x="34" y="44" fontFamily="sans-serif" fontWeight="900" fontSize="18" fill="currentColor">100</text>
-            <line x1="34" y1="52" x2="110" y2="52" stroke="currentColor" strokeWidth="1.5" />
+        {/* Air Freight Cargo Plane - center mid (Procurement) */}
+        <div className="absolute left-[43%] top-[45%] hidden lg:block animate-float-4 opacity-[0.08] rotate-3" style={{animationDelay:'0.9s'}}>
+          <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
+            <path d="M12,72 Q38,52 55,44" stroke="currentColor" strokeWidth="2" strokeDasharray="4 3" strokeLinecap="round" />
+            <path d="M84,22 L52,36 L34,26 L26,30 L40,44 L26,56 L18,54 L14,58 L26,64 L32,76 L36,72 L34,64 L46,50 L60,64 L64,56 L54,38 L84,22 Z" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" fill="white" />
           </svg>
         </div>
         {/* Pie chart - inner right mid */}
@@ -411,27 +511,35 @@ export default function About() {
             <line x1="62" y1="78" x2="64" y2="88" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           </svg>
         </div>
-        {/* Cheque - inner left bottom */}
+        {/* Sealed Import Parcel Box - inner left bottom (Procurement) */}
         <div className="absolute left-[21%] bottom-[5%] hidden lg:block animate-float-2 opacity-[0.08] -rotate-3" style={{animationDelay:'2.4s'}}>
-          <svg viewBox="0 0 130 78" className="w-28 h-16 text-slate-700 fill-none">
-            <rect x="3" y="3" width="124" height="72" rx="3" stroke="currentColor" strokeWidth="2.5" fill="white" />
-            <line x1="3" y1="20" x2="127" y2="20" stroke="currentColor" strokeWidth="1.5" />
-            <text x="12" y="15" fontFamily="sans-serif" fontWeight="700" fontSize="8" fill="currentColor">ACCOUNT PAYEE CHEQUE</text>
-            <line x1="12" y1="36" x2="115" y2="36" stroke="currentColor" strokeWidth="1.5" />
-            <line x1="12" y1="50" x2="92" y2="50" stroke="currentColor" strokeWidth="1.5" />
-            <text x="12" y="67" fontFamily="sans-serif" fontSize="9" fill="currentColor">₹ ___________________</text>
-            <path d="M96,62 C100,58 105,58 109,62 C113,66 117,66 121,62" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+          <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
+            <path d="M18,32 L50,18 L82,32 L82,70 L50,84 L18,70 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
+            <path d="M18,32 L50,46 L82,32" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
+            <line x1="50" y1="46" x2="50" y2="84" stroke="currentColor" strokeWidth="2" />
+            <path d="M34,25 L66,39" stroke="currentColor" strokeWidth="2" strokeDasharray="3 2" />
+            <rect x="57" y="54" width="18" height="12" rx="1.5" stroke="currentColor" strokeWidth="1.5" />
+            <line x1="61" y1="59" x2="71" y2="59" stroke="currentColor" strokeWidth="1.5" />
+            <line x1="61" y1="63" x2="68" y2="63" stroke="currentColor" strokeWidth="1.5" />
           </svg>
         </div>
-        {/* Stacked coins - inner right bottom */}
+        {/* Hardware IC Microchip - inner right bottom (Procurement) */}
         <div className="absolute right-[21%] bottom-[5%] hidden lg:block animate-float-3 opacity-[0.08]" style={{animationDelay:'1.1s'}}>
           <svg viewBox="0 0 100 100" className="w-12 h-12 text-slate-700 fill-none">
-            <ellipse cx="50" cy="76" rx="26" ry="8" stroke="currentColor" strokeWidth="2" fill="white" />
-            <ellipse cx="50" cy="63" rx="26" ry="8" stroke="currentColor" strokeWidth="2" fill="white" />
-            <ellipse cx="50" cy="50" rx="26" ry="8" stroke="currentColor" strokeWidth="2" fill="white" />
-            <line x1="24" y1="50" x2="24" y2="76" stroke="currentColor" strokeWidth="2" />
-            <line x1="76" y1="50" x2="76" y2="76" stroke="currentColor" strokeWidth="2" />
-            <text x="42" y="54" fontFamily="sans-serif" fontWeight="900" fontSize="11" fill="currentColor">₹</text>
+            <rect x="28" y="28" width="44" height="44" rx="5" stroke="currentColor" strokeWidth="2.5" fill="white" />
+            <rect x="38" y="38" width="24" height="24" rx="2" stroke="currentColor" strokeWidth="1.8" />
+            <line x1="38" y1="16" x2="38" y2="28" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            <line x1="50" y1="16" x2="50" y2="28" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            <line x1="62" y1="16" x2="62" y2="28" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            <line x1="38" y1="72" x2="38" y2="84" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            <line x1="50" y1="72" x2="50" y2="84" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            <line x1="62" y1="72" x2="62" y2="84" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            <line x1="16" y1="38" x2="28" y2="38" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            <line x1="16" y1="50" x2="28" y2="50" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            <line x1="16" y1="62" x2="28" y2="62" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            <line x1="72" y1="38" x2="84" y2="38" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            <line x1="72" y1="50" x2="84" y2="50" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            <line x1="72" y1="62" x2="84" y2="62" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           </svg>
         </div>
         {/* Safe/vault - edge right */}
@@ -502,7 +610,7 @@ export default function About() {
             <button
               onClick={handlePrev}
               className="absolute left-4 top-1/2 -translate-y-1/2 bg-white/94 hover:bg-white text-slate-800 p-2.5 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition-all duration-300 transform hover:scale-115 active:scale-95 z-20 hover:text-blue-600 border border-slate-100/50"
-              aria-label="Previous Slide"
+              aria-label={localTranslation.prevSlide}
               id="about-slide-prev-btn"
             >
               <ChevronLeft size={20} strokeWidth={2.5} />
@@ -510,7 +618,7 @@ export default function About() {
             <button
               onClick={handleNext}
               className="absolute right-4 top-1/2 -translate-y-1/2 bg-white/94 hover:bg-white text-slate-800 p-2.5 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition-all duration-300 transform hover:scale-115 active:scale-95 z-20 hover:text-blue-600 border border-slate-100/50"
-              aria-label="Next Slide"
+              aria-label={localTranslation.nextSlide}
               id="about-slide-next-btn"
             >
               <ChevronRight size={20} strokeWidth={2.5} />
@@ -525,7 +633,7 @@ export default function About() {
                   className={`h-2 rounded-full transition-all duration-300 ${
                     idx === activeSlide ? 'w-5 bg-blue-500' : 'w-2 bg-white/60 hover:bg-white'
                   }`}
-                  aria-label={`Go to slide ${idx + 1}`}
+                  aria-label={`${localTranslation.goToSlide} ${idx + 1}`}
                   id={`about-slide-dot-${idx}`}
                 />
               ))}

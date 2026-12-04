@@ -21,13 +21,12 @@ import {
   CheckCircle2,
   FileSpreadsheet,
   Zap,
-  Clock,
   ArrowUpRight
 } from "lucide-react";
 import { useLanguage, Language } from "../../context/LanguageContext";
 import FAQSchema from '../FAQSchema';
 import ServiceSchema from '../ServiceSchema';
-import { procurementFAQs } from '../../data/faqData';
+import { getLocalizedFAQs, getLocalizedFAQTitle } from '../../data/faqData';
 import { Link } from 'react-router-dom';
 import BreadcrumbSchema from '../BreadcrumbSchema';
 import { ServiceBackgroundDoodle } from '../ServiceBackgroundDoodle';
@@ -37,6 +36,12 @@ import { isProcureSubdomain } from '../../utils/subdomain';
 
 const procurementI18n: Record<Language, {
   backToServices: string;
+  stepLabel: string;
+  breadcrumbName: string;
+  mainWebsite: string;
+  mainWebsiteAria: string;
+  itcBadge: string;
+  trustedCities: string;
   flagshipBadge: string;
   heroTitle: string;
   heroTitleHighlight: string;
@@ -44,6 +49,43 @@ const procurementI18n: Record<Language, {
   heroDesc: string;
   shareWhatsapp: string;
   requestQuote: string;
+  diagram: {
+    aria1: string;
+    aria2: string;
+    aria3: string;
+    clientTitle: string;
+    sharesLabel: string;
+    bullet1: string;
+    bullet2: string;
+    bullet3: string;
+    urlBom: string;
+    opsTitle: string;
+    check1: string;
+    check2: string;
+    check3: string;
+    calculating: string;
+    breakdownTitle: string;
+    noSurprises: string;
+    cost1: string;
+    cost2: string;
+    cost3: string;
+    payInr: string;
+    orderConfirmed: string;
+    forex1: string;
+    forex2: string;
+    badge1: string;
+    badge2: string;
+    customsTitle: string;
+    cust1: string;
+    cust2: string;
+    cust3: string;
+    compliantTag: string;
+    doorstepArrow: string;
+    deliveredTitle: string;
+    deliv1: string;
+    deliv2: string;
+    gstInvoice: string;
+  };
   steps: {
     title: string;
     desc: string;
@@ -68,7 +110,14 @@ const procurementI18n: Record<Language, {
     badge: string;
     title: string;
     desc: string;
+    stepPills: string[];
+    stepFootnotes: string[];
     steps: { step: number; title: string; desc: string }[];
+  };
+  quickAction: {
+    title: string;
+    desc: string;
+    button: string;
   };
   benefits: {
     badge: string;
@@ -79,6 +128,7 @@ const procurementI18n: Record<Language, {
   targetCustomers: {
     cardTitle: string;
     cardDesc: string;
+    footerPrompt: string;
     speakWithTeam: string;
     items: { title: string; desc: string }[];
   };
@@ -98,6 +148,12 @@ const procurementI18n: Record<Language, {
 }> = {
   en: {
     backToServices: "Back to Services",
+    stepLabel: "Step",
+    breadcrumbName: "Procurement & Import Compliance",
+    mainWebsite: "Byalance Main Website",
+    mainWebsiteAria: "Visit Byalance Main Site",
+    itcBadge: "100% ITC Eligible GST Invoices",
+    trustedCities: "Trusted by startups & labs in Bengaluru, Hyderabad, Pune, Chennai, Delhi-NCR, Mumbai & nationwide.",
     flagshipBadge: "Flagship Service",
     heroTitle: "Procurement & ",
     heroTitleHighlight: "Import Compliance",
@@ -105,6 +161,43 @@ const procurementI18n: Record<Language, {
     heroDesc: "Stop worrying about customs paperwork, international forex wires, DHL clearance delays, and complex import documentation. Simply send us a product link or Bill of Materials, and we handle global purchasing, customs clearance, and deliver directly to your door anywhere in India with a valid GST Tax Invoice.",
     shareWhatsapp: "Share Product Link on WhatsApp",
     requestQuote: "Request Landed Quote",
+    diagram: {
+      aria1: "Procurement Link Sharing Flow",
+      aria2: "Landed Cost INR Payment Flow",
+      aria3: "Customs Clearance & Doorstep Delivery Flow",
+      clientTitle: "Client (Startup / R&D)",
+      sharesLabel: "Shares Link or BOM:",
+      bullet1: "• Global Supplier Links",
+      bullet2: "• Part Numbers / Datasheets",
+      bullet3: "• Target Quantities",
+      urlBom: "URL / BOM",
+      opsTitle: "Byalance Operations",
+      check1: "Sourcing check",
+      check2: "HSN classification",
+      check3: "Landed cost estimation",
+      calculating: "CALCULATING QUOTE",
+      breakdownTitle: "Final Quote Breakdown",
+      noSurprises: "NO HIDDEN SURPRISES",
+      cost1: "• Global Component Cost",
+      cost2: "• Import Duty & Customs",
+      cost3: "• Freight + GST Invoice",
+      payInr: "Pay INR",
+      orderConfirmed: "Order Confirmed",
+      forex1: "Forex wire initiated",
+      forex2: "International supplier paid",
+      badge1: "• Zero Forex Friction",
+      badge2: "• Single Point Contact",
+      customsTitle: "Customs & Compliance",
+      cust1: "• Bill of Entry filed",
+      cust2: "• Duties cleared",
+      cust3: "• DHL/FedEx coordination",
+      compliantTag: "100% Tax Compliant",
+      doorstepArrow: "Doorstep Express",
+      deliveredTitle: "Delivered in India",
+      deliv1: "Product safely delivered",
+      deliv2: "to lab / factory door.",
+      gstInvoice: "GST TAX INVOICE ✓"
+    },
     steps: [
       {
         title: "1. Share Link, BOM or Part No.",
@@ -155,6 +248,22 @@ const procurementI18n: Record<Language, {
       badge: "6-Step Workflow",
       title: "How Global Procurement & Import Works",
       desc: "From international component selection to your Indian doorstep, completely effortless.",
+      stepPills: [
+        "01 • Share Link / BOM",
+        "02 • Landed Cost",
+        "03 • Pay in INR",
+        "04 • Global Purchase",
+        "05 • Customs Clearance",
+        "06 • Doorstep Delivery"
+      ],
+      stepFootnotes: [
+        "Supported: Digikey, Mouser, Alibaba, LCSC, OEMs & BOMs",
+        "100% transparent INR landed price • Zero hidden duties",
+        "Pay locally via RTGS/NEFT/UPI • No forex card needed",
+        "Byalance completes international vendor forex settlement",
+        "HSN classification, ICEGATE Bill of Entry & courier clearance",
+        "Delivered to your lab/office with 100% ITC GST Tax Invoice"
+      ],
       steps: [
         { step: 1, title: "Share Product Link, BOM or Part Number", desc: "Send us links from global suppliers and vendors, or attach your Bill of Materials." },
         { step: 2, title: "Receive Final Quote", desc: "We calculate all costs (forex, duty, shipping, our fee, GST) and send a single transparent quote in INR." },
@@ -163,6 +272,11 @@ const procurementI18n: Record<Language, {
         { step: 5, title: "We Handle Customs & Compliance", desc: "We manage HSN classification, customs declarations, duty payments, and carrier clearance desks." },
         { step: 6, title: "Delivered Anywhere in India", desc: "Your order arrives at your door with complete import documentation and a valid GST Tax Invoice." }
       ]
+    },
+    quickAction: {
+      title: "Ready to start Step 1?",
+      desc: "Share a product link or Bill of Materials to receive your all-inclusive landed quote in INR.",
+      button: "Share Link on WhatsApp"
     },
     benefits: {
       badge: "Key Benefits",
@@ -183,6 +297,7 @@ const procurementI18n: Record<Language, {
     targetCustomers: {
       cardTitle: "Who We Serve",
       cardDesc: "Tailored global procurement for teams that require rapid, compliant import of components, sensors, equipment, and prototypes into India.",
+      footerPrompt: "Need custom components in India?",
       speakWithTeam: "Speak with Procurement Team",
       items: [
         { title: "Startups", desc: "Early-stage hardware & deeptech innovators" },
@@ -212,13 +327,56 @@ const procurementI18n: Record<Language, {
   },
   hi: {
     backToServices: "सेवाओं पर वापस जाएं",
-    flagshipBadge: "प्रमुख सेवा (Flagship Service)",
+    stepLabel: "चरण",
+    breadcrumbName: "खरीद एवं आयात अनुपालन",
+    mainWebsite: "Byalance मुख्य वेबसाइट",
+    mainWebsiteAria: "Byalance मुख्य वेबसाइट पर जाएं",
+    itcBadge: "100% ITC योग्य GST चालान",
+    trustedCities: "बेंगलुरु, हैदराबाद, पुणे, चेन्नई, दिल्ली-NCR, मुंबई और पूरे भारत में स्टार्टअप्स और R&D लैब्स द्वारा विश्वसनीय।",
+    flagshipBadge: "प्रमुख सेवा",
     heroTitle: "खरीद एवं ",
-    heroTitleHighlight: "आयात अनुपालन (Procurement & Import)",
+    heroTitleHighlight: "आयात अनुपालन",
     heroSubtitle: "आपकी आउटसोर्स की गई वैश्विक खरीद और आयात टीम",
-    heroDesc: "सीमा शुल्क (Customs) कागजी कार्रवाई, अंतर्राष्ट्रीय विदेशी मुद्रा (Forex) वायर ट्रांसफर, DHL क्लीयरेंस देरी और जटिल आयात दस्तावेजों की चिंता छोड़ें। बस हमें एक उत्पाद लिंक या BOM भेजें, हम वैश्विक खरीद, सीमा शुल्क निकासी संभालते हैं और मान्य जीएसटी टैक्स चालान के साथ भारत में सीधे आपके द्वार तक पहुंचाते हैं।",
+    heroDesc: "सीमा शुल्क कागजी कार्रवाई, अंतर्राष्ट्रीय विदेशी मुद्रा (Forex) वायर ट्रांसफर, DHL क्लीयरेंस देरी और जटिल आयात दस्तावेजों की चिंता छोड़ें। बस हमें एक उत्पाद लिंक या BOM भेजें, हम वैश्विक खरीद, सीमा शुल्क निकासी संभालते हैं और मान्य जीएसटी टैक्स चालान के साथ भारत में सीधे आपके द्वार तक पहुंचाते हैं।",
     shareWhatsapp: "व्हाट्सएप पर उत्पाद लिंक साझा करें",
-    requestQuote: "आयात मूल्य उद्धरण (Quote) प्राप्त करें",
+    requestQuote: "आयात मूल्य उद्धरण प्राप्त करें",
+    diagram: {
+      aria1: "खरीद लिंक साझा करने की प्रक्रिया",
+      aria2: "लैंडेड लागत INR भुगतान प्रक्रिया",
+      aria3: "सीमा शुल्क निकासी और डोरस्टेप डिलीवरी प्रक्रिया",
+      clientTitle: "ग्राहक (स्टार्टअप / R&D)",
+      sharesLabel: "लिंक या BOM साझा करें:",
+      bullet1: "• वैश्विक आपूर्तिकर्ता लिंक",
+      bullet2: "• पार्ट नंबर / डेटाशीट",
+      bullet3: "• आवश्यक मात्रा",
+      urlBom: "URL / BOM",
+      opsTitle: "Byalance ऑपरेशंस",
+      check1: "सोर्सिंग जांच",
+      check2: "HSN वर्गीकरण",
+      check3: "लैंडेड लागत अनुमान",
+      calculating: "उद्धरण की गणना जारी",
+      breakdownTitle: "अंतिम उद्धरण विवरण",
+      noSurprises: "कोई छिपा शुल्क नहीं",
+      cost1: "• वैश्विक उत्पाद लागत",
+      cost2: "• आयात शुल्क व कस्टम्स",
+      cost3: "• फ्रेट + GST चालान",
+      payInr: "INR भुगतान",
+      orderConfirmed: "ऑर्डर की पुष्टि",
+      forex1: "फॉरेक्स वायर प्रारंभ",
+      forex2: "अंतर्राष्ट्रीय भुगतान पूर्ण",
+      badge1: "• शून्य फॉरेक्स झंझट",
+      badge2: "• एकल संपर्क बिंदु",
+      customsTitle: "कस्टम्स और अनुपालन",
+      cust1: "• बिल ऑफ एंट्री दाखिल",
+      cust2: "• शुल्क क्लियर",
+      cust3: "• DHL/FedEx समन्वय",
+      compliantTag: "100% कर अनुपालन",
+      doorstepArrow: "डोरस्टेप एक्सप्रेस",
+      deliveredTitle: "भारत में डिलीवरी पूर्ण",
+      deliv1: "उत्पाद सुरक्षित रूप से",
+      deliv2: "लैब / फ़ैक्टरी तक पहुंचा",
+      gstInvoice: "GST टैक्स चालान ✓"
+    },
     steps: [
       {
         title: "1. लिंक, BOM या पार्ट नंबर साझा करें",
@@ -269,6 +427,22 @@ const procurementI18n: Record<Language, {
       badge: "6-चरण कार्यप्रवाह",
       title: "वैश्विक खरीद और आयात कैसे काम करता है",
       desc: "अंतर्राष्ट्रीय घटक चयन से लेकर आपके भारतीय द्वार तक, पूरी तरह से आसान।",
+      stepPills: [
+        "01 • लिंक / BOM भेजें",
+        "02 • लैंडेड लागत",
+        "03 • INR में भुगतान",
+        "04 • वैश्विक खरीद",
+        "05 • कस्टम्स क्लियरेंस",
+        "06 • डोरस्टेप डिलीवरी"
+      ],
+      stepFootnotes: [
+        "समर्थित: Digikey, Mouser, Alibaba, LCSC, OEMs और BOMs",
+        "100% पारदर्शी INR लैंडेड कीमत • कोई छिपा शुल्क नहीं",
+        "RTGS/NEFT/UPI से स्थानीय भुगतान • फॉरेक्स कार्ड आवश्यक नहीं",
+        "Byalance अंतर्राष्ट्रीय विक्रेता फॉरेक्स भुगतान पूरा करता है",
+        "HSN वर्गीकरण, ICEGATE बिल ऑफ एंट्री और कूरियर क्लियरेंस",
+        "100% ITC GST टैक्स चालान के साथ लैब/कार्यालय में डिलीवरी"
+      ],
       steps: [
         { step: 1, title: "उत्पाद लिंक, BOM या पार्ट नंबर भेजें", desc: "वैश्विक आपूर्तिकर्ताओं से लिंक भेजें, या अपना बिल ऑफ मटेरियल संलग्न करें।" },
         { step: 2, title: "अंतिम उद्धरण प्राप्त करें", desc: "हम सभी लागतों (फॉरेक्स, ड्यूटी, शिपिंग, हमारा शुल्क, जीएसटी) की गणना करते हैं और INR में एक पारदर्शी उद्धरण भेजते हैं।" },
@@ -277,6 +451,11 @@ const procurementI18n: Record<Language, {
         { step: 5, title: "हम सीमा शुल्क और अनुपालन संभालते हैं", desc: "हम HSN वर्गीकरण, सीमा शुल्क घोषणाएं, शुल्क भुगतान और कूरियर क्लीयरेंस संभालते हैं।" },
         { step: 6, title: "भारत में कहीं भी डिलीवरी", desc: "आपका ऑर्डर पूर्ण आयात दस्तावेजों और एक मान्य जीएसटी टैक्स चालान के साथ आपके द्वार पर पहुंचता है।" }
       ]
+    },
+    quickAction: {
+      title: "चरण 1 शुरू करने के लिए तैयार हैं?",
+      desc: "INR में सभी लागतों सहित लैंडेड उद्धरण प्राप्त करने के लिए उत्पाद लिंक या BOM साझा करें।",
+      button: "व्हाट्सएप पर लिंक साझा करें"
     },
     benefits: {
       badge: "प्रमुख लाभ",
@@ -297,13 +476,14 @@ const procurementI18n: Record<Language, {
     targetCustomers: {
       cardTitle: "हम किन व्यवसायों की सेवा करते हैं",
       cardDesc: "उन टीमों के लिए विशेष रूप से तैयार वैश्विक खरीद, जिन्हें भारत में घटकों, सेंसरों, उपकरणों और प्रोटोटाइप के त्वरित, अनुपालन आयात की आवश्यकता होती है।",
+      footerPrompt: "भारत में कस्टम पुर्जों की आवश्यकता है?",
       speakWithTeam: "खरीद टीम से बात करें",
       items: [
         { title: "स्टार्टअप्स", desc: "प्रारंभिक चरण के हार्डवेयर और डीपटेक इनोवेटर्स" },
         { title: "R&D प्रयोगशालाएं", desc: "कॉर्पोरेट और निजी अनुसंधान केंद्र" },
         { title: "रोबोटिक्स कंपनियां", desc: "स्वायत्त प्रणाली और हार्डवेयर निर्माता" },
         { title: "इलेक्ट्रॉनिक्स कंपनियां", desc: "पीसीबी असेंबलर और आईओटी उत्पाद टीमें" },
-        { title: "निर्माता (Manufacturers)", desc: "औद्योगिक उपकरण और घटक संयंत्र" },
+        { title: "निर्माता", desc: "औद्योगिक उपकरण और घटक संयंत्र" },
         { title: "औद्योगिक स्वचालन", desc: "PLC, सेंसर और रोबोटिक्स इंटीग्रेटर्स" },
         { title: "विश्वविद्यालय", desc: "अकादमिक इंजीनियरिंग और विज्ञान संकाय" },
         { title: "इंजीनियरिंग टीमें", desc: "प्रोटोटाइपिंग और उत्पाद विकास दल" },
@@ -326,13 +506,56 @@ const procurementI18n: Record<Language, {
   },
   kn: {
     backToServices: "ಸೇವೆಗಳಿಗೆ ಹಿಂತಿರುಗಿ",
-    flagshipBadge: "ಮುಖ್ಯ ಸೇವೆ (Flagship Service)",
+    stepLabel: "ಹಂತ",
+    breadcrumbName: "ಖರೀದಿ ಮತ್ತು ಆಮದು ಅನುಸರಣೆ",
+    mainWebsite: "Byalance ಮುಖ್ಯ ವೆಬ್‌ಸೈಟ್",
+    mainWebsiteAria: "Byalance ಮುಖ್ಯ ವೆಬ್‌ಸೈಟ್‌ಗೆ ಭೇಟಿ ನೀಡಿ",
+    itcBadge: "100% ITC ಅರ್ಹ GST ಇನ್‌ವಾಯ್ಸ್‌ಗಳು",
+    trustedCities: "ಬೆಂಗಳೂರು, ಹೈದರಾಬಾದ್, ಪುಣೆ, ಚೆನ್ನೈ, ದೆಹಲಿ-NCR, ಮುಂಬೈ ಮತ್ತು ದೇಶಾದ್ಯಂತ ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳು ಮತ್ತು ಲ್ಯಾಬ್‌ಗಳಿಂದ ವಿಶ್ವಾಸಾರ್ಹ.",
+    flagshipBadge: "ಮುಖ್ಯ ಸೇವೆ",
     heroTitle: "ಖರೀದಿ ಮತ್ತು ",
-    heroTitleHighlight: "ಆಮದು ಅನುಸರಣೆ (Procurement & Import)",
+    heroTitleHighlight: "ಆಮದು ಅನುಸರಣೆ",
     heroSubtitle: "ನಿಮ್ಮ ಜಾಗತಿಕ ಖರೀದಿ ಮತ್ತು ಆಮದು ಕಾರ್ಯಾಚರಣೆಯ ತಂಡ",
     heroDesc: "ಕಸ್ಟಮ್ಸ್ ದಾಖಲೆಗಳು, ಅಂತರರಾಷ್ಟ್ರೀಯ ಫೊರೆಕ್ಸ್ ಪಾವತಿಗಳು ಮತ್ತು ಆಮದು ತೊಂದರೆಗಳ ಬಗ್ಗೆ ಚಿಂತಿಸಬೇಡಿ. ನಮಗೆ ಉತ್ಪನ್ನದ ಲಿಂಕ್ ಅಥವಾ BOM ಕಳುಹಿಸಿ - ನಾವು ಜಾಗತಿಕ ಖರೀದಿ, ಕಸ್ಟಮ್ಸ್ ಕ್ಲಿಯರೆನ್ಸ್ ನಿರ್ವಹಿಸಿ ಜಿಎಸ್‌ಟಿ ಟ್ಯಾಕ್ಸ್ ಇನ್‌ವಾಯ್ಸ್‌ನೊಂದಿಗೆ ನೇರವಾಗಿ ನಿಮ್ಮ ಮನೆಬಾಗಿಲಿಗೆ ತಲುಪಿಸುತ್ತೇವೆ.",
     shareWhatsapp: "ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಲಿಂಕ್ ಹಂಚಿಕೊಳ್ಳಿ",
     requestQuote: "ಆಮದು ಬೆಲೆ ವಿವರ ಪಡೆಯಿರಿ",
+    diagram: {
+      aria1: "ಖರೀದಿ ಲಿಂಕ್ ಹಂಚಿಕೆ ಪ್ರಕ್ರಿಯೆ",
+      aria2: "INR ಪಾವತಿ ಪ್ರಕ್ರಿಯೆ",
+      aria3: "ಕಸ್ಟಮ್ಸ್ ಕ್ಲಿಯರೆನ್ಸ್ ಮತ್ತು ವಿತರಣೆ ಪ್ರಕ್ರಿಯೆ",
+      clientTitle: "ಗ್ರಾಹಕ (ಸ್ಟಾರ್ಟ್‌ಅಪ್ / R&D)",
+      sharesLabel: "ಲಿಂಕ್ ಅಥವಾ BOM ಹಂಚಿಕೊಳ್ಳಿ:",
+      bullet1: "• ಜಾಗತಿಕ ಪೂರೈಕೆದಾರ ಲಿಂಕ್‌ಗಳು",
+      bullet2: "• ಪಾರ್ಟ್ ನಂಬರ್ / ಡೇಟಾಶೀಟ್",
+      bullet3: "• ಅಗತ್ಯ ಪ್ರಮಾಣ",
+      urlBom: "URL / BOM",
+      opsTitle: "Byalance ಕಾರ್ಯಾಚರಣೆ",
+      check1: "ಸೋರ್ಸಿಂಗ್ ಪರಿಶೀಲನೆ",
+      check2: "HSN ವರ್ಗೀಕರಣ",
+      check3: "ಒಟ್ಟು ವೆಚ್ಚ ಅಂದಾಜು",
+      calculating: "ಬೆಲೆ ಲೆಕ್ಕಾಚಾರ ನಡೆಯುತ್ತಿದೆ",
+      breakdownTitle: "ಅಂತಿಮ ಬೆಲೆ ವಿವರ",
+      noSurprises: "ಯಾವುದೇ ಗುಪ್ತ ಶುಲ್ಕವಿಲ್ಲ",
+      cost1: "• ಜಾಗತಿಕ ಬಿಡಿಭಾಗ ಬೆಲೆ",
+      cost2: "• ಆಮದು ಸುಂಕ & ಕಸ್ಟಮ್ಸ್",
+      cost3: "• ಸಾಗಣೆ + GST ಇನ್‌ವಾಯ್ಸ್",
+      payInr: "INR ಪಾವತಿ",
+      orderConfirmed: "ಆರ್ಡರ್ ದೃಢೀಕರಣ",
+      forex1: "ಫೊರೆಕ್ಸ್ ಪಾವತಿ ಆರಂಭ",
+      forex2: "ವಿದೇಶಿ ಪೂರೈಕೆದಾರರಿಗೆ ಪಾವತಿ",
+      badge1: "• ಫೊರೆಕ್ಸ್ ತೊಂದರೆಯಿಲ್ಲ",
+      badge2: "• ಏಕ ಸಂಪರ್ಕ ಕೇಂದ್ರ",
+      customsTitle: "ಕಸ್ಟಮ್ಸ್ ಮತ್ತು ಅನುಸರಣೆ",
+      cust1: "• ಬಿಲ್ ಆಫ್ ಎಂಟ್ರಿ ಸಲ್ಲಿಕೆ",
+      cust2: "• ಸುಂಕ ಕ್ಲಿಯರ್",
+      cust3: "• DHL/FedEx ಸಮನ್ವಯ",
+      compliantTag: "100% ತೆರಿಗೆ ನಿಯಮ ಪಾಲನೆ",
+      doorstepArrow: "ಮನೆಬಾಗಿಲು ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+      deliveredTitle: "ಭಾರತದಲ್ಲಿ ವಿತರಣೆ",
+      deliv1: "ಉತ್ಪನ್ನ ಸುರಕ್ಷಿತವಾಗಿ",
+      deliv2: "ಲ್ಯಾಬ್ / ಕಾರ್ಖಾನೆಗೆ ತಲುಪಿದೆ",
+      gstInvoice: "GST ಟ್ಯಾಕ್ಸ್ ಇನ್‌ವಾಯ್ಸ್ ✓"
+    },
     steps: [
       {
         title: "1. ಲಿಂಕ್ ಅಥವಾ BOM ಹಂಚಿಕೊಳ್ಳಿ",
@@ -383,6 +606,22 @@ const procurementI18n: Record<Language, {
       badge: "6-ಹಂತದ ಪ್ರಕ್ರಿಯೆ",
       title: "ಜಾಗತಿಕ ಖರೀದಿ ಮತ್ತು ಆಮದು ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ",
       desc: "ಉತ್ಪನ್ನ ಆಯ್ಕೆಯಿಂದ ನಿಮ್ಮ ಮನೆಬಾಗಿಲಿಗೆ ತಲುಪುವವರೆಗೆ ಅತ್ಯಂತ ಸುಲಭ ಹಂತಗಳು.",
+      stepPills: [
+        "01 • ಲಿಂಕ್ / BOM ಹಂಚಿಕೊಳ್ಳಿ",
+        "02 • ಲ್ಯಾಂಡೆಡ್ ಬೆಲೆ",
+        "03 • INR ನಲ್ಲಿ ಪಾವತಿಸಿ",
+        "04 • ಜಾಗತಿಕ ಖರೀದಿ",
+        "05 • ಕಸ್ಟಮ್ಸ್ ಕ್ಲಿಯರೆನ್ಸ್",
+        "06 • ಮನೆಬಾಗಿಲಿಗೆ ವಿತರಣೆ"
+      ],
+      stepFootnotes: [
+        "ಬೆಂಬಲಿತ: Digikey, Mouser, Alibaba, LCSC, OEMಗಳು ಮತ್ತು BOMಗಳು",
+        "100% ಪಾರದರ್ಶಕ INR ಲ್ಯಾಂಡೆಡ್ ಬೆಲೆ • ಯಾವುದೇ ಗುಪ್ತ ಶುಲ್ಕವಿಲ್ಲ",
+        "RTGS/NEFT/UPI ಮೂಲಕ ಪಾವತಿ • ಫೊರೆಕ್ಸ್ ಕಾರ್ಡ್ ಅಗತ್ಯವಿಲ್ಲ",
+        "Byalance ವಿದೇಶಿ ಪೂರೈಕೆದಾರರ ಫೊರೆಕ್ಸ್ ಪಾವತಿ ಪೂರ್ಣಗೊಳಿಸುತ್ತದೆ",
+        "HSN ವರ್ಗೀಕರಣ, ICEGATE ಬಿಲ್ ಆಫ್ ಎಂಟ್ರಿ & ಕೊರಿಯರ್ ಕ್ಲಿಯರೆನ್ಸ್",
+        "100% ITC GST ಇನ್‌ವಾಯ್ಸ್‌ನೊಂದಿಗೆ ಲ್ಯಾಬ್/ಕಚೇರಿಗೆ ವಿತರಣೆ"
+      ],
       steps: [
         { step: 1, title: "ಉತ್ಪನ್ನದ ಲಿಂಕ್ ಕಳುಹಿಸಿ", desc: "ಜಾಗತಿಕ ಪೂರೈಕೆದಾರರ ಲಿಂಕ್‌ಗಳನ್ನು ಕಳುಹಿಸಿ." },
         { step: 2, title: "ಬೆಲೆ ವಿವರ ಪಡೆಯಿರಿ", desc: "ನಾವು ಎಲ್ಲಾ ವೆಚ್ಚಗಳು ಮತ್ತು ನಮ್ಮ ಶುಲ್ಕವನ್ನು ಲೆಕ್ಕಹಾಕಿ ಸರಳ INR ಬೆಲೆಯನ್ನು ಕಳುಹಿಸುತ್ತೇವೆ." },
@@ -391,6 +630,11 @@ const procurementI18n: Record<Language, {
         { step: 5, title: "ಕಸ್ಟಮ್ಸ್ ಕ್ಲಿಯರೆನ್ಸ್", desc: "ನಾವು ಕಸ್ಟಮ್ಸ್ ಪ್ರಕ್ರಿಯೆ ಮತ್ತು ಸುಂಕ ಪಾವತಿಯನ್ನು ನಿರ್ವಹಿಸುತ್ತೇವೆ." },
         { step: 6, title: "ಮನೆಬಾಗಿಲಿಗೆ ತಲುಪುತ್ತದೆ", desc: "ಜಿಎಸ್‌ಟಿ ಇನ್‌ವಾಯ್ಸ್‌ನೊಂದಿಗೆ ಉತ್ಪನ್ನ ನೇರವಾಗಿ ನಿಮ್ಮ ಕೈಸೇರುತ್ತದೆ." }
       ]
+    },
+    quickAction: {
+      title: "ಹಂತ 1 ಪ್ರಾರಂಭಿಸಲು ಸಿದ್ಧರಿದ್ದೀರಾ?",
+      desc: "ಎಲ್ಲಾ ವೆಚ್ಚ ಒಳಗೊಂಡ INR ಬೆಲೆ ವಿವರ ಪಡೆಯಲು ಉತ್ಪನ್ನದ ಲಿಂಕ್ ಅಥವಾ BOM ಹಂಚಿಕೊಳ್ಳಿ.",
+      button: "ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಲಿಂಕ್ ಹಂಚಿಕೊಳ್ಳಿ"
     },
     benefits: {
       badge: "ಪ್ರಮುಖ ಅನುಕೂಲಗಳು",
@@ -411,13 +655,14 @@ const procurementI18n: Record<Language, {
     targetCustomers: {
       cardTitle: "ನಮ್ಮ ಸೇವೆ ಯಾರಿಗೆ?",
       cardDesc: "ಭಾರತಕ್ಕೆ ಬಿಡಿಭಾಗಗಳು, ಸೆನ್ಸಾರ್‌ಗಳು ಮತ್ತು ಉಪಕರಣಗಳನ್ನು ಆಮದು ಮಾಡಿಕೊಳ್ಳಲು ಬಯಸುವ ತಂಡಗಳಿಗೆ.",
+      footerPrompt: "ಭಾರತದಲ್ಲಿ ವಿಶೇಷ ಬಿಡಿಭಾಗಗಳು ಬೇಕೇ?",
       speakWithTeam: "ಖರೀದಿ ತಂಡದೊಂದಿಗೆ ಮಾತನಾಡಿ",
       items: [
         { title: "ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳು", desc: "ಹಾರ್ಡ್‌ವೇರ್ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ನಾವೀನ್ಯಕಾರರು" },
         { title: "R&D ಲ್ಯಾಬ್‌ಗಳು", desc: "ಸಂಶೋಧನಾ ಕೇಂದ್ರಗಳು" },
         { title: "ರೋಬೋಟಿಕ್ಸ್ ಸಂಸ್ಥೆಗಳು", desc: "ಸ್ವಯಂಚಾಲಿತ ವ್ಯವಸ್ಥೆಗಳ ತಯಾರಕರು" },
         { title: "ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಸಂಸ್ಥೆಗಳು", desc: "PCB ಮತ್ತು IoT ಉತ್ಪನ್ನ ತಂಡಗಳು" },
-        { title: "ತಯಾರಕರು (Manufacturers)", desc: "ಕೈಗಾರಿಕಾ ಉಪಕರಣ ತಯಾರಕರು" },
+        { title: "ತಯಾರಕರು", desc: "ಕೈಗಾರಿಕಾ ಉಪಕರಣ ತಯಾರಕರು" },
         { title: "ಇಂಡಸ್ಟ್ರಿಯಲ್ ಆಟೋಮೇಷನ್", desc: "PLC ಮತ್ತು ಸೆನ್ಸಾರ್ ಇಂಟಿಗ್ರೇಟರ್‌ಗಳು" },
         { title: "ವಿಶ್ವವಿದ್ಯಾಲಯಗಳು", desc: "ಎಂಜಿನಿಯರಿಂಗ್ ಮತ್ತು ವಿಜ್ಞಾನ ವಿಭಾಗಗಳು" },
         { title: "ಎಂಜಿನಿಯರಿಂಗ್ ತಂಡಗಳು", desc: "ಪ್ರೋಟೋಟೈಪ್ ಅಭಿವೃದ್ಧಿ ತಂಡಗಳು" },
@@ -440,13 +685,56 @@ const procurementI18n: Record<Language, {
   },
   te: {
     backToServices: "సేవలకు తిరిగి వెళ్ళండి",
-    flagshipBadge: "ప్రధాన సేవ (Flagship Service)",
+    stepLabel: "దశ",
+    breadcrumbName: "ప్రోక్యూర్మెంట్ & దిగుమతి పాటింపు",
+    mainWebsite: "Byalance ప్రధాన వెబ్‌సైట్",
+    mainWebsiteAria: "Byalance ప్రధాన సైట్‌ను సందర్శించండి",
+    itcBadge: "100% ITC అర్హత గల GST ఇన్వాయిస్‌లు",
+    trustedCities: "బెంగళూరు, హైదరాబాద్, పూణే, చెన్నై, ఢిల్లీ-NCR, ముంబై మరియు దేశవ్యాప్తంగా ఉన్న స్టార్టప్‌లు & ల్యాబ్‌లచే విశ్వసనీయమైనది.",
+    flagshipBadge: "ప్రధాన సేవ",
     heroTitle: "కొనుగోలు & ",
-    heroTitleHighlight: "దిగుమతి పాటింపు (Procurement & Import)",
+    heroTitleHighlight: "దిగుమతి పాటింపు",
     heroSubtitle: "మీ అవుట్‌సోర్స్ గ్లోబల్ ప్రోక్యూర్మెంట్ & ఇంపోర్ట్ టీమ్",
     heroDesc: "కస్టమ్స్ పేపర్‌వర్క్, ఫారెక్స్ వైర్ ట్రాన్స్‌ఫర్‌లు మరియు దిగుమతి ఆలస్యాల గురించి చింతించకండి. నమూనా లేదా ప్రొడక్ట్ లింక్ మాకు పంపండి, మేము అంతర్జాతీయ కొనుగోలు, కస్టమ్స్ క్లియరెన్స్ చేసి జీఎస్టీ టాక్స్ ఇన్వాయిస్‌తో నేరుగా మీ వద్దకు డెలివరీ చేస్తాము.",
     shareWhatsapp: "వాట్సాప్‌లో లింక్ పంపండి",
     requestQuote: "ధర అంచనా పొందండి",
+    diagram: {
+      aria1: "ప్రోక్యూర్మెంట్ లింక్ షేరింగ్ ప్రక్రియ",
+      aria2: "INR చెల్లింపు ప్రక్రియ",
+      aria3: "కస్టమ్స్ క్లియరెన్స్ & డెలివరీ ప్రక్రియ",
+      clientTitle: "క్లయింట్ (స్టార్టప్ / R&D)",
+      sharesLabel: "లింక్ లేదా BOM షేర్ చేయండి:",
+      bullet1: "• గ్లోబల్ సప్లయర్ లింక్‌లు",
+      bullet2: "• పార్ట్ నంబర్లు / డేటాషీట్లు",
+      bullet3: "• కావలసిన పరిమాణం",
+      urlBom: "URL / BOM",
+      opsTitle: "Byalance ఆపరేషన్స్",
+      check1: "సోర్సింగ్ తనిఖీ",
+      check2: "HSN వర్గీకరణ",
+      check3: "మొత్తం ఖర్చు అంచనా",
+      calculating: "ధర లెక్కింపు జరుగుతోంది",
+      breakdownTitle: "తుది ధర వివరాలు",
+      noSurprises: "దాచిన ఛార్జీలు లేవు",
+      cost1: "• గ్లోబల్ పార్ట్స్ ధర",
+      cost2: "• దిగుమతి సుంకం & కస్టమ్స్",
+      cost3: "• ఫ్రైట్ + GST ఇన్వాయిస్",
+      payInr: "INR చెల్లించండి",
+      orderConfirmed: "ఆర్డర్ నిర్ధారించబడింది",
+      forex1: "ఫారెక్స్ వైర్ ప్రారంభం",
+      forex2: "అంతర్జాతీయ చెల్లింపు పూర్తి",
+      badge1: "• ఫారెక్స్ శ్రమ లేదు",
+      badge2: "• సింగిల్ పాయింట్ కాంటాక్ట్",
+      customsTitle: "కస్టమ్స్ & పాటింపు",
+      cust1: "• బిల్ ఆఫ్ ఎంట్రీ దాఖలు",
+      cust2: "• సుంకాలు క్లియర్",
+      cust3: "• DHL/FedEx కోఆర్డినేషన్",
+      compliantTag: "100% పన్ను నిబంధనల పాటింపు",
+      doorstepArrow: "డోర్‌స్టెప్ ఎక్స్‌ప్రెస్",
+      deliveredTitle: "భారతదేశంలో డెలివరీ",
+      deliv1: "ఉత్పత్తి సురక్షితంగా",
+      deliv2: "ల్యాబ్ / ఫ్యాక్టరీకి చేరింది",
+      gstInvoice: "GST టాక్స్ ఇన్వాయిస్ ✓"
+    },
     steps: [
       {
         title: "1. లింక్ లేదా BOM షేర్ చేయండి",
@@ -497,6 +785,22 @@ const procurementI18n: Record<Language, {
       badge: "6-దశల విధానం",
       title: "గ్లోబల్ ప్రోక్యూర్మెంట్ ఎలా పనిచేస్తుంది",
       desc: "అంతర్జాతీయ ప్రొడక్ట్ ఎంపిక నుండి మీ ఇంటి వద్దకు చేరే వరకు సులువైన విధానం.",
+      stepPills: [
+        "01 • లింక్ / BOM పంపండి",
+        "02 • మొత్తం ఖర్చు",
+        "03 • INR లో చెల్లించండి",
+        "04 • గ్లోబల్ కొనుగోలు",
+        "05 • కస్టమ్స్ క్లియరెన్స్",
+        "06 • డోర్‌స్టెప్ డెలివరీ"
+      ],
+      stepFootnotes: [
+        "మద్దతు: Digikey, Mouser, Alibaba, LCSC, OEMలు & BOMలు",
+        "100% పారదర్శక INR ల్యాండెడ్ ధర • దాచిన సుంకాలు లేవు",
+        "RTGS/NEFT/UPI ద్వారా స్థానిక చెల్లింపు • ఫారెక్స్ కార్డ్ అవసరం లేదు",
+        "Byalance అంతర్జాతీయ సరఫరాదారులకు ఫారెక్స్ చెల్లింపు పూర్తి చేస్తుంది",
+        "HSN వర్గీకరణ, ICEGATE బిల్ ఆఫ్ ఎంట్రీ & కొరియర్ క్లియరెన్స్",
+        "100% ITC GST ఇన్వాయిస్‌తో మీ ల్యాబ్/ఆఫీసు వద్దకు డెలివరీ"
+      ],
       steps: [
         { step: 1, title: "ప్రొడక్ట్ లింక్ పంపండి", desc: "అంతర్జాతీయ సరఫరాదారుల లింక్‌లు పంపండి." },
         { step: 2, title: "ధర అంచనా పొందండి", desc: "మేము అన్ని ఖర్చులు మరియు మా ఫీజును లెక్కించి స్పష్టమైన INR ధరను పంపుతాము." },
@@ -505,6 +809,11 @@ const procurementI18n: Record<Language, {
         { step: 5, title: "కస్టమ్స్ క్లియరెన్స్", desc: "మేము కస్టమ్స్ ప్రక్రియ మరియు పన్ను చెల్లింపులను నిర్వహిస్తాము." },
         { step: 6, title: "మీ వద్దకు చేరుతుంది", desc: "జీఎస్టీ ఇన్వాయిస్‌తో ప్రొడక్ట్ నేరుగా మీ వద్దకు చేరుతుంది." }
       ]
+    },
+    quickAction: {
+      title: "దశ 1 ప్రారంభించడానికి సిద్ధంగా ఉన్నారా?",
+      desc: "అన్ని ఖర్చులతో కూడిన INR ధర కోట్ పొందడానికి ప్రొడక్ట్ లింక్ లేదా BOM పంపండి.",
+      button: "వాట్సాప్‌లో లింక్ పంపండి"
     },
     benefits: {
       badge: "ముఖ్య ప్రయోజనాలు",
@@ -525,13 +834,14 @@ const procurementI18n: Record<Language, {
     targetCustomers: {
       cardTitle: "మేము ఎవరికి సేవలు అందిస్తాము",
       cardDesc: "భారతదేశానికి పార్ట్స్, సెన్సార్లు మరియు పరికరాలను దిగుమతి చేసుకోవాలనుకునే టీమ్‌ల కోసం.",
+      footerPrompt: "భారతదేశంలో ప్రత్యేక విడిభాగాలు అవసరమా?",
       speakWithTeam: "ప్రోక్యూర్మెంట్ టీమ్‌తో మాట్లాడండి",
       items: [
         { title: "స్టార్టప్‌లు", desc: "హార్డ్‌వేర్ మరియు డీప్‌టెక్ ఇన్నోవేటర్లు" },
         { title: "R&D ల్యాబ్‌లు", desc: "పరిశోధనా కేంద్రాలు" },
         { title: "రోబోటిక్స్ సంస్థలు", desc: "ఆటోనామస్ సిస్టమ్స్ బిల్డర్లు" },
         { title: "ఎలక్ట్రానిక్స్ కంపెనీలు", desc: "PCB మరియు IoT ప్రొడక్ట్ టీమ్‌లు" },
-        { title: "తయారీదారులు (Manufacturers)", desc: "పరిశ్రమల పరికరాల తయారీదారులు" },
+        { title: "తయారీదారులు", desc: "పరిశ్రమల పరికరాల తయారీదారులు" },
         { title: "ఇండస్ట్రియల్ ఆటోమేషన్", desc: "PLC మరియు సెన్సార్ ఇంటిగ్రేటర్లు" },
         { title: "యూనివర్సిటీలు", desc: "ఇంజనీరింగ్ మరియు సైన్స్ విభాగాలు" },
         { title: "ఇంజనీరింగ్ టీమ్‌లు", desc: "ప్రోటోటైప్ డెవలప్‌మెంట్ టీమ్‌లు" },
@@ -553,14 +863,57 @@ const procurementI18n: Record<Language, {
     }
   },
   mr: {
-    backToServices: "सेवांवर वापस जा",
-    flagshipBadge: "प्रमुख सेवा (Flagship Service)",
+    backToServices: "सेवांवर परत जा",
+    stepLabel: "टप्पा",
+    breadcrumbName: "खरेदी आणि आयात अनुपालन",
+    mainWebsite: "Byalance मुख्य वेबसाइट",
+    mainWebsiteAria: "Byalance मुख्य वेबसाइटला भेट द्या",
+    itcBadge: "100% ITC पात्र GST इनव्हॉइस",
+    trustedCities: "बेंगळुरू, हैदराबाद, पुणे, चेन्नई, दिल्ली-NCR, मुंबई आणि देशभरातील स्टार्टअप्स व लॅब्सद्वारे विश्वसनीय.",
+    flagshipBadge: "प्रमुख सेवा",
     heroTitle: "खरेदी आणि ",
-    heroTitleHighlight: "आयात अनुपालन (Procurement & Import)",
+    heroTitleHighlight: "आयात अनुपालन",
     heroSubtitle: "तुमची आउटसोर्स केलेली जागतिक खरेदी आणि आयात टीम",
-    heroDesc: "सीमा शुल्क कागदपत्रे, परकीय चलन (Forex) वायर ट्रान्सफर आणि आयात विलंबाची चिंता सोडा. फक्त आम्हाला उत्पादनाची लिंक किंवा BOM पाठवा, आम्ही जागतिक खरेदी, सीमा शुल्क clearance हाताळतो आणि वैध GST टॅक्स इनव्हॉइससह तुमच्या दारापर्यंत डिलिव्हरी करतो.",
+    heroDesc: "सीमा शुल्क कागदपत्रे, परकीय चलन (Forex) वायर ट्रान्सफर आणि आयात विलंबाची चिंता सोडा. फक्त आम्हाला उत्पादनाची लिंक किंवा BOM पाठवा, आम्ही जागतिक खरेदी, सीमा शुल्क क्लिअरन्स हाताळतो आणि वैध GST टॅक्स इनव्हॉइससह तुमच्या दारापर्यंत डिलिव्हरी करतो.",
     shareWhatsapp: "व्हॉट्सॲपवर लिंक पाठवा",
     requestQuote: "कोटेशन मिळवा",
+    diagram: {
+      aria1: "खरेदी लिंक शेअर करण्याची प्रक्रिया",
+      aria2: "INR भरणा प्रक्रिया",
+      aria3: "सीमा शुल्क क्लिअरन्स व डिलिव्हरी प्रक्रिया",
+      clientTitle: "ग्राहक (स्टार्टअप / R&D)",
+      sharesLabel: "लिंक किंवा BOM शेअर करा:",
+      bullet1: "• जागतिक पुरवठादार लिंक्स",
+      bullet2: "• पार्ट नंबर / डेटाशीट",
+      bullet3: "• आवश्यक संख्या",
+      urlBom: "URL / BOM",
+      opsTitle: "Byalance ऑपरेशन्स",
+      check1: "सोर्सिंग तपासणी",
+      check2: "HSN वर्गीकरण",
+      check3: "एकूण खर्च अंदाज",
+      calculating: "कोटेशन मोजणी सुरू आहे",
+      breakdownTitle: "अंतिम कोटेशन तपशील",
+      noSurprises: "छुपा खर्च नाही",
+      cost1: "• जागतिक घटक किंमत",
+      cost2: "• आयात शुल्क व कस्टम्स",
+      cost3: "• फ्रेट + GST इनव्हॉइस",
+      payInr: "INR भरा",
+      orderConfirmed: "ऑर्डर निश्चित झाली",
+      forex1: "फॉरेक्स वायर सुरू",
+      forex2: "परदेशी पुरवठादाराला भरणा",
+      badge1: "• फॉरेक्स त्रास नाही",
+      badge2: "• एकल संपर्क केंद्र",
+      customsTitle: "कस्टम्स आणि अनुपालन",
+      cust1: "• बिल ऑफ एंट्री दाखल",
+      cust2: "• शुल्क क्लिअर",
+      cust3: "• DHL/FedEx समन्वय",
+      compliantTag: "100% कर नियम पालन",
+      doorstepArrow: "डोरस्टेप एक्सप्रेस",
+      deliveredTitle: "भारतात डिलिव्हरी पूर्ण",
+      deliv1: "उत्पादन सुरक्षितपणे",
+      deliv2: "लॅब / कारखान्यात पोहोचले",
+      gstInvoice: "GST टॅक्स इनव्हॉइस ✓"
+    },
     steps: [
       {
         title: "1. लिंक किंवा BOM शेअर करा",
@@ -611,6 +964,22 @@ const procurementI18n: Record<Language, {
       badge: "6-टप्प्यांची प्रक्रिया",
       title: "जागतिक खरेदी आणि आयात कसे कार्य करते",
       desc: "आंतरराष्ट्रीय घटक निवडीपासून तुमच्या दारापर्यंत, अत्यंत सोपी प्रक्रिया.",
+      stepPills: [
+        "01 • लिंक / BOM शेअर करा",
+        "02 • एकूण खर्च",
+        "03 • INR मध्ये भरा",
+        "04 • जागतिक खरेदी",
+        "05 • कस्टम्स क्लिअरन्स",
+        "06 • दारापर्यंत डिलिव्हरी"
+      ],
+      stepFootnotes: [
+        "समर्थित: Digikey, Mouser, Alibaba, LCSC, OEMs व BOMs",
+        "100% पारदर्शक INR लँडेड किंमत • कोणतेही छुपे शुल्क नाही",
+        "RTGS/NEFT/UPI द्वारे स्थानिक पेमेंट • फॉरेक्स कार्डची गरज नाही",
+        "Byalance परदेशी पुरवठादाराचे फॉरेक्स पेमेंट पूर्ण करते",
+        "HSN वर्गीकरण, ICEGATE बिल ऑफ एंट्री व कुरियर क्लिअरन्स",
+        "100% ITC GST टॅक्स इनव्हॉइससह लॅब/ऑफिसमध्ये डिलिव्हरी"
+      ],
       steps: [
         { step: 1, title: "उत्पादन लिंक पाठवा", desc: "जागतिक पुरवठादारांच्या लिंक्स पाठवा." },
         { step: 2, title: "कोटेशन मिळवा", desc: "आम्ही सर्व खर्च आणि आमचे शुल्क मोजून स्पष्ट INR कोटेशन पाठवतो." },
@@ -619,6 +988,11 @@ const procurementI18n: Record<Language, {
         { step: 5, title: "कस्टम्स क्लिअरन्स", desc: "आम्ही सीमा शुल्क प्रक्रिया आणि शुल्क भरणा हाताळतो." },
         { step: 6, title: "दारापर्यंत पोहोचते", desc: "जीएसटी इनव्हॉइससह उत्पादन थेट तुमच्या हातात पोहोचते." }
       ]
+    },
+    quickAction: {
+      title: "टप्पा 1 सुरू करण्यासाठी तयार आहात?",
+      desc: "सर्व खर्चांसह INR मधील लँडेड कोटेशन मिळवण्यासाठी उत्पादनाची लिंक किंवा BOM पाठवा.",
+      button: "व्हॉट्सॲपवर लिंक शेअर करा"
     },
     benefits: {
       badge: "प्रमुख फायदे",
@@ -639,13 +1013,14 @@ const procurementI18n: Record<Language, {
     targetCustomers: {
       cardTitle: "आम्ही कोणाला सेवा देतो",
       cardDesc: "भारतात सुटे भाग, सेन्सर्स आणि उपकरणे आयात करू इच्छिणाऱ्या टीम्ससाठी.",
+      footerPrompt: "भारतात कस्टम सुटे भाग हवे आहेत?",
       speakWithTeam: "खरेदी टीमशी बोला",
       items: [
         { title: "स्टार्टअप्स", desc: "हार्डवेअर आणि डीपटेक इनोव्हेटर्स" },
         { title: "R&D लॅब्स", desc: "संशोधन केंद्रे" },
         { title: "रोबोटिक्स कंपन्या", desc: "स्वायत्त प्रणाली उत्पादक" },
         { title: "इलेक्ट्रॉनिक्स कंपन्या", desc: "PCB आणि IoT प्रॉडक्ट टीम्स" },
-        { title: "उत्पादक (Manufacturers)", desc: "औद्योगिक उपकरण उत्पादक" },
+        { title: "उत्पादक", desc: "औद्योगिक उपकरण उत्पादक" },
         { title: "इंडस्ट्रियल ऑटोमेशन", desc: "PLC आणि सेन्सर इंटिग्रेटर्स" },
         { title: "विद्यापीठे", desc: "अभियांत्रिकी व विज्ञान विभाग" },
         { title: "इंजिनिअरिंग टीम्स", desc: "प्रोटोटाइप विकास टीम्स" },
@@ -668,13 +1043,56 @@ const procurementI18n: Record<Language, {
   },
   ta: {
     backToServices: "சேவைகளுக்குத் திரும்பு",
-    flagshipBadge: "முதன்மை சேவை (Flagship Service)",
+    stepLabel: "படி",
+    breadcrumbName: "கொள்முதல் மற்றும் இறக்குமதி இணக்கம்",
+    mainWebsite: "Byalance முதன்மை இணையதளம்",
+    mainWebsiteAria: "Byalance முதன்மை தளத்திற்குச் செல்லவும்",
+    itcBadge: "100% ITC தகுதியான GST இன்வாய்ஸ்கள்",
+    trustedCities: "பெங்களூரு, ஹைதராபாத், புனே, சென்னை, டெல்லி-NCR, மும்பை மற்றும் நாடு முழுவதும் உள்ள ஸ்டார்ட்அப்கள் மற்றும் ஆய்வகங்களால் நம்பப்படுகிறது.",
+    flagshipBadge: "முதன்மை சேவை",
     heroTitle: "கொள்முதல் மற்றும் ",
-    heroTitleHighlight: "இறக்குமதி இணக்கம் (Procurement & Import)",
+    heroTitleHighlight: "இறக்குமதி இணக்கம்",
     heroSubtitle: "உங்கள் உலகளாவிய கொள்முதல் மற்றும் இறக்குமதி குழு",
     heroDesc: "சுங்க ஆவணங்கள், சர்வதேச அந்நிய செலாவணி கொடுப்பனவுகள் மற்றும் இறக்குமதி தாமதங்கள் பற்றி கவலைப்பட வேண்டாம். எங்களுக்கு தயாரிப்பு லிங்க் அனுப்பவும், நாங்கள் உலகளாவிய கொள்முதல், சுங்க இணக்கத்தை கையாண்டு செல்லுபடியாகும் GST வரி இன்வாய்ஸுடன் உங்கள் வாசலில் விநியோகிக்கிறோம்.",
     shareWhatsapp: "வாட்ஸ்அப்பில் லிங்க் அனுப்பவும்",
     requestQuote: "விலை விவரம் கேட்கவும்",
+    diagram: {
+      aria1: "கொள்முதல் லிங்க் பகிர்வு செயல்முறை",
+      aria2: "INR கட்டண செயல்முறை",
+      aria3: "சுங்க அனுமதி மற்றும் விநியோக செயல்முறை",
+      clientTitle: "வாடிக்கையாளர் (ஸ்டார்ட்அப் / R&D)",
+      sharesLabel: "லிங்க் அல்லது BOM பகிரவும்:",
+      bullet1: "• உலகளாவிய சப்ளையர் லிங்க்கள்",
+      bullet2: "• பகுதி எண்கள் / டேட்டாஷீட்",
+      bullet3: "• தேவையான அளவு",
+      urlBom: "URL / BOM",
+      opsTitle: "Byalance செயல்பாடுகள்",
+      check1: "சோர்சிங் சரிபார்ப்பு",
+      check2: "HSN வகைப்பாடு",
+      check3: "மொத்த செலவு மதிப்பீடு",
+      calculating: "விலை கணக்கிடப்படுகிறது",
+      breakdownTitle: "இறுதி விலை விவரம்",
+      noSurprises: "மறைமுக கட்டணம் இல்லை",
+      cost1: "• உலகளாவிய பாகம் விலை",
+      cost2: "• இறக்குமதி தீர்வை & சுங்கம்",
+      cost3: "• சரக்கு + GST இன்வாய்ஸ்",
+      payInr: "INR செலுத்தவும்",
+      orderConfirmed: "ஆர்டர் உறுதிசெய்யப்பட்டது",
+      forex1: "ஃபாரெக்ஸ் பரிமாற்றம் தொடக்கம்",
+      forex2: "வெளிநாட்டு சப்ளையருக்கு கட்டணம்",
+      badge1: "• ஃபாரெக்ஸ் சிரமம் இல்லை",
+      badge2: "• ஒரே தொடர்பு மையம்",
+      customsTitle: "சுங்கம் & இணக்கம்",
+      cust1: "• பில் ஆஃப் என்ட்ரி தாக்கல்",
+      cust2: "• தீர்வை அனுமதி",
+      cust3: "• DHL/FedEx ஒருங்கிணைப்பு",
+      compliantTag: "100% வரி இணக்கம்",
+      doorstepArrow: "வீட்டு வாசல் எக்ஸ்பிரஸ்",
+      deliveredTitle: "இந்தியாவில் விநியோகம்",
+      deliv1: "தயாரிப்பு பாதுகாப்பாக",
+      deliv2: "ஆய்வகம் / ஆலைக்கு வந்தது",
+      gstInvoice: "GST வரி இன்வாய்ஸ் ✓"
+    },
     steps: [
       {
         title: "1. லிங்க் அல்லது BOM அனுப்பவும்",
@@ -725,6 +1143,22 @@ const procurementI18n: Record<Language, {
       badge: "6-படி நிலை செயல்முறை",
       title: "உலகளாவிய கொள்முதல் எவ்வாறு செயல்படுகிறது",
       desc: "தயாரிப்பு தேர்வில் இருந்து உங்கள் வீட்டு வாசல் வரை, மிகவும் எளிய முறைகள்.",
+      stepPills: [
+        "01 • லிங்க் / BOM அனுப்பவும்",
+        "02 • மொத்த செலவு",
+        "03 • INR இல் செலுத்தவும்",
+        "04 • உலகளாவிய கொள்முதல்",
+        "05 • சுங்க அனுமதி",
+        "06 • வீட்டு வாசலில் விநியோகம்"
+      ],
+      stepFootnotes: [
+        "ஆதரிக்கப்படுபவை: Digikey, Mouser, Alibaba, LCSC, OEMs & BOMs",
+        "100% வெளிப்படையான INR விலை • மறைமுக தீர்வை இல்லை",
+        "RTGS/NEFT/UPI மூலம் உள்ளூர் கட்டணம் • ஃபாரெக்ஸ் கார்டு தேவையில்லை",
+        "Byalance வெளிநாட்டு சப்ளையருக்கான ஃபாரெக்ஸ் கட்டணத்தை முடிக்கிறது",
+        "HSN வகைப்பாடு, ICEGATE பில் ஆஃப் என்ட்ரி & கூரியர் அனுமதி",
+        "100% ITC GST வரி இன்வாய்ஸுடன் ஆய்வகம்/அலுவலகத்தில் விநியோகம்"
+      ],
       steps: [
         { step: 1, title: "தயாரிப்பு லிங்க் அனுப்பவும்", desc: "சர்வதேச விநியோகஸ்தர்களின் லிங்க்களை அனுப்பவும்." },
         { step: 2, title: "விலை விவரம் பெறவும்", desc: "அனைத்து செலவுகள் மற்றும் எங்கள் கட்டணத்தைக் கணக்கிட்டு தெளிவான INR விலையை அனுப்புகிறோம்." },
@@ -733,6 +1167,11 @@ const procurementI18n: Record<Language, {
         { step: 5, title: "சுங்க அனுமதி", desc: "சுங்க செயல்முறைகள் மற்றும் வரி செலுத்தலை நாங்கள் கையாளுகிறோம்." },
         { step: 6, title: "உங்களை வந்தடையும்", desc: "ஜிஎஸ்டி இன்வாய்ஸுடன் தயாரிப்பு நேரடியாக உங்களிடம் வருகிறது." }
       ]
+    },
+    quickAction: {
+      title: "படி 1 தொடங்க தயாரா?",
+      desc: "அனைத்து செலவுகளும் அடங்கிய INR விலை விவரம் பெற தயாரிப்பு லிங்க் அல்லது BOM அனுப்பவும்.",
+      button: "வாட்ஸ்அப்பில் லிங்க் பகிரவும்"
     },
     benefits: {
       badge: "முக்கிய நன்மைகள்",
@@ -753,6 +1192,7 @@ const procurementI18n: Record<Language, {
     targetCustomers: {
       cardTitle: "நாங்கள் யாருக்கு சேவை செய்கிறோம்",
       cardDesc: "இந்தியாவிற்கு பாகங்கள், சென்சார்கள் மற்றும் உபகரணங்களை இறக்குமதி செய்ய விரும்பும் குழுக்களுக்கு.",
+      footerPrompt: "இந்தியாவில் பிரத்யேக பாகங்கள் தேவையா?",
       speakWithTeam: "கொள்முதல் குழுவுடன் பேசவும்",
       items: [
         { title: "ஸ்டார்ட்அப்கள்", desc: "வன்பொருள் மற்றும் தொழில்நுட்ப கண்டுபிடிப்பாளர்கள்" },
@@ -786,41 +1226,42 @@ function ProcurementIllustration({ lang }: { lang: Language }) {
   const [activeStep, setActiveStep] = useState(0);
   const data = procurementI18n[lang] || procurementI18n.en;
   const stepsData = data.steps;
+  const d = data.diagram;
 
   const steps = [
     {
       title: stepsData[0].title,
       desc: stepsData[0].desc,
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="Procurement Link Sharing Flow">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={d.aria1}>
           <rect width="440" height="220" rx="16" fill="#FFFBEB" />
           <g transform="translate(15, 15)">
             <rect width="410" height="190" rx="12" fill="#FFFFFF" stroke="#FDE68A" strokeWidth="1" />
             <rect width="410" height="30" rx="12" fill="#D97706" />
             <text x="15" y="19" fontSize="10" fontWeight="bold" fill="#FFFFFF">{stepsData[0].stageLabel}</text>
             
-            <g transform="translate(20, 50)" fontSize="8.5" fill="#1E293B">
+            <g transform="translate(20, 50)" fontSize="8" fill="#1E293B">
               <rect width="140" height="110" rx="8" fill="#FFFBEB" stroke="#FCD34D" />
-              <text x="10" y="20" fontWeight="bold" fill="#B45309" fontSize="9">Client (Startup / R&D)</text>
-              <text x="10" y="45" fill="#64748B">Shares Link or BOM:</text>
-              <text x="10" y="60" fontWeight="bold" fill="#D97706">• Global Supplier Links</text>
-              <text x="10" y="75" fontWeight="bold" fill="#D97706">• Part Numbers / Datasheets</text>
-              <text x="10" y="90" fontWeight="bold" fill="#D97706">• Target Quantities</text>
+              <text x="10" y="20" fontWeight="bold" fill="#B45309" fontSize="8.5">{d.clientTitle}</text>
+              <text x="10" y="45" fill="#64748B">{d.sharesLabel}</text>
+              <text x="10" y="60" fontWeight="bold" fill="#D97706">{d.bullet1}</text>
+              <text x="10" y="75" fontWeight="bold" fill="#D97706">{d.bullet2}</text>
+              <text x="10" y="90" fontWeight="bold" fill="#D97706">{d.bullet3}</text>
 
               {/* Arrow */}
               <g transform="translate(150, 45)">
                 <line x1="0" y1="10" x2="60" y2="10" stroke="#D97706" strokeWidth="2.5" strokeDasharray="4 2" />
                 <polygon points="60,6 68,10 60,14" fill="#D97706" />
-                <text x="34" y="0" fontSize="7.5" fontWeight="black" fill="#D97706" textAnchor="middle">URL / BOM</text>
+                <text x="34" y="0" fontSize="7.5" fontWeight="black" fill="#D97706" textAnchor="middle">{d.urlBom}</text>
               </g>
 
               <rect x="230" y="0" width="140" height="110" rx="8" fill="#EFF6FF" stroke="#BFDBFE" />
-              <text x="240" y="20" fontWeight="bold" fill="#1E40AF" fontSize="9">Byalance Operations</text>
-              <text x="240" y="45" fill="#475569">Sourcing check</text>
-              <text x="240" y="60" fill="#475569">HSN classification</text>
-              <text x="240" y="75" fill="#475569">Landed cost estimation</text>
+              <text x="240" y="20" fontWeight="bold" fill="#1E40AF" fontSize="8.5">{d.opsTitle}</text>
+              <text x="240" y="45" fill="#475569">{d.check1}</text>
+              <text x="240" y="60" fill="#475569">{d.check2}</text>
+              <text x="240" y="75" fill="#475569">{d.check3}</text>
               <rect x="240" y="88" width="120" height="14" rx="3" fill="#2563EB" />
-              <text x="300" y="98" fontSize="7" fontWeight="bold" fill="#FFFFFF" textAnchor="middle">CALCULATING QUOTE</text>
+              <text x="300" y="98" fontSize="6.8" fontWeight="bold" fill="#FFFFFF" textAnchor="middle">{d.calculating}</text>
             </g>
           </g>
         </svg>
@@ -830,34 +1271,34 @@ function ProcurementIllustration({ lang }: { lang: Language }) {
       title: stepsData[1].title,
       desc: stepsData[1].desc,
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="Landed Cost INR Payment Flow">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={d.aria2}>
           <rect width="440" height="220" rx="16" fill="#ECFDF5" />
           <g transform="translate(15, 15)">
             <rect width="410" height="190" rx="12" fill="#FFFFFF" stroke="#D1FAE5" strokeWidth="1" />
             <rect width="410" height="30" rx="12" fill="#047857" />
             <text x="15" y="19" fontSize="10" fontWeight="bold" fill="#FFFFFF">{stepsData[1].stageLabel}</text>
             
-            <g transform="translate(20, 50)" fontSize="8.5" fill="#1E293B">
+            <g transform="translate(20, 50)" fontSize="8" fill="#1E293B">
               <rect width="140" height="110" rx="8" fill="#ECFDF5" stroke="#A7F3D0" />
-              <text x="10" y="20" fontWeight="bold" fill="#065F46" fontSize="9">Final Quote Breakdown</text>
-              <text x="10" y="42" fill="#047857" fontSize="8" fontWeight="bold">NO HIDDEN SURPRISES</text>
-              <text x="10" y="58" fill="#475569">• Global Component Cost</text>
-              <text x="10" y="72" fill="#475569">• Import Duty & Customs</text>
-              <text x="10" y="86" fill="#475569">• Freight + GST Invoice</text>
+              <text x="10" y="20" fontWeight="bold" fill="#065F46" fontSize="8.5">{d.breakdownTitle}</text>
+              <text x="10" y="42" fill="#047857" fontSize="7.5" fontWeight="bold">{d.noSurprises}</text>
+              <text x="10" y="58" fill="#475569">{d.cost1}</text>
+              <text x="10" y="72" fill="#475569">{d.cost2}</text>
+              <text x="10" y="86" fill="#475569">{d.cost3}</text>
 
               {/* Arrow */}
               <g transform="translate(150, 45)">
                 <line x1="0" y1="10" x2="60" y2="10" stroke="#059669" strokeWidth="2.5" strokeDasharray="4 2" />
                 <polygon points="60,6 68,10 60,14" fill="#059669" />
-                <text x="34" y="0" fontSize="7.5" fontWeight="black" fill="#059669" textAnchor="middle">Pay INR</text>
+                <text x="34" y="0" fontSize="7.5" fontWeight="black" fill="#059669" textAnchor="middle">{d.payInr}</text>
               </g>
 
               <rect x="230" y="0" width="140" height="110" rx="8" fill="#F8FAFC" stroke="#E2E8F0" />
-              <text x="240" y="20" fontWeight="bold" fill="#1E293B" fontSize="9">Order Confirmed</text>
-              <text x="240" y="45" fill="#475569">Forex wire initiated</text>
-              <text x="240" y="60" fill="#475569">International supplier paid</text>
-              <text x="240" y="75" fontWeight="bold" fill="#059669">• Zero Forex Friction</text>
-              <text x="240" y="90" fontWeight="bold" fill="#059669">• Single Point Contact</text>
+              <text x="240" y="20" fontWeight="bold" fill="#1E293B" fontSize="8.5">{d.orderConfirmed}</text>
+              <text x="240" y="45" fill="#475569">{d.forex1}</text>
+              <text x="240" y="60" fill="#475569">{d.forex2}</text>
+              <text x="240" y="75" fontWeight="bold" fill="#059669">{d.badge1}</text>
+              <text x="240" y="90" fontWeight="bold" fill="#059669">{d.badge2}</text>
             </g>
           </g>
         </svg>
@@ -867,34 +1308,34 @@ function ProcurementIllustration({ lang }: { lang: Language }) {
       title: stepsData[2].title,
       desc: stepsData[2].desc,
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="Customs Clearance & Doorstep Delivery Flow">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={d.aria3}>
           <rect width="440" height="220" rx="16" fill="#EFF6FF" />
           <g transform="translate(15, 15)">
             <rect width="410" height="190" rx="12" fill="#FFFFFF" stroke="#DBEAFE" strokeWidth="1" />
             <rect width="410" height="30" rx="12" fill="#1D4ED8" />
             <text x="15" y="19" fontSize="10" fontWeight="bold" fill="#FFFFFF">{stepsData[2].stageLabel}</text>
             
-            <g transform="translate(20, 50)" fontSize="8.5" fill="#1E293B">
+            <g transform="translate(20, 50)" fontSize="8" fill="#1E293B">
               <rect width="140" height="110" rx="8" fill="#EFF6FF" stroke="#BFDBFE" />
-              <text x="10" y="20" fontWeight="bold" fill="#1E40AF" fontSize="9">Customs & Compliance</text>
-              <text x="10" y="45" fill="#64748B">• Bill of Entry filed</text>
-              <text x="10" y="60" fill="#64748B">• Duties cleared</text>
-              <text x="10" y="75" fill="#64748B">• DHL/FedEx coordination</text>
-              <text x="10" y="90" fontWeight="bold" fill="#1D4ED8">100% Tax Compliant</text>
+              <text x="10" y="20" fontWeight="bold" fill="#1E40AF" fontSize="8.5">{d.customsTitle}</text>
+              <text x="10" y="45" fill="#64748B">{d.cust1}</text>
+              <text x="10" y="60" fill="#64748B">{d.cust2}</text>
+              <text x="10" y="75" fill="#64748B">{d.cust3}</text>
+              <text x="10" y="90" fontWeight="bold" fill="#1D4ED8">{d.compliantTag}</text>
 
               {/* Arrow */}
               <g transform="translate(150, 45)">
                 <line x1="0" y1="10" x2="60" y2="10" stroke="#2563EB" strokeWidth="2.5" strokeDasharray="4 2" />
                 <polygon points="60,6 68,10 60,14" fill="#2563EB" />
-                <text x="34" y="0" fontSize="7" fontWeight="black" fill="#2563EB" textAnchor="middle">Doorstep Express</text>
+                <text x="34" y="0" fontSize="7" fontWeight="black" fill="#2563EB" textAnchor="middle">{d.doorstepArrow}</text>
               </g>
 
               <rect x="230" y="0" width="140" height="110" rx="8" fill="#F8FAFC" stroke="#E2E8F0" />
-              <text x="240" y="20" fontWeight="bold" fill="#1E293B" fontSize="9">Delivered in India</text>
-              <text x="240" y="45" fill="#475569">Product safely delivered</text>
-              <text x="240" y="60" fill="#475569">to lab / factory door.</text>
+              <text x="240" y="20" fontWeight="bold" fill="#1E293B" fontSize="8.5">{d.deliveredTitle}</text>
+              <text x="240" y="45" fill="#475569">{d.deliv1}</text>
+              <text x="240" y="60" fill="#475569">{d.deliv2}</text>
               <rect x="240" y="75" width="120" height="24" rx="4" fill="#10B981" />
-              <text x="300" y="89" fontSize="8" fontWeight="bold" fill="#FFFFFF" textAnchor="middle">GST TAX INVOICE ✓</text>
+              <text x="300" y="89" fontSize="7.5" fontWeight="bold" fill="#FFFFFF" textAnchor="middle">{d.gstInvoice}</text>
             </g>
           </g>
         </svg>
@@ -926,7 +1367,7 @@ function ProcurementIllustration({ lang }: { lang: Language }) {
                   : "bg-slate-50 text-slate-500 hover:bg-slate-100"
               }`}
             >
-              Step {idx + 1}
+              {data.stepLabel} {idx + 1}
             </button>
           ))}
         </div>
@@ -938,10 +1379,13 @@ function ProcurementIllustration({ lang }: { lang: Language }) {
 }
 
 export default function Procurement() {
-  const { language } = useLanguage();
+  const { language, t } = useLanguage();
   const currentLang = (language as Language) in procurementI18n ? (language as Language) : 'en';
   const data = procurementI18n[currentLang];
   const isProcure = isProcureSubdomain();
+  const localizedFaqs = getLocalizedFAQs('procurement', currentLang);
+  const localizedFaqTitle = getLocalizedFAQTitle('procurement', currentLang);
+  const backText = t.common?.backToServices || data.backToServices;
 
   const [activeFaq, setActiveFaq] = useState<number | null>(null);
 
@@ -990,8 +1434,8 @@ export default function Procurement() {
       />
       <BreadcrumbSchema
         items={[
-          { name: "Home", url: isProcure ? "https://byalance.in" : "/" },
-          { name: "Procurement & Import Compliance", url: isProcure ? "https://procure.byalance.in" : "/services/procurement-import-compliance" }
+          { name: t.nav?.home || "Home", url: isProcure ? "https://byalance.in" : "/" },
+          { name: data.breadcrumbName, url: isProcure ? "https://procure.byalance.in" : "/services/procurement-import-compliance" }
         ]}
       />
       
@@ -1006,16 +1450,16 @@ export default function Procurement() {
                 <a
                   href="https://byalance.in"
                   className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 text-xs font-bold text-slate-700 hover:text-amber-700 bg-white border border-slate-200 hover:bg-slate-50 rounded-xl transition-all shadow-sm hover:shadow-md"
-                  aria-label="Visit Byalance Main Site"
+                  aria-label={data.mainWebsiteAria}
                 >
-                  <ArrowLeft className="w-3.5 h-3.5" /> Byalance Main Website
+                  <ArrowLeft className="w-3.5 h-3.5" /> {data.mainWebsite}
                 </a>
               ) : (
                 <Link
                   to="/#services"
                   className="inline-flex items-center justify-center w-10 h-10 text-amber-600 hover:text-amber-700 bg-white border border-slate-100 hover:bg-slate-50 rounded-xl transition-all shadow-sm hover:shadow-md"
-                  aria-label={data.backToServices}
-                  title={data.backToServices}
+                  aria-label={backText}
+                  title={backText}
                 >
                   <ArrowLeft className="w-5 h-5" />
                 </Link>
@@ -1029,7 +1473,7 @@ export default function Procurement() {
                     <Sparkles className="w-3.5 h-3.5 text-amber-600" /> {data.flagshipBadge}
                   </span>
                   <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">
-                    <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" /> 100% ITC Eligible GST Invoices
+                    <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" /> {data.itcBadge}
                   </span>
                 </div>
                 <h1 className="text-4xl md:text-5xl font-display font-black text-slate-900 tracking-tight leading-none mb-4">
@@ -1062,7 +1506,7 @@ export default function Procurement() {
 
                 <div className="flex items-center gap-2 text-xs font-medium text-slate-500 pt-2">
                   <MapPin className="w-3.5 h-3.5 text-amber-600 shrink-0" />
-                  <span>Trusted by startups & labs in <strong>Bengaluru, Hyderabad, Pune, Chennai, Delhi-NCR, Mumbai</strong> & nationwide.</span>
+                  <span>{data.trustedCities}</span>
                 </div>
               </div>
               
@@ -1209,7 +1653,7 @@ export default function Procurement() {
                       badgeBg: "bg-amber-50/90 text-amber-800 border-amber-200/80",
                       dotBg: "bg-amber-500",
                       glow: "hover:border-amber-400/80 hover:shadow-2xl hover:shadow-amber-500/10",
-                      pillText: "01 • Share Link / BOM",
+                      pillText: data.howItWorks.stepPills[0],
                       iconBg: "from-amber-500 to-orange-500",
                       ringColor: "ring-amber-200"
                     },
@@ -1218,7 +1662,7 @@ export default function Procurement() {
                       badgeBg: "bg-blue-50/90 text-blue-800 border-blue-200/80",
                       dotBg: "bg-blue-500",
                       glow: "hover:border-blue-400/80 hover:shadow-2xl hover:shadow-blue-500/10",
-                      pillText: "02 • Landed Cost",
+                      pillText: data.howItWorks.stepPills[1],
                       iconBg: "from-blue-500 to-indigo-600",
                       ringColor: "ring-blue-200"
                     },
@@ -1227,7 +1671,7 @@ export default function Procurement() {
                       badgeBg: "bg-emerald-50/90 text-emerald-800 border-emerald-200/80",
                       dotBg: "bg-emerald-500",
                       glow: "hover:border-emerald-400/80 hover:shadow-2xl hover:shadow-emerald-500/10",
-                      pillText: "03 • Pay in INR",
+                      pillText: data.howItWorks.stepPills[2],
                       iconBg: "from-emerald-500 to-teal-600",
                       ringColor: "ring-emerald-200"
                     },
@@ -1236,7 +1680,7 @@ export default function Procurement() {
                       badgeBg: "bg-purple-50/90 text-purple-800 border-purple-200/80",
                       dotBg: "bg-purple-500",
                       glow: "hover:border-purple-400/80 hover:shadow-2xl hover:shadow-purple-500/10",
-                      pillText: "04 • Global Purchase",
+                      pillText: data.howItWorks.stepPills[3],
                       iconBg: "from-purple-500 to-indigo-600",
                       ringColor: "ring-purple-200"
                     },
@@ -1245,7 +1689,7 @@ export default function Procurement() {
                       badgeBg: "bg-sky-50/90 text-sky-800 border-sky-200/80",
                       dotBg: "bg-sky-500",
                       glow: "hover:border-sky-400/80 hover:shadow-2xl hover:shadow-sky-500/10",
-                      pillText: "05 • Customs Clearance",
+                      pillText: data.howItWorks.stepPills[4],
                       iconBg: "from-sky-500 to-blue-600",
                       ringColor: "ring-sky-200"
                     },
@@ -1254,7 +1698,7 @@ export default function Procurement() {
                       badgeBg: "bg-teal-50/90 text-teal-800 border-teal-200/80",
                       dotBg: "bg-emerald-500",
                       glow: "hover:border-emerald-400/80 hover:shadow-2xl hover:shadow-emerald-500/10",
-                      pillText: "06 • Doorstep Delivery",
+                      pillText: data.howItWorks.stepPills[5],
                       iconBg: "from-teal-500 to-emerald-600",
                       ringColor: "ring-emerald-200"
                     }
@@ -1344,12 +1788,7 @@ export default function Procurement() {
                           <div className={`pt-3.5 border-t border-slate-100 flex items-center text-xs font-semibold text-slate-500 ${isEven ? "md:justify-end" : "md:justify-start"} gap-2`}>
                             <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                             <span className="text-slate-600">
-                              {idx === 0 && "Supported: Digikey, Mouser, Alibaba, LCSC, OEMs & BOMs"}
-                              {idx === 1 && "100% transparent INR landed price • Zero hidden duties"}
-                              {idx === 2 && "Pay locally via RTGS/NEFT/UPI • No forex card needed"}
-                              {idx === 3 && "Byalance completes international vendor forex settlement"}
-                              {idx === 4 && "HSN classification, ICEGATE Bill of Entry & courier clearance"}
-                              {idx === 5 && "Delivered to your lab/office with 100% ITC GST Tax Invoice"}
+                              {data.howItWorks.stepFootnotes[idx]}
                             </span>
                           </div>
                         </motion.div>
@@ -1380,10 +1819,10 @@ export default function Procurement() {
                 </div>
                 <div>
                   <h4 className="text-xl md:text-2xl font-bold font-display text-white">
-                    Ready to start Step 1?
+                    {data.quickAction.title}
                   </h4>
                   <p className="text-slate-300 text-xs sm:text-sm mt-1 max-w-lg">
-                    Share a product link or Bill of Materials to receive your all-inclusive landed quote in INR.
+                    {data.quickAction.desc}
                   </p>
                 </div>
               </div>
@@ -1397,7 +1836,7 @@ export default function Procurement() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs uppercase tracking-wider shadow-lg hover:shadow-amber-500/30 transition-all cursor-pointer"
                 >
-                  <span>Share Link on WhatsApp</span>
+                  <span>{data.quickAction.button}</span>
                   <ArrowUpRight className="w-4 h-4" />
                 </motion.a>
               </div>
@@ -1452,7 +1891,7 @@ export default function Procurement() {
                 </div>
 
                 <div className="mt-8 pt-6 border-t border-white/20 flex flex-col sm:flex-row items-center justify-between gap-4">
-                  <p className="text-xs font-bold text-amber-100">{data.targetCustomers.cardTitle}</p>
+                  <p className="text-xs font-bold text-amber-100">{data.targetCustomers.footerPrompt}</p>
                   <a
                     href="https://wa.me/917406296116"
                     target="_blank"
@@ -1483,7 +1922,7 @@ export default function Procurement() {
             </div>
 
             <div className="space-y-4">
-              {procurementFAQs.map((faq, idx) => {
+              {localizedFaqs.map((faq, idx) => {
                 const isOpen = activeFaq === idx;
                 return (
                   <div
@@ -1551,7 +1990,7 @@ export default function Procurement() {
       </div>
       
       {/* Dynamic JSON-LD structured data for indexers and crawlers */}
-      <FAQSchema faqs={procurementFAQs} title="Frequently Asked Questions: Byalance Global Procurement & Import" />
+      <FAQSchema faqs={localizedFaqs} title={localizedFaqTitle} />
     </>
   );
 }

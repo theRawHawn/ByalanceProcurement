@@ -25,11 +25,11 @@ export default function Navbar() {
   const isProcure = isProcureSubdomain();
 
   const navLinks = isProcure ? [
-    { name: "Overview", href: "#" },
-    { name: "What We Import", href: "#import-categories" },
-    { name: "Landed Cost", href: "#landed-cost-teardown" },
-    { name: "How It Works", href: "#how-it-works" },
-    { name: "FAQs", href: "#faqs" },
+    { name: (t.nav as any).procureOverview || "Overview", href: "#" },
+    { name: (t.nav as any).procureWhatWeImport || "What We Import", href: "#import-categories" },
+    { name: (t.nav as any).procureLandedCost || "Landed Cost", href: "#landed-cost-teardown" },
+    { name: (t.nav as any).procureHowItWorks || "How It Works", href: "#how-it-works" },
+    { name: (t.nav as any).procureFaqs || "FAQs", href: "#faqs" },
   ] : [
     { name: t.nav.home, href: '/' },
     { name: t.nav.about, href: '/#about' },
@@ -133,7 +133,7 @@ export default function Navbar() {
             className="flex items-center gap-2 bg-green-600 text-white px-6 py-2.5 rounded-xl hover:bg-green-600 transition-all shadow-md shadow-green-100 font-bold ml-2"
           >
             <WhatsAppIcon className="w-5 h-5" />
-            <span>WhatsApp</span>
+            <span>{(t.nav as any).whatsappButton || "WhatsApp"}</span>
           </a>
         </div>
 
@@ -169,7 +169,7 @@ export default function Navbar() {
               ))}
               
               <div className="py-4 border-b border-zinc-50">
-                <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-4 px-2">Select Language</p>
+                <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-4 px-2">{(t.nav as any).selectLanguage || "Select Language"}</p>
                 <div className="grid grid-cols-3 gap-2">
                   {languages.map((lang) => (
                     <button
@@ -197,7 +197,7 @@ export default function Navbar() {
                 className="flex items-center justify-center gap-2 bg-green-500 text-white py-4 rounded-2xl mt-4 font-bold shadow-lg shadow-green-100"
               >
                 <WhatsAppIcon className="w-5 h-5" />
-                <span>WhatsApp Now</span>
+                <span>{t.hero.whatsappNow || "WhatsApp Now"}</span>
               </a>
             </div>
           </motion.div>

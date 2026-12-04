@@ -1,5 +1,6 @@
 
 import React from 'react';
+import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 
 export default function DataHandlingPage() {
@@ -18,38 +19,68 @@ export default function DataHandlingPage() {
             <p className="text-sm text-gray-600 mb-6">
               <strong>Effective Date:</strong> 1 June 2026
               <br />
-              <strong>Last Updated:</strong> 1 June 2026
+              <strong>Last Updated:</strong> 3 December 2026
             </p>
             <p className="text-gray-700">
               This Data Handling Policy describes the specific practices Byalance follows when collecting, processing, storing, and disposing of client financial and business data. It is intended to give clients full clarity and confidence in how their sensitive information is managed.
             </p>
 
             <h2 className="text-2xl font-semibold text-blue-600 mt-8 mb-4">1. Scope</h2>
-            <p className="text-gray-700">This policy applies to all data shared with Byalance by clients in connection with:</p>
+            <p className="text-gray-700">This policy applies to all data shared with Byalance by clients and prospective clients in connection with:</p>
             <ul className="list-disc list-inside text-gray-700">
+              <li>Global procurement and import compliance</li>
+              <li>Employer of Record (EOR) services</li>
               <li>Accounting and bookkeeping services</li>
               <li>GST filing and compliance</li>
               <li>TDS returns and management</li>
               <li>Payroll processing</li>
               <li>ITR filing and tax advisory</li>
+              <li>Website consultation and compliance enquiries</li>
             </ul>
-            <p className="text-gray-700 mt-4">It covers data shared via WhatsApp, email, physical documents, or any other channel.</p>
+            <p className="text-gray-700 mt-4">It covers data shared via our website enquiry form, WhatsApp, email, physical documents, or any other channel.</p>
 
             <h2 className="text-2xl font-semibold text-blue-600 mt-8 mb-4">2. Data Collection Standards</h2>
             <h3 className="text-xl font-semibold text-blue-600 mt-6 mb-3">2.1 Minimum Necessary Data</h3>
-            <p className="text-gray-700">We collect only the data required to perform the specific service you have engaged us for. We do not request documents or information beyond what is operationally necessary.</p>
+            <p className="text-gray-700">We collect only the data required to respond to your enquiry or perform the specific service you have engaged us for. We do not request documents or information beyond what is operationally necessary.</p>
             <h3 className="text-xl font-semibold text-blue-600 mt-6 mb-3">2.2 How You Share Data with Us</h3>
-            <p className="text-gray-700">Clients typically share data through:</p>
+            <p className="text-gray-700">Clients and prospective clients typically share data through:</p>
             <ul className="list-disc list-inside text-gray-700">
+              <li><strong>Website Enquiry Form</strong>: contact and enquiry details submitted directly on our website with explicit DPDP consent</li>
               <li><strong>WhatsApp Business</strong>: invoices, bank statements, vouchers in image or PDF format</li>
               <li><strong>Email</strong>: documents, reports, and authorisation letters</li>
               <li><strong>Shared folders</strong>: for bulk document uploads (Google Drive or similar, as agreed)</li>
             </ul>
             <p className="text-gray-700 mt-4">We do not ask clients to share government portal passwords unless absolutely necessary for filing, and in such cases, we strongly recommend changing the password immediately after the filing is complete.</p>
 
+            <h3 className="text-xl font-semibold text-blue-600 mt-6 mb-3">2.3 Website Enquiry Form &amp; DPDP Act, 2023 Consent</h3>
+            <p className="text-gray-700">
+              In alignment with the <strong>Digital Personal Data Protection Act, 2023 (DPDP Act)</strong>, all personal data collected through our website contact and consultation enquiry form follows strict notice, affirmative consent, and purpose-limitation safeguards:
+            </p>
+            <ul className="list-disc list-inside text-gray-700 mt-3 space-y-2">
+              <li>
+                <strong>Data Fields Collected</strong>: We collect only your Full Name, Mobile Number, Email Address, Business Type (optional), and Service or Procurement Enquiry Message (optional), along with the submission timestamp (IST) and explicit consent confirmation.
+              </li>
+              <li>
+                <strong>Mandatory Affirmative Consent</strong>: Before submitting the enquiry form, you must review our{' '}
+                <Link to="/privacy-policy" className="text-blue-600 underline hover:text-blue-800">
+                  Privacy Policy
+                </Link>{' '}
+                notice and actively tick the DPDP consent checkbox. Form submission is blocked in both the browser interface and our server API unless explicit consent is confirmed.
+              </li>
+              <li>
+                <strong>Purpose Limitation</strong>: Enquiry details are processed strictly to evaluate your procurement, compliance, or accounting requirements and contact you regarding your request. We do not sell, rent, or use enquiry form submissions for unsolicited marketing.
+              </li>
+              <li>
+                <strong>Transmission &amp; Protection</strong>: Submissions are transmitted over encrypted HTTPS (TLS), sanitized before storage, protected against automated spam through an invisible honeypot field and short-term in-memory rate limiting (without saving visitor IP addresses in our enquiry log), and recorded in our access-restricted Google Workspace environment.
+              </li>
+              <li>
+                <strong>Withdrawal of Consent &amp; Erasure</strong>: You may withdraw your consent and request deletion or correction of your enquiry data at any time by writing to <strong>contact@byalance.in</strong>.
+              </li>
+            </ul>
+
             <h2 className="text-2xl font-semibold text-blue-600 mt-8 mb-4">3. Data Storage</h2>
             <h3 className="text-xl font-semibold text-blue-600 mt-6 mb-3">3.1 Where Data is Stored</h3>
-            <p className="text-gray-700">All client files are stored on <strong>Google Workspace</strong> (Google Drive), which provides:</p>
+            <p className="text-gray-700">All client files and website enquiry records are stored on <strong>Google Workspace</strong> (Google Drive and Google Sheets), which provides:</p>
             <ul className="list-disc list-inside text-gray-700">
               <li>AES-256 encryption at rest</li>
               <li>TLS encryption in transit</li>
@@ -129,9 +160,9 @@ export default function DataHandlingPage() {
                     <td className="px-6 py-4 whitespace-nowrap">Statutory requirement</td>
                   </tr>
                   <tr>
-                    <td className="px-6 py-4 whitespace-nowrap">Website inquiry data</td>
-                    <td className="px-6 py-4 whitespace-nowrap">2 years from last contact</td>
-                    <td className="px-6 py-4 whitespace-nowrap">Internal policy</td>
+                    <td className="px-6 py-4 whitespace-nowrap">Website enquiry &amp; DPDP consent data</td>
+                    <td className="px-6 py-4 whitespace-nowrap">2 years from last contact (or earlier upon withdrawal)</td>
+                    <td className="px-6 py-4 whitespace-nowrap">DPDP Act, 2023 &amp; Internal policy</td>
                   </tr>
                 </tbody>
               </table>
@@ -184,7 +215,7 @@ export default function DataHandlingPage() {
             </p>
 
             <p className="text-gray-700 mt-8">
-              <em>This policy is reviewed annually and updated as required. Last reviewed: June 2026.</em>
+              <em>This policy is reviewed annually and updated as required. Last reviewed: December 2026.</em>
             </p>
           </div>
         </div>

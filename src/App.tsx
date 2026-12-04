@@ -38,14 +38,19 @@ import RefundPolicyPage from './pages/RefundPolicy';
 import { isProcureSubdomain } from './utils/subdomain';
 
 // A clean, beautiful, themed loading indicator for Suspense fallback
-const LoadingFallback = () => (
-  <div className="flex items-center justify-center min-h-[60vh] bg-slate-50">
-    <div className="flex flex-col items-center gap-4">
-      <div className="w-12 h-12 border-4 border-blue-600 border-t-transparent rounded-full animate-spin"></div>
-      <p className="text-slate-500 font-medium text-sm animate-pulse">Loading secure resources...</p>
+const LoadingFallback = () => {
+  const { t } = useLanguage();
+  return (
+    <div className="flex items-center justify-center min-h-[60vh] bg-slate-50">
+      <div className="flex flex-col items-center gap-4">
+        <div className="w-12 h-12 border-4 border-blue-600 border-t-transparent rounded-full animate-spin"></div>
+        <p className="text-slate-500 font-medium text-sm animate-pulse">
+          {(t.common as any).loadingResources || 'Loading secure resources...'}
+        </p>
+      </div>
     </div>
-  </div>
-);
+  );
+};
 
 const LandingPage = () => {
   const { t } = useLanguage();
