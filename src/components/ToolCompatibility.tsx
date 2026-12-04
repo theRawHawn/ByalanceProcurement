@@ -8,42 +8,49 @@ const toolCompatibilityContent: Record<Language, {
   title: string;
   subtitle: string;
   footnote: string;
+  logoSuffix: string;
 }> = {
   en: {
     badge: 'Integrations',
     title: 'Seamless Tool Compatibility',
     subtitle: 'Transitioning your accounts to Byalance is friction-free. We synchronize perfectly with leading financial platforms, billing software, and custom spreadsheets.',
-    footnote: 'We can work with whatever setup your business is currently using. Seamless custom onboarding is guaranteed.'
+    footnote: 'We can work with whatever setup your business is currently using. Seamless custom onboarding is guaranteed.',
+    logoSuffix: 'logo'
   },
   hi: {
     badge: 'इंटीग्रेशन (सॉफ्टवेयर)',
     title: 'सहज टूल अनुकूलता',
     subtitle: 'अपने खातों को Byalance पर स्थानांतरित करना बेहद आसान है। हम प्रमुख वित्तीय प्लेटफॉर्म, बिलिंग सॉफ्टवेयर और स्प्रेडशीट के साथ पूरी तरह से जुड़े हुए हैं।',
-    footnote: 'आपकी कंपनी वर्तमान में जिस भी सिस्टम या कस्टम सेटअप का उपयोग कर रही है, हम उसके साथ सीधे काम कर सकते हैं।'
+    footnote: 'आपकी कंपनी वर्तमान में जिस भी सिस्टम या कस्टम सेटअप का उपयोग कर रही है, हम उसके साथ सीधे काम कर सकते हैं। सहज कस्टम ऑनबोर्डिंग की गारंटी है।',
+    logoSuffix: 'लोगो'
   },
   kn: {
     badge: 'ಸಂಯೋಜನೆಗಳು (ಸಿಸ್ಟಮ್ಸ್)',
     title: 'ಸುಲಭ ಸಾಫ್ಟ್‌ವೇರ್ ಹೊಂದಾಣಿಕೆ',
-    subtitle: 'ನಿಮ್ಮ ಖಾತೆಗಳನ್ನು ಬೈಯಾಲನ್ಸ್‌ಗೆ ವರ್ಗಾಯಿಸುವುದು ಅತ್ಯಂತ ಸರಳವಾಗಿದೆ. ನಾವು ಪ್ರಮುಖ ಹಣಕาสು ವೇದಿಕೆಗಳು, ಬಿಲ್ಲಿಂಗ್ ಸಾಫ್ಟ್‌ವೇರ್ ಮತ್ತು ಸ್ಪ್ರೆಡ್‌ಶೀಟ್‌ಗಳೊಂದಿಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಸಿಂಕ್ ಆಗುತ್ತೇವೆ.',
-    footnote: 'ನಿಮ್ಮ ಸಂಸ್ಥೆ ಪ್ರಸ್ತುತ ಬಳಸುತ್ತಿರುವ ಯಾವುದೇ ಸಿಸ್ಟಮ್ ಅಥವಾ ಕಸ್ಟಮ್ ಸೆಟಪ್‌ನೊಂದಿಗೆ ನಾವು ಸುಲಭವಾಗಿ ಕೆಲಸ ಮಾಡಬಲ್ಲೆವು.'
+    subtitle: 'ನಿಮ್ಮ ಖಾತೆಗಳನ್ನು ಬೈಯಾಲನ್ಸ್‌ಗೆ ವರ್ಗಾಯಿಸುವುದು ಅತ್ಯಂತ ಸರಳವಾಗಿದೆ. ನಾವು ಪ್ರಮುಖ ಹಣಕಾಸು ವೇದಿಕೆಗಳು, ಬಿಲ್ಲಿಂಗ್ ಸಾಫ್ಟ್‌ವೇರ್ ಮತ್ತು ಸ್ಪ್ರೆಡ್‌ಶೀಟ್‌ಗಳೊಂದಿಗೆ ಸಂಪೂರ್ಣವಾಗಿ ಸಿಂಕ್ ಆಗುತ್ತೇವೆ.',
+    footnote: 'ನಿಮ್ಮ ಸಂಸ್ಥೆ ಪ್ರಸ್ತುತ ಬಳಸುತ್ತಿರುವ ಯಾವುದೇ ಸಿಸ್ಟಮ್ ಅಥವಾ ಕಸ್ಟಮ್ ಸೆಟಪ್‌ನೊಂದಿಗೆ ನಾವು ಸುಲಭವಾಗಿ ಕೆಲಸ ಮಾಡಬಲ್ಲೆವು. ಸುಗಮ ಕಸ್ಟಮ್ ಆನ್‌ಬೋರ್ಡಿಂಗ್ ಖಚಿತವಾಗಿದೆ.',
+    logoSuffix: 'ಲೋಗೋ'
   },
   te: {
     badge: 'ఇంటిగ్రేషన్స్ (సాఫ్ట్‌వేర్)',
-    title: 'సులభమైన సాఫ్ట్‌വേర్ అనుకూలత',
+    title: 'సులభమైన సాఫ్ట్‌వేర్ అనుకూలత',
     subtitle: 'మీ ఖాతాలను Byalance కి బదిలీ చేయడం చాలా సులభం. మేము ప్రముఖ ఫైనాన్షియల్ ప్లాట్‌ఫారమ్‌లు, బిల్లింగ్ యాప్స్ మరియు స్ప్రెడ్‌షీట్‌లతో ఖచ్చితంగా సింక్ అవుతాము.',
-    footnote: 'ప్రస్తుతం మీ వ్యాపారం ఉపయోగిస్తున్న ఏ సిస్టమ్ లేదా కస్టమ్ సెటప్ తో అయినా మేము సులభంగా పని చేయగలము.'
+    footnote: 'ప్రస్తుతం మీ వ్యాపారం ఉపయోగిస్తున్న ఏ సిస్టమ్ లేదా కస్టమ్ సెటప్ తో అయినా మేము సులభంగా పని చేయగలము. సులభమైన కస్టమ్ ఆన్‌బోర్డింగ్ హామీ ఇవ్వబడింది.',
+    logoSuffix: 'లోగో'
   },
   mr: {
     badge: 'एकीकरण (सिस्टम)',
     title: 'सुलभ सॉफ्टवेअर अनुकूलता',
     subtitle: 'तुमची खाती Byalance वर हस्तांतरित करणे अत्यंत सोपे आहे. आम्ही आघाडीच्या आर्थिक प्लॅटफॉर्म, बिलिंग सॉफ्टवेअर आणि स्प्रेडशीटशी तंतोतंत जोडले जातो.',
-    footnote: 'तुमचा व्यवसाय सध्या जो काही सिस्टीम किंवा कस्टमाइज्ड सेटअप वापरत असेल, आम्ही त्यात सहज काम करू शकतो.'
+    footnote: 'तुमचा व्यवसाय सध्या जो काही सिस्टीम किंवा कस्टमाइज्ड सेटअप वापरत असेल, आम्ही त्यात सहज काम करू शकतो. सुरळीत कस्टम ऑनबोर्डिंगची खात्री आहे.',
+    logoSuffix: 'लोगो'
   },
   ta: {
     badge: 'இணைப்புகள் (மென்பொருள்)',
     title: 'எளிதான மென்பொருள் இணக்கத்தன்மை',
     subtitle: 'உங்கள் கணக்குகளை Byalance க்கு மாற்றுவது மிகவும் எளிது. முன்னணி நிதி தளங்கள், பில்லிங் சாப்ட்வேர் மற்றும் விரிதாள்களுடன் நாங்கள் கச்சிதமாக இணைகிறோம்.',
-    footnote: 'உங்கள் நிறுவனம் தற்போது பயன்படுத்தும் எந்தவொரு சிஸ்டம் அல்லது தனிப்பயன் அமைப்பிலும் நாங்கள் எளிதாக வேலை செய்ய முடியும்.'
+    footnote: 'உங்கள் நிறுவனம் தற்போது பயன்படுத்தும் எந்தவொரு சிஸ்டம் அல்லது தனிப்பயன் அமைப்பிலும் நாங்கள் எளிதாக வேலை செய்ய முடியும். தடையற்ற தனிப்பயன் இணைப்பு உத்தரவாதம் அளிக்கப்படுகிறது.',
+    logoSuffix: 'லோகோ'
   }
 };
 
@@ -149,7 +156,7 @@ const toolCandidatePaths: Record<string, string[]> = {
   ]
 };
 
-function ToolLogoDisplay({ tool }: { tool: ToolLogo }) {
+function ToolLogoDisplay({ tool, logoSuffix }: { tool: ToolLogo; logoSuffix: string }) {
   const candidates = toolCandidatePaths[tool.id] || [];
   const [candidateIndex, setCandidateIndex] = React.useState(0);
   const [useFallback, setUseFallback] = React.useState(candidates.length === 0);
@@ -173,7 +180,7 @@ function ToolLogoDisplay({ tool }: { tool: ToolLogo }) {
     return (
       <img 
         src={candidates[candidateIndex]} 
-        alt={`${tool.name} logo`} 
+        alt={`${tool.name} ${logoSuffix}`} 
         className={`${sizeClass} object-contain rounded-md`}
         onError={handleError}
         referrerPolicy="no-referrer"
@@ -245,7 +252,7 @@ export default function ToolCompatibility() {
                   className={`flex items-center gap-3.5 px-6 py-3.5 mx-4 bg-slate-50/50 border border-slate-100/85 rounded-2xl transition-all duration-300 opacity-95 hover:opacity-100 hover:bg-white hover:scale-105 pointer-events-auto cursor-pointer ${tool.colorClass} shadow-sm hover:shadow-lg`}
                   title={tool.name}
                 >
-                  <ToolLogoDisplay tool={tool} />
+                  <ToolLogoDisplay tool={tool} logoSuffix={content.logoSuffix} />
                   <span className="text-slate-800 font-semibold text-sm tracking-tight whitespace-nowrap">
                     {tool.name}
                   </span>

@@ -33,6 +33,10 @@ const gstSvgI18n: Record<Language, {
   arnLabel: string;
   dateLabel: string;
   filedSuccess: string;
+  aria1: string;
+  aria2: string;
+  aria3: string;
+  aria4: string;
 }> = {
   en: {
     salesRegistry: "Sales Invoice Registry",
@@ -57,7 +61,11 @@ const gstSvgI18n: Record<Language, {
     successStatus: "SUCCESS (ARN ACTIVE)",
     arnLabel: "Application Reference (ARN)",
     dateLabel: "Date of Submission",
-    filedSuccess: "✓ Filed successfully. GSTR-3B matching completed."
+    filedSuccess: "✓ Filed successfully. GSTR-3B matching completed.",
+    aria1: "GSTR1 Sales Entry",
+    aria2: "GSTR-2B ITC Matching",
+    aria3: "GSTR3B tax offset computation",
+    aria4: "ARN Receipt confirmation"
   },
   hi: {
     salesRegistry: "बिक्री चालान रजिस्टर",
@@ -75,14 +83,18 @@ const gstSvgI18n: Record<Language, {
     itcComplete: "✓ 100% ITC मिलान पूर्ण",
     outputTax: "आउटपुट टैक्स देयता",
     itcUtilized: "उपयोग किया गया इनपुट क्रेडिट (ITC)",
-    rcm: "रिवर्स चार्ज (RCM)",
+    rcm: "रिवर्स चार्ज क्लेम (RCM)",
     netPayable: "शुद्ध देय जीएसटी",
     eFilingTitle: "जीएसटी ई-फाइलिंग सफलता रसीद",
     filingStatus: "फाइलिंग स्थिति",
     successStatus: "सफल (ARN सक्रिय)",
     arnLabel: "आवेदन संदर्भ (ARN)",
     dateLabel: "जमा करने की तिथि",
-    filedSuccess: "✓ सफलतापूर्वक दाखिल। GSTR-3B मिलान पूर्ण।"
+    filedSuccess: "✓ सफलतापूर्वक दाखिल। GSTR-3B मिलान पूर्ण।",
+    aria1: "GSTR1 बिक्री प्रविष्टि",
+    aria2: "GSTR-2B ITC मिलान",
+    aria3: "GSTR3B कर समायोजन गणना",
+    aria4: "ARN रसीद पुष्टिकरण"
   },
   kn: {
     salesRegistry: "ಮಾರಾಟ ಇನ್‌ವಾಯ್ಸ್ ಪಟ್ಟಿ",
@@ -100,14 +112,18 @@ const gstSvgI18n: Record<Language, {
     itcComplete: "✓ 100% ITC ಹೊಂದಾಣಿಕೆ ಪೂರ್ಣ",
     outputTax: "ಔಟ್‌ಪುಟ್ ತೆರಿಗೆ ಬಾಕಿ",
     itcUtilized: "ಬಳಸಿದ ಇನ್‌ಪುಟ್ ಕ್ರೆಡಿಟ್ (ITC)",
-    rcm: "ರಿವರ್ಸ್ ಚಾರ್ಜ್ (RCM)",
+    rcm: "ರಿವರ್ಸ್ ಚಾರ್ಜ್ ಕ್ಲೈಮ್ (RCM)",
     netPayable: "ನಿವ್ವಳ ಪಾವತಿಸಬೇಕಾದ ಜಿಎಸ್‌ಟಿ",
     eFilingTitle: "ಜಿಎಸ್‌ಟಿ ಇ-ಫೈಲಿಂಗ್ ಯಶಸ್ವಿ ರಸೀದಿ",
     filingStatus: "ಫೈಲಿಂಗ್ ಸ್ಥಿತಿ",
     successStatus: "ಯಶಸ್ವಿ (ARN ಸಕ್ರಿಯ)",
     arnLabel: "ಅರ್ಜಿ ಉಲ್ಲೇಖ ಸಂಖ್ಯೆ (ARN)",
     dateLabel: "ಸಲ್ಲಿಸಿದ ದಿನಾಂಕ",
-    filedSuccess: "✓ ಯಶಸ್ವಿಯಾಗಿ ಸಲ್ಲಿಸಲಾಗಿದೆ. GSTR-3B ಹೊಂದಾಣಿಕೆ ಪೂರ್ಣ."
+    filedSuccess: "✓ ಯಶಸ್ವಿಯಾಗಿ ಸಲ್ಲಿಸಲಾಗಿದೆ. GSTR-3B ಹೊಂದಾಣಿಕೆ ಪೂರ್ಣ.",
+    aria1: "GSTR1 ಮಾರಾಟ ನಮೂದು",
+    aria2: "GSTR-2B ITC ಹೊಂದಾಣಿಕೆ",
+    aria3: "GSTR3B ತೆರಿಗೆ ಹೊಂದಾಣಿಕೆ ಲೆಕ್ಕಾಚಾರ",
+    aria4: "ARN ರಸೀದಿ ದೃಢೀಕರಣ"
   },
   te: {
     salesRegistry: "విక్రయ ఇన్వాయిస్ రిజిస్టర్",
@@ -119,20 +135,24 @@ const gstSvgI18n: Record<Language, {
     purchasesLedger: "కొనుగోలు ఖాతా",
     rawMaterial: "ముడి సరుకు A",
     officeAssets: "ఆఫీసు ఆస్తులు",
-    serverHosting: "సర్వర్ హోస్టింగ్",
+    serverHosting: "సర్వర్ హోస్ಟಿంగ్",
     autoDrafted: "ఆటో-డ్రాఫ్టెడ్ (GSTR-2B)",
     matchedFiled: "సరిపోలింది (సరఫరాదారు దాఖలు)",
     itcComplete: "✓ 100% ITC సయోధ్య పూర్తయింది",
     outputTax: "అవుట్‌పుట్ పన్ను బకాయి",
     itcUtilized: "వినియోగించిన ఇన్‌పుట్ క్రెడిట్ (ITC)",
-    rcm: "రివర్స్ ఛార్జ్ (RCM)",
+    rcm: "రివర్స్ ఛార్జ్ క్లెయిమ్ (RCM)",
     netPayable: "చెల్లించాల్సిన నికర జీఎస్టీ",
     eFilingTitle: "జీఎస్టీ ఇ-ఫైలింగ్ విజయ రసీదు",
     filingStatus: "ఫైలింగ్ స్థితి",
     successStatus: "విజయవంతం (ARN యాక్టివ్)",
     arnLabel: "దరఖాస్తు సంఖ్య (ARN)",
     dateLabel: "సమర్పణ తేదీ",
-    filedSuccess: "✓ విజయవంతంగా దాఖలైంది. GSTR-3B సరిపోలిక పూర్తి."
+    filedSuccess: "✓ విజయవంతంగా దాఖలైంది. GSTR-3B సరిపోలిక పూర్తి.",
+    aria1: "GSTR1 విక్రయ నమోదు",
+    aria2: "GSTR-2B ITC సరిపోలిక",
+    aria3: "GSTR3B పన్ను సర్దుబాటు లెక్కింపు",
+    aria4: "ARN రసీదు నిర్ధారణ"
   },
   mr: {
     salesRegistry: "विक्री बीजक नोंदणी",
@@ -150,14 +170,18 @@ const gstSvgI18n: Record<Language, {
     itcComplete: "✓ 100% ITC जुळवणी पूर्ण",
     outputTax: "आउटपुट कर देयक",
     itcUtilized: "वापरलेले इनपुट क्रेडिट (ITC)",
-    rcm: "रिव्हर्स चार्ज (RCM)",
+    rcm: "रिव्हर्स चार्ज क्लेम (RCM)",
     netPayable: "निव्वळ देय जीएसटी",
     eFilingTitle: "जीएसटी ई-फायलिंग यश पावती",
     filingStatus: "फायलिंग स्थिती",
     successStatus: "यशस्वी (ARN सक्रिय)",
     arnLabel: "अर्ज संदर्भ क्रमांक (ARN)",
     dateLabel: "सादर करण्याची तारीख",
-    filedSuccess: "✓ यशस्वीरित्या दाखल. GSTR-3B जुळवणी पूर्ण."
+    filedSuccess: "✓ यशस्वीरित्या दाखल. GSTR-3B जुळवणी पूर्ण.",
+    aria1: "GSTR1 विक्री नोंद",
+    aria2: "GSTR-2B ITC जुळवणी",
+    aria3: "GSTR3B कर समायोजन गणना",
+    aria4: "ARN पावती पुष्टीकरण"
   },
   ta: {
     salesRegistry: "விற்பனை இன்வாய்ஸ் பதிவேடு",
@@ -175,14 +199,18 @@ const gstSvgI18n: Record<Language, {
     itcComplete: "✓ 100% ITC சரிபார்ப்பு முடிந்தது",
     outputTax: "வெளியீட்டு வரி நிலுவை",
     itcUtilized: "பயன்படுத்திய உள்ளீட்டு வரி (ITC)",
-    rcm: "ரிவர்ஸ் சார்ஜ் (RCM)",
+    rcm: "ரிவர்ஸ் சார்ஜ் கோரிக்கை (RCM)",
     netPayable: "செலுத்த வேண்டிய நிகர ஜிஎஸ்டி",
     eFilingTitle: "ஜிஎஸ்டி மின்-தாக்கல் வெற்றி ரசீது",
     filingStatus: "தாக்கல் நிலை",
     successStatus: "வெற்றி (ARN செயலில்)",
     arnLabel: "விண்ணப்ப எண் (ARN)",
     dateLabel: "சமர்ப்பித்த தேதி",
-    filedSuccess: "✓ வெற்றிகரமாக தாக்கல் செய்யப்பட்டது. GSTR-3B சரிபார்க்கப்பட்டது."
+    filedSuccess: "✓ வெற்றிகரமாக தாக்கல் செய்யப்பட்டது. GSTR-3B சரிபார்க்கப்பட்டது.",
+    aria1: "GSTR1 விற்பனை பதிவு",
+    aria2: "GSTR-2B ITC பொருத்தம்",
+    aria3: "GSTR3B வரி ஈடுசெய்தல் கணக்கீடு",
+    aria4: "ARN ரசீது உறுதிப்படுத்தல்"
   }
 };
 
@@ -193,7 +221,7 @@ function GstIllustration({ lang }: { lang: Language }) {
   const slides = [
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="GSTR1 Sales Entry">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria1}>
           <rect width="440" height="220" rx="16" fill="#F0F9FF" />
           
           <g transform="translate(40, 30)">
@@ -240,7 +268,7 @@ function GstIllustration({ lang }: { lang: Language }) {
     },
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="GSTR-2B ITC Matching">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria2}>
           <rect width="440" height="220" rx="16" fill="#F0FDF4" />
           
           <g transform="translate(30, 40)">
@@ -289,7 +317,7 @@ function GstIllustration({ lang }: { lang: Language }) {
     },
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="GSTR3B tax offset computation">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria3}>
           <rect width="440" height="220" rx="16" fill="#F8FAFC" />
           
           <g transform="translate(80, 30)">
@@ -317,7 +345,7 @@ function GstIllustration({ lang }: { lang: Language }) {
     },
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="ARN Receipt confirmation">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria4}>
           <rect width="440" height="220" rx="16" fill="#F0F9FF" />
           
           <g transform="translate(60, 25)">

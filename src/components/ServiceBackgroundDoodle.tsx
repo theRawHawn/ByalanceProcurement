@@ -207,35 +207,80 @@ export const ServiceBackgroundDoodle: React.FC<ServiceBackgroundDoodleProps> = (
     case 'procurement':
       return (
         <div className="absolute inset-0 pointer-events-none overflow-hidden select-none z-0">
-          {/* Hand-drawn Air Freight Plane, Import Crate & Hardware Chip */}
-          <div className="absolute right-4 top-8 w-96 h-96 opacity-[0.04] md:opacity-[0.06] transform translate-x-10 -translate-y-6">
+          {/* Top-Right: Trade Compass Rose & Corrugated Intermodal Freight Container */}
+          <div className="hidden sm:block absolute right-6 top-8 w-64 h-64 md:w-80 md:h-80 opacity-[0.045] md:opacity-[0.065] animate-float-1">
             <svg viewBox="0 0 220 220" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-amber-900 w-full h-full">
-              {/* Isometric Sealed Cargo Box */}
-              <path d="M55,85 L110,60 L165,85 L165,150 L110,175 L55,150 Z" strokeWidth="2.5" />
-              <path d="M55,85 L110,110 L165,85" strokeWidth="2" />
-              <line x1="110" y1="110" x2="110" y2="175" strokeWidth="2" />
-              <path d="M82,72 L138,98" strokeDasharray="4 3" strokeWidth="2" />
-              {/* Airplane flight arc */}
-              <path d="M20,185 Q110,120 190,32" strokeDasharray="5 4" strokeWidth="2" />
-              <path d="M196,24 L172,34 L160,26 L154,30 L165,42 L154,52 L162,56 L172,46 L184,56 L188,50 L180,38 Z" fill="currentColor" opacity="0.5" />
+              {/* 8-Point Global Trade Compass Rose */}
+              <circle cx="145" cy="68" r="44" strokeWidth="1.5" strokeDasharray="4 4" />
+              <circle cx="145" cy="68" r="32" strokeWidth="1" />
+              <polygon points="145,20 153,58 145,68 137,58" fill="currentColor" opacity="0.35" />
+              <polygon points="145,116 153,78 145,68 137,78" strokeWidth="1.4" />
+              <polygon points="97,68 135,60 145,68 135,76" strokeWidth="1.4" />
+              <polygon points="193,68 155,60 145,68 155,76" fill="currentColor" opacity="0.2" />
+              <circle cx="145" cy="68" r="5" fill="#FFFFFF" strokeWidth="2" />
+
+              {/* Corrugated Steel ISO Intermodal Container (side elevation) */}
+              <rect x="20" y="114" width="166" height="76" rx="4" strokeWidth="2.4" fill="#FFFFFF" />
+              {/* Corner Castings */}
+              <rect x="20" y="114" width="12" height="10" strokeWidth="1.8" />
+              <rect x="174" y="114" width="12" height="10" strokeWidth="1.8" />
+              <rect x="20" y="180" width="12" height="10" strokeWidth="1.8" />
+              <rect x="174" y="180" width="12" height="10" strokeWidth="1.8" />
+              {/* Vertical Corrugated Ribs */}
+              <line x1="44" y1="126" x2="44" y2="178" strokeWidth="1.8" />
+              <line x1="58" y1="126" x2="58" y2="178" strokeWidth="1.8" />
+              <line x1="72" y1="126" x2="72" y2="178" strokeWidth="1.8" />
+              <line x1="86" y1="126" x2="86" y2="178" strokeWidth="1.8" />
+              <line x1="100" y1="126" x2="100" y2="178" strokeWidth="1.8" />
+              <line x1="114" y1="126" x2="114" y2="178" strokeWidth="1.8" />
+              <line x1="128" y1="126" x2="128" y2="178" strokeWidth="1.8" />
+              {/* Container Locking Doors Panel */}
+              <line x1="142" y1="114" x2="142" y2="190" strokeWidth="2" />
+              <line x1="154" y1="122" x2="154" y2="182" strokeWidth="2" />
+              <line x1="168" y1="122" x2="168" y2="182" strokeWidth="2" />
+              <rect x="40" y="138" width="52" height="20" rx="2" fill="#FFFFFF" strokeWidth="1.5" />
+              <text x="66" y="152" fontSize="9.5" fill="currentColor" textAnchor="middle" fontWeight="900">40HC · FCL</text>
             </svg>
           </div>
-          <div className="absolute left-4 bottom-8 w-80 h-80 opacity-[0.03] md:opacity-[0.05] transform -translate-x-12 translate-y-10">
+
+          {/* Bottom-Left: Port Gantry Crane & HSN Barcode Classification Tag */}
+          <div className="hidden sm:block absolute left-6 bottom-6 w-60 h-60 md:w-72 md:h-72 opacity-[0.04] md:opacity-[0.06] animate-float-2">
             <svg viewBox="0 0 220 220" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="text-amber-900 w-full h-full">
-              {/* Customs Stamp & Cargo Ship */}
-              <circle cx="95" cy="95" r="52" strokeWidth="2.2" strokeDasharray="6 3" />
-              <circle cx="95" cy="95" r="40" strokeWidth="1.2" />
-              <rect x="45" y="79" width="100" height="32" rx="4" fill="#FFFFFF" stroke="currentColor" strokeWidth="2" transform="rotate(-6 95 95)" />
-              <text x="95" y="99" fontSize="11" fill="currentColor" textAnchor="middle" fontWeight="900" transform="rotate(-6 95 95)">CLEARED</text>
-              {/* Small IC Chip sketch */}
-              <rect x="145" y="140" width="44" height="44" rx="4" strokeWidth="2" />
-              <rect x="155" y="150" width="24" height="24" rx="2" strokeWidth="1.4" />
-              <line x1="157" y1="130" x2="157" y2="140" />
-              <line x1="167" y1="130" x2="167" y2="140" />
-              <line x1="177" y1="130" x2="177" y2="140" />
-              <line x1="157" y1="184" x2="157" y2="194" />
-              <line x1="167" y1="184" x2="167" y2="194" />
-              <line x1="177" y1="184" x2="177" y2="194" />
+              {/* Port Gantry Crane */}
+              <line x1="18" y1="194" x2="150" y2="194" strokeWidth="2.4" />
+              <line x1="42" y1="194" x2="54" y2="48" strokeWidth="2.5" />
+              <line x1="88" y1="194" x2="76" y2="48" strokeWidth="2.5" />
+              {/* Cross bracing on crane tower */}
+              <line x1="45" y1="160" x2="84" y2="132" strokeWidth="1.4" />
+              <line x1="85" y1="160" x2="47" y2="132" strokeWidth="1.4" />
+              <line x1="49" y1="120" x2="81" y2="92" strokeWidth="1.4" />
+              <line x1="82" y1="120" x2="51" y2="92" strokeWidth="1.4" />
+              {/* Crane Boom Arm & Counterweight */}
+              <path d="M26,56 L178,34 L178,48 L26,64 Z" strokeWidth="2" fill="#FFFFFF" />
+              <line x1="65" y1="22" x2="32" y2="56" strokeWidth="1.8" />
+              <line x1="65" y1="22" x2="165" y2="35" strokeWidth="1.8" />
+              <rect x="24" y="44" width="16" height="12" rx="1.5" fill="currentColor" opacity="0.25" />
+              {/* Trolley & Cables hoisting Hook */}
+              <rect x="132" y="44" width="22" height="8" rx="1.5" strokeWidth="1.8" />
+              <line x1="138" y1="52" x2="138" y2="92" strokeWidth="1.5" strokeDasharray="3 2" />
+              <line x1="148" y1="52" x2="148" y2="92" strokeWidth="1.5" strokeDasharray="3 2" />
+              <rect x="128" y="92" width="30" height="8" rx="2" strokeWidth="2" />
+
+              {/* HSN Barcode Tag Card */}
+              <rect x="108" y="118" width="94" height="62" rx="6" strokeWidth="2.2" fill="#FFFFFF" />
+              <line x1="120" y1="132" x2="120" y2="154" strokeWidth="2.5" />
+              <line x1="126" y1="132" x2="126" y2="154" strokeWidth="1.2" />
+              <line x1="132" y1="132" x2="132" y2="154" strokeWidth="3" />
+              <line x1="140" y1="132" x2="140" y2="154" strokeWidth="1.5" />
+              <line x1="146" y1="132" x2="146" y2="154" strokeWidth="2.4" />
+              <line x1="154" y1="132" x2="154" y2="154" strokeWidth="1.2" />
+              <line x1="160" y1="132" x2="160" y2="154" strokeWidth="2.8" />
+              <line x1="168" y1="132" x2="168" y2="154" strokeWidth="1.4" />
+              <line x1="175" y1="132" x2="175" y2="154" strokeWidth="2.2" />
+              <line x1="183" y1="132" x2="183" y2="154" strokeWidth="1.5" />
+              <line x1="190" y1="132" x2="190" y2="154" strokeWidth="2.6" />
+              <line x1="114" y1="144" x2="196" y2="144" strokeWidth="1.4" strokeDasharray="3 2" />
+              <text x="155" y="170" fontSize="9.5" fill="currentColor" textAnchor="middle" fontWeight="900">HSN 8542 · 8D</text>
             </svg>
           </div>
         </div>

@@ -56,7 +56,7 @@ export default function Footer() {
       <div className="container-custom">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-12 gap-y-6 mb-6">
           <div className="lg:col-span-1">
-            <Link to="/" className="inline-block" aria-label="Byalance Home">
+            <Link to="/" className="inline-block" aria-label={(t.nav as any).brandHome || "Byalance Home"}>
               <img 
                 src="/brandlogowhite.svg" 
                 alt="Byalance" 
@@ -121,8 +121,8 @@ export default function Footer() {
           <div>
             <h4 className="text-[9px] font-bold uppercase tracking-[0.2em] text-slate-500 mb-4">{t.footer.headquarters}</h4>
             <p className="text-xs text-slate-300 leading-relaxed font-bold mb-4 italic font-display">
-              4th Phase, JP Nagar<br />
-              Bengaluru, Karnataka 560078
+              {(t.footer as any).addressLine1 || '4th Phase, JP Nagar'}<br />
+              {(t.footer as any).addressLine2 || 'Bengaluru, Karnataka 560078'}
             </p>
           </div>
         </div>

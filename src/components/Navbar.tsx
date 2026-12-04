@@ -58,7 +58,7 @@ export default function Navbar() {
       }`}
     >
       <div className="container-custom flex items-center justify-between">
-        <Link to="/" className="flex items-center ml-1" aria-label="Byalance Home">
+        <Link to="/" className="flex items-center ml-1" aria-label={(t.nav as any).brandHome || "Byalance Home"}>
           <img 
             src="/brandlogo.svg" 
             alt="Byalance" 
@@ -141,7 +141,7 @@ export default function Navbar() {
         <button
           className="md:hidden p-2"
           onClick={() => setIsOpen(!isOpen)}
-          aria-label="Toggle menu"
+          aria-label={(t.nav as any).toggleMenu || "Toggle menu"}
         >
           {isOpen ? <X size={24} /> : <Menu size={24} />}
         </button>

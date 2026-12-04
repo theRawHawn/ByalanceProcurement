@@ -98,12 +98,12 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     savingsSavePrefix: "आपकी बचत",
     savingsBatchSuffix: "इस बैच पर।",
     quoteButton: "लैंडेड कॉस्ट कोटेशन प्राप्त करें",
-    disclaimer: "भारतीय व्यवसायों के लिए उदाहरणात्मक तुलना। सीमा शुल्क की गणना भारतीय सीमा शुल्क एवं CBIC नियमों के अनुसार BCD (7.5%) + SWS + IGST (18%) के आधार पर की गई है। सटीक लागत 8-अंकीय HSN कोड पर निर्भर करती है।"
+    disclaimer: "भारतीय व्यवसायों के लिए उदाहरणात्मक तुलना। सीमा शुल्क की गणना भारतीय सीमा शुल्क एवं CBIC नियमों के अनुसार BCD (7.5%) + SWS + IGST (18%) के आधार पर की गई है। सटीक लागत 8-अंकीय HSN कोड और उत्पत्ति देश पर निर्भर करती है।"
   },
   kn: {
     badge: "ಲ್ಯಾಂಡೆಡ್ ವೆಚ್ಚದ ವಿಶ್ಲೇಷಣೆ",
     title: "ಒಂದೇ ಆರ್ಡರ್. ಎರಡು ವಿಭಿನ್ನ ಬೆಲೆಗಳು.",
-    desc: "ಒಂದೇ ವಿದೇಶಿ ಕಾರ್ಖಾನೆ, CNC-ಮೆಷಿನ್ಡ್ ಅಲ್ಯೂಮಿನಿಯಂ ಎನ್‌ಕ್ಲೋಸರ್‌ಗಳ 500-ಯೂನಿಟ್ ಬ್ಯಾಚ್. ಮಧ್ಯವರ್ತಿಗಳ ಮಾರ್ಜಿನ್ ನಿಮ್ಮ ಕಸ್ಟಮ್ಸ್ ಸುಂಕವನ್ನು ಹೇಗೆ ಹೆಚ್ಚಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ನೋಡಿ.",
+    desc: "ಒಂದೇ ವಿದೇಶಿ ಕಾರ್ಖಾನೆ, CNC-ಮೆಷಿನ್ಡ್ ಅಲ್ಯೂಮಿನಿಯಂ ಎನ್‌ಕ್ಲೋಸರ್‌ಗಳ 500-ಯೂನಿಟ್ ಬ್ಯಾಚ್. ಪಾರದರ್ಶಕ ನೇರ ಖರೀದಿಗೆ ಹೋಲಿಸಿದರೆ ಮಧ್ಯವರ್ತಿಗಳ ಮಾರ್ಜಿನ್ ನಿಮ್ಮ ಕಸ್ಟಮ್ಸ್ ಸುಂಕವನ್ನು ಹೇಗೆ ಹೆಚ್ಚಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ನೋಡಿ.",
     traderTitle: "ಸಾಂಪ್ರದಾಯಿಕ ವ್ಯಾಪಾರಿ / ಮರುಮಾರಾಟಗಾರರ ಮೂಲಕ",
     traderRows: [
       { label: "ಕಾರ್ಖಾನೆಯ ಬೆಲೆ (FOB)", value: "₹735", note: "ಮೂಲ $8.50 ಇನ್‌ವಾಯ್ಸ್ ನಿಮ್ಮಿಂದ ಮುಚ್ಚಿಡಲಾಗಿದೆ" },
@@ -118,7 +118,7 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     byalanceRows: [
       { label: "ಕಾರ್ಖಾನೆಯ ಬೆಲೆ (FOB)", value: "₹735", note: "ಅಸಲಿ ಕಾರ್ಖಾನೆ ಇನ್‌ವಾಯ್ಸ್ ನೇರ ವರ್ಗಾವಣೆ" },
       { label: "ಕಸ್ಟಮ್ಸ್: BCD 7.5% + SWS + IGST 18%", value: "+₹204", note: "ಅಸಲಿ ₹735 ಕಾರ್ಖಾನೆ ಮೌಲ್ಯದ ಮೇಲೆ ಸುಂಕ ಲೆಕ್ಕಾಚಾರ" },
-      { label: "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸರಕು ಸಾಗಣೆ, ಕಸ್ಟಮ್ಸ್ ಕ್ಲಿಯರೆನ್ಸ್, ಜಿಎಸ್‌ಟಿ ಶುಲ್ಕ", value: "+₹135", note: "ಸ್ಪಷ್ಟ ಶುಲ್ಕ, ಯಾವುದೇ ಗುಪ್ತ ವೆಚ್ಚಗಳಿಲ್ಲ" },
+      { label: "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸರಕು ಸಾಗಣೆ, ಕಸ್ಟಮ್ಸ್ ಕ್ಲಿಯರೆನ್ಸ್, ಜಿಎಸ್‌ಟಿ ಬಿಲ್ಲಿಂಗ್ ಮತ್ತು ಶುಲ್ಕ", value: "+₹135", note: "ಸ್ಪಷ್ಟ ಶುಲ್ಕ, ಯಾವುದೇ ಗುಪ್ತ ವೆಚ್ಚಗಳಿಲ್ಲ" },
     ],
     byalanceLandedLabel: "ಮನೆಬಾಗಿಲಿಗೆ ತಲುಪಿಸಿದ ವೆಚ್ಚ / ಯೂನಿಟ್‌ಗೆ",
     byalanceSummary: "500 ಯೂನಿಟ್‌ಗಳು · ಒಟ್ಟು ₹5,37,000. ಒಂದೇ ಭಾರತೀಯ PO, 100% ಜಿಎಸ್‌ಟಿ ತೆರಿಗೆ ಇನ್‌ವಾಯ್ಸ್ (ITC ಪಡೆಯಿರಿ), ನೈಜ ಬೆಲೆಯ ಮೇಲೆ ಸುಂಕ.",
@@ -128,12 +128,12 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     savingsSavePrefix: "ನಿಮ್ಮ ಉಳಿತಾಯ",
     savingsBatchSuffix: "ಈ ಬ್ಯಾಚ್‌ನಲ್ಲಿ.",
     quoteButton: "ಲ್ಯಾಂಡೆಡ್ ವೆಚ್ಚದ ಕೋಟ್ ಪಡೆಯಿರಿ",
-    disclaimer: "ಭಾರತೀಯ ವ್ಯವಹಾರಗಳಿಗಾಗಿ ವಿವರಣಾತ್ಮಕ ಹೋಲಿಕೆ. ಕಸ್ಟಮ್ಸ್ ಸುಂಕವನ್ನು BCD (7.5%) + SWS + IGST (18%) ಅಡಿಯಲ್ಲಿ CBIC ನಿಯಮಗಳಂತೆ ಲೆಕ್ಕಹಾಕಲಾಗಿದೆ. ನಿಖರವಾದ ವೆಚ್ಚವು 8-ಅಂಕಿಯ HSN ಕೋಡ್ ಅನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ."
+    disclaimer: "ಭಾರತೀಯ ವ್ಯವಹಾರಗಳಿಗಾಗಿ ವಿವರಣಾತ್ಮಕ ಹೋಲಿಕೆ. ಕಸ್ಟಮ್ಸ್ ಸುಂಕವನ್ನು BCD (7.5%) + SWS + IGST (18%) ಅಡಿಯಲ್ಲಿ ಭಾರತೀಯ ಕಸ್ಟಮ್ಸ್ ಮತ್ತು CBIC ನಿಯಮಗಳಂತೆ ಲೆಕ್ಕಹಾಕಲಾಗಿದೆ. ನಿಖರವಾದ ವೆಚ್ಚವು 8-ಅಂಕಿಯ HSN ಕೋಡ್ ಮತ್ತು ಮೂಲ ದೇಶವನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ."
   },
   te: {
     badge: "ల్యాండెడ్ కాస్ట్ విశ్లేషణ",
     title: "ఒకే ఆర్డర్. రెండు వేర్వేరు ధరలు.",
-    desc: "ఒకే విదేశీ ఫ్యాక్టరీ, CNC-మెషిన్డ్ అల్యూమినియం ఎన్‌క్లోజర్‌ల 500-యూనిట్ల బ్యాచ్. మధ్యవర్తులు మీ కస్టమ్స్ డ్యూటీని ఎలా పెంచుతారో చూడండి.",
+    desc: "ఒకే విదేశీ ఫ్యాక్టరీ, CNC-మెషిన్డ్ అల్యూమినియం ఎన్‌క్లోజర్‌ల 500-యూనిట్ల బ్యాచ్. పారదర్శక ప్రత్యక్ష కొనుగోలుతో పోలిస్తే మధ్యవర్తులు మీ కస్టమ్స్ డ్యూటీని ఎలా పెంచుతారో చూడండి.",
     traderTitle: "సాంప్రదాయ వ్యాపారి / పునఃవిక్రేత ద్వారా",
     traderRows: [
       { label: "ఫ్యాక్టరీ ధర (FOB)", value: "₹735", note: "అసలు $8.50 ఇన్వాయిస్ మీ నుండి దాచబడింది" },
@@ -158,12 +158,12 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     savingsSavePrefix: "మీ ఆదా",
     savingsBatchSuffix: "ఈ బ్యాచ్‌పై.",
     quoteButton: "ల్యాండెడ్ కాస్ట్ కొటేషన్ పొందండి",
-    disclaimer: "భారతీయ వ్యాపారాల కోసం ఉదాహరణ పోలిక. కస్టమ్స్ డ్యూటీ BCD (7.5%) + SWS + IGST (18%) తో CBIC నిబంధనల ప్రకారం లెక్కించబడింది. ఖచ్చితమైన ఖర్చు 8-అంకెల HSN కోడ్‌పై ఆధారపడి ఉంటుంది."
+    disclaimer: "భారతీయ వ్యాపారాల కోసం ఉదాహరణ పోలిక. కస్టమ్స్ డ్యూటీ BCD (7.5%) + SWS + IGST (18%) తో భారతీయ కస్టమ్స్ మరియు CBIC నిబంధనల ప్రకారం లెక్కించబడింది. ఖచ్చితమైన ఖర్చు 8-అంకెల HSN కోడ్ మరియు మూల దేశంపై ఆధారపడి ఉంటుంది."
   },
   mr: {
     badge: "लँडेड कॉस्ट विश्लेषण",
     title: "एकच ऑर्डर. दोन वेगवेगळ्या किमती.",
-    desc: "एकच विदेशी फॅक्टरी, CNC-मशीन्ड ॲल्युमिनियम एनक्लोजरची 500-युनिट बॅच. मध्यस्थांचे कमिशन तुमच्या कस्टम्स ड्युटीवर कसा भार टाकते ते पहा.",
+    desc: "एकच विदेशी फॅक्टरी, CNC-मशीन्ड ॲल्युमिनियम एनक्लोजरची 500-युनिट बॅच. पारदर्शक थेट खरेदीच्या तुलनेत मध्यस्थांचे कमिशन तुमच्या कस्टम्स ड्युटीवर कसा भार टाकते ते पहा.",
     traderTitle: "पारंपारिक ट्रेडर / पुनर्विक्रेत्यामार्फत",
     traderRows: [
       { label: "फॅक्टरी किंमत (FOB)", value: "₹735", note: "मूळ $8.50 इनव्हॉइस तुमच्यापासून लपवले जाते" },
@@ -188,12 +188,12 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     savingsSavePrefix: "तुमची बचत",
     savingsBatchSuffix: "या बॅचवर.",
     quoteButton: "लँडेड कॉस्ट कोट मिळवा",
-    disclaimer: "भारतीय व्यवसायांसाठी मार्गदर्शक तुलना. सीमाशुल्क भारतीय सीमाशुल्क आणि CBIC नियमांनुसार BCD (7.5%) + SWS + IGST (18%) नुसार मोजले आहे. अचूक खर्च 8-अंकी HSN कोडवर अवलंबून असतो."
+    disclaimer: "भारतीय व्यवसायांसाठी मार्गदर्शक तुलना. सीमाशुल्क भारतीय सीमाशुल्क आणि CBIC नियमांनुसार BCD (7.5%) + SWS + IGST (18%) नुसार मोजले आहे. अचूक खर्च 8-अंकी HSN कोड आणि मूळ देशावर अवलंबून असतो."
   },
   ta: {
     badge: "இறக்குமதி செலவு விவரம்",
     title: "ஒரே ஆர்டர். இரண்டு விதமான விலைகள்.",
-    desc: "ஒரே வெளிநாட்டு தொழிற்சாலை, CNC-மெஷின்டு அலுமினியம் உறைகளின் 500-யூனிட் தொகுதி. இடைத்தரகர்கள் உங்கள் சுங்க வரியை எவ்வாறு அதிகரிக்கிறார்கள் என்பதைப் பாருங்கள்.",
+    desc: "ஒரே வெளிநாட்டு தொழிற்சாலை, CNC-மெஷின்டு அலுமினியம் உறைகளின் 500-யூனிட் தொகுதி. வெளிப்படையான நேரடி கொள்முதலுடன் ஒப்பிடுகையில் இடைத்தரகர்கள் உங்கள் சுங்க வரியை எவ்வாறு அதிகரிக்கிறார்கள் என்பதைப் பாருங்கள்.",
     traderTitle: "பாரம்பரிய வர்த்தகர் / மறுவிற்பனையாளர் மூலம்",
     traderRows: [
       { label: "தொழிற்சாலை விலை (FOB)", value: "₹735", note: "அசல் $8.50 இன்வாய்ஸ் உங்களிடமிருந்து மறைக்கப்பட்டது" },
@@ -216,9 +216,9 @@ const teardownI18n: Record<Language, TeardownI18n> = {
     savingsPct: "8%",
     savingsTotal: "₹44,000 சேமிப்பு",
     savingsSavePrefix: "உங்கள் சேமிப்பு",
-    savingsBatchSuffix: "இந்த ஆர்டரில்.",
+    savingsBatchSuffix: "இந்த தொகுதியில்.",
     quoteButton: "இறக்குமதி விலை விவரம் பெறவும்",
-    disclaimer: "இந்திய வணிகங்களுக்கான மாதிரி ஒப்பீடு. சுங்க வரி BCD (7.5%) + SWS + IGST (18%) ஆகியவற்றுடன் இந்திய சுங்க விதிமுறைகளின்படி கணக்கிடப்பட்டுள்ளது. சரியான செலவு 8-இலக்க HSN குறியீட்டைப் பொறுத்தது."
+    disclaimer: "இந்திய வணிகங்களுக்கான மாதிரி ஒப்பீடு. சுங்க வரி BCD (7.5%) + SWS + IGST (18%) ஆகியவற்றுடன் இந்திய சுங்கம் மற்றும் CBIC விதிமுறைகளின்படி கணக்கிடப்பட்டுள்ளது. சரியான செலவு 8-இலக்க HSN குறியீடு மற்றும் தோற்ற நாட்டைப் பொறுத்தது."
   }
 };
 
@@ -227,14 +227,126 @@ const byalanceLanded = "₹1,074";
 const perUnitSaving = 1162 - 1074;
 const totalSaving = `₹${(perUnitSaving * UNITS).toLocaleString("en-IN")}`;
 
+const teardownDoodleTooltips: Record<Language, {
+  forex: string;
+  hsn: string;
+  container: string;
+  padlock: string;
+}> = {
+  en: {
+    forex: "Direct Foreign Currency Remittance",
+    hsn: "8-Digit HSN Customs Classification",
+    container: "Transparent Freight & Container Logistics",
+    padlock: "DGFT & ICEGATE Duty Protection"
+  },
+  hi: {
+    forex: "प्रत्यक्ष विदेशी मुद्रा प्रेषण (Forex)",
+    hsn: "8-अंकीय HSN कस्टम्स वर्गीकरण",
+    container: "पारदर्शी माल ढुलाई व कंटेनर लॉजिस्टिक्स",
+    padlock: "DGFT एवं ICEGATE कस्टम ड्यूटी सुरक्षा"
+  },
+  kn: {
+    forex: "ನೇರ ವಿದೇಶಿ ಕರೆನ್ಸಿ ಪಾವತಿ (Forex)",
+    hsn: "8-ಅಂಕಿಯ HSN ಕಸ್ಟಮ್ಸ್ ವರ್ಗೀಕರಣ",
+    container: "ಪಾರದರ್ಶಕ ಸರಕು ಮತ್ತು ಕಂಟೈನರ್ ಲಾಜಿಸ್ಟಿಕ್ಸ್",
+    padlock: "DGFT ಮತ್ತು ICEGATE ಸುಂಕ ಸುರಕ್ಷತೆ"
+  },
+  te: {
+    forex: "ప్రత్యక్ష విదేశీ కరెన్సీ చెల్లింపు (Forex)",
+    hsn: "8-అంకెల HSN కస్టమ్స్ వర్గీకరణ",
+    container: "పారదర్శక సరుకు & కంటైనర్ లాజిస్టిక్స్",
+    padlock: "DGFT & ICEGATE సుంకం రక్షణ"
+  },
+  mr: {
+    forex: "थेट विदेशी चलन प्रेषण (Forex)",
+    hsn: "8-अंकी HSN कस्टम्स वर्गीकरण",
+    container: "पारदर्शक मालवाहतूक आणि कंटेनर लॉजिस्टिक्स",
+    padlock: "DGFT आणि ICEGATE कस्टम ड्युटी संरक्षण"
+  },
+  ta: {
+    forex: "நேரடி அந்நிய செலாவணி பணம் அனுப்புதல்",
+    hsn: "8-இலக்க HSN சுங்க வகைப்பாடு",
+    container: "வெளிப்படையான சரக்கு மற்றும் கன்டெய்னர் லாஜிஸ்டிக்ஸ்",
+    padlock: "DGFT & ICEGATE சுங்க வரி பாதுகாப்பு"
+  }
+};
+
 export default function LandedCostTeardown() {
   const { language } = useLanguage();
   const currentLang = (language as Language) in teardownI18n ? (language as Language) : 'en';
   const t = teardownI18n[currentLang];
+  const tips = teardownDoodleTooltips[currentLang];
 
   return (
-    <section className="py-16 md:py-24 bg-white border-y border-slate-100" id="landed-cost-teardown">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-16 md:py-24 bg-white border-y border-slate-100 relative overflow-hidden" id="landed-cost-teardown">
+      {/* Unique Procurement Edge Doodles */}
+      <div className="absolute inset-0 pointer-events-none select-none z-0 overflow-hidden">
+        {/* Top-Left: Multi-Currency Forex Conversion ($ / € -> ₹) */}
+        <div className="hidden lg:block absolute left-[2.5%] top-[8%] animate-float-1 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.forex}>
+          <svg viewBox="0 0 110 100" className="w-16 h-14 text-slate-700 fill-none">
+            <circle cx="32" cy="34" r="20" stroke="currentColor" strokeWidth="2.2" fill="white" />
+            <text x="32" y="41" fontFamily="sans-serif" fontWeight="900" fontSize="18" fill="currentColor" textAnchor="middle">$</text>
+            <circle cx="76" cy="64" r="22" stroke="currentColor" strokeWidth="2.2" fill="white" />
+            <text x="76" y="72" fontFamily="sans-serif" fontWeight="900" fontSize="19" fill="currentColor" textAnchor="middle">₹</text>
+            <path d="M56,30 C68,30 74,34 75,38" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeDasharray="3 2" />
+            <path d="M71,35 L75,39 L79,34" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M50,68 C38,68 33,64 32,59" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeDasharray="3 2" />
+            <path d="M28,63 L32,58 L36,63" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </div>
+
+        {/* Top-Right: HSN Barcode Tag */}
+        <div className="hidden lg:block absolute right-[2.5%] top-[8%] animate-float-3 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.hsn}>
+          <svg viewBox="0 0 110 86" className="w-16 h-13 text-slate-700 fill-none">
+            <rect x="8" y="10" width="94" height="66" rx="6" stroke="currentColor" strokeWidth="2.2" fill="white" />
+            <line x1="20" y1="22" x2="20" y2="48" stroke="currentColor" strokeWidth="2.6" />
+            <line x1="27" y1="22" x2="27" y2="48" stroke="currentColor" strokeWidth="1.2" />
+            <line x1="34" y1="22" x2="34" y2="48" stroke="currentColor" strokeWidth="3" />
+            <line x1="42" y1="22" x2="42" y2="48" stroke="currentColor" strokeWidth="1.4" />
+            <line x1="50" y1="22" x2="50" y2="48" stroke="currentColor" strokeWidth="2.6" />
+            <line x1="58" y1="22" x2="58" y2="48" stroke="currentColor" strokeWidth="1.2" />
+            <line x1="65" y1="22" x2="65" y2="48" stroke="currentColor" strokeWidth="2.8" />
+            <line x1="74" y1="22" x2="74" y2="48" stroke="currentColor" strokeWidth="1.4" />
+            <line x1="82" y1="22" x2="82" y2="48" stroke="currentColor" strokeWidth="2.4" />
+            <line x1="90" y1="22" x2="90" y2="48" stroke="currentColor" strokeWidth="1.8" />
+            <line x1="14" y1="35" x2="96" y2="35" stroke="currentColor" strokeWidth="1.4" strokeDasharray="3 2" />
+            <text x="55" y="65" fontFamily="sans-serif" fontWeight="900" fontSize="9.5" fill="currentColor" textAnchor="middle">HSN CODE</text>
+          </svg>
+        </div>
+
+        {/* Bottom-Left: Corrugated Steel Freight Container */}
+        <div className="hidden lg:block absolute left-[2.5%] bottom-[8%] animate-float-2 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.container}>
+          <svg viewBox="0 0 120 80" className="w-20 h-14 text-slate-700 fill-none">
+            <rect x="8" y="16" width="104" height="48" rx="3" stroke="currentColor" strokeWidth="2.4" fill="white" />
+            <rect x="8" y="16" width="8" height="7" stroke="currentColor" strokeWidth="1.5" />
+            <rect x="104" y="16" width="8" height="7" stroke="currentColor" strokeWidth="1.5" />
+            <rect x="8" y="57" width="8" height="7" stroke="currentColor" strokeWidth="1.5" />
+            <rect x="104" y="57" width="8" height="7" stroke="currentColor" strokeWidth="1.5" />
+            <line x1="26" y1="24" x2="26" y2="56" stroke="currentColor" strokeWidth="1.8" />
+            <line x1="36" y1="24" x2="36" y2="56" stroke="currentColor" strokeWidth="1.8" />
+            <line x1="46" y1="24" x2="46" y2="56" stroke="currentColor" strokeWidth="1.8" />
+            <line x1="56" y1="24" x2="56" y2="56" stroke="currentColor" strokeWidth="1.8" />
+            <line x1="66" y1="24" x2="66" y2="56" stroke="currentColor" strokeWidth="1.8" />
+            <line x1="76" y1="24" x2="76" y2="56" stroke="currentColor" strokeWidth="1.8" />
+            <line x1="86" y1="16" x2="86" y2="64" stroke="currentColor" strokeWidth="2" />
+            <line x1="95" y1="22" x2="95" y2="58" stroke="currentColor" strokeWidth="1.8" />
+            <line x1="103" y1="22" x2="103" y2="58" stroke="currentColor" strokeWidth="1.8" />
+          </svg>
+        </div>
+
+        {/* Bottom-Right: DGFT / IEC Customs Security Padlock */}
+        <div className="hidden lg:block absolute right-[2.5%] bottom-[8%] animate-float-4 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.padlock}>
+          <svg viewBox="0 0 100 100" className="w-15 h-15 text-slate-700 fill-none">
+            <path d="M32,44 L32,30 C32,19 40,12 50,12 C60,12 68,19 68,30 L68,44" stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
+            <rect x="20" y="44" width="60" height="42" rx="7" stroke="currentColor" strokeWidth="2.5" fill="white" />
+            <circle cx="50" cy="61" r="6" stroke="currentColor" strokeWidth="2" />
+            <line x1="50" y1="67" x2="50" y2="76" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
+            <text x="50" y="83" fontFamily="sans-serif" fontWeight="900" fontSize="6.5" fill="currentColor" textAnchor="middle">IEC · DGFT</text>
+          </svg>
+        </div>
+      </div>
+
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-800 border border-amber-200 mb-3">
             <Scale className="w-3.5 h-3.5" /> {t.badge}

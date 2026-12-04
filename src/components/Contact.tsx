@@ -82,7 +82,7 @@ export default function Contact() {
   const contactInfo = [
     { icon: Phone, title: t.contact.phone, text: '+91 74062 96116, +91 96111 93492' },
     { icon: Mail, title: t.contact.email, text: 'contact@byalance.in' },
-    { icon: MapPin, title: t.contact.location, text: '4th Phase, JP Nagar, Bengaluru, KA 560078' },
+    { icon: MapPin, title: t.contact.location, text: (t.contact as any).locationAddress || '4th Phase, JP Nagar, Bengaluru, KA 560078' },
     { icon: Clock, title: t.common.businessHours, text: (t.common as any).businessHoursValue || 'Mon - Sat, 9:00 AM - 5:30 PM' },
   ];
 
@@ -124,15 +124,15 @@ export default function Contact() {
         try {
           const errData = await response.json();
           console.error('[Byalance] Form submission error:', errData);
-          setErrorDetail(errData.detail || errData.message || 'Server returned an error status.');
+          setErrorDetail(errData.detail || errData.message || (t.contact as any).errorServerStatus || 'Server returned an error status.');
         } catch {
-          setErrorDetail('Server returned an error without a modern description.');
+          setErrorDetail((t.contact as any).errorServerNoDesc || 'Server returned an error without a detailed description.');
         }
         setFormStatus('error');
       }
     } catch (error: any) {
       console.error('Network or client-side error:', error);
-      setErrorDetail(error.message || 'Network, offline, or browser connectivity issue.');
+      setErrorDetail(error.message || (t.contact as any).errorNetwork || 'Network, offline, or browser connectivity issue.');
       setFormStatus('error');
     }
   };
@@ -144,7 +144,7 @@ export default function Contact() {
 
         {/* ── ROW 1: TOP ── */}
         {/* Mobile phone - edge left */}
-        <div className="absolute left-[3%] top-[5%] hidden md:block animate-float-2 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.callWhatsapp}>
+        <div className="absolute left-[3.5%] top-[7%] hidden md:block animate-float-2 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.callWhatsapp}>
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <rect x="28" y="10" width="44" height="80" rx="8" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <line x1="28" y1="24" x2="72" y2="24" stroke="currentColor" strokeWidth="1.5" />
@@ -155,7 +155,7 @@ export default function Contact() {
           </svg>
         </div>
         {/* Paper plane - inner left top */}
-        <div className="absolute left-[22%] top-[4%] hidden lg:block animate-float-4 opacity-[0.08]" style={{animationDelay:'1.1s'}}>
+        <div className="absolute left-[22%] top-[7%] hidden lg:block animate-float-4 opacity-[0.08]" style={{animationDelay:'1.1s'}}>
           <svg viewBox="0 0 100 100" className="w-12 h-12 text-slate-700 fill-none">
             <path d="M12,50 L88,14 L60,88 L46,58 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
             <line x1="46" y1="58" x2="88" y2="14" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
@@ -163,7 +163,7 @@ export default function Contact() {
           </svg>
         </div>
         {/* Rupee coin - center top */}
-        <div className="absolute left-[44%] top-[3%] hidden lg:block animate-float-3 opacity-[0.07]" style={{animationDelay:'0.5s'}}>
+        <div className="absolute left-[44%] top-[6%] hidden lg:block animate-float-3 opacity-[0.07]" style={{animationDelay:'0.5s'}}>
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <circle cx="50" cy="50" r="38" stroke="currentColor" strokeWidth="2.5" />
             <circle cx="50" cy="50" r="29" stroke="currentColor" strokeWidth="1.5" />
@@ -171,7 +171,7 @@ export default function Contact() {
           </svg>
         </div>
         {/* Chat bubble - inner right top */}
-        <div className="absolute right-[21%] top-[4%] hidden lg:block animate-float-5 opacity-[0.08]" style={{animationDelay:'2.7s'}}>
+        <div className="absolute right-[21%] top-[7%] hidden lg:block animate-float-5 opacity-[0.08]" style={{animationDelay:'2.7s'}}>
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <path d="M18,16 L82,16 C85,16 88,19 88,22 L88,58 C88,61 85,64 82,64 L56,64 L44,82 L44,64 L18,64 C15,64 12,61 12,58 L12,22 C12,19 15,16 18,16 Z" stroke="currentColor" strokeWidth="2.5" fill="white" strokeLinejoin="round" />
             <line x1="28" y1="32" x2="72" y2="32" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
@@ -179,17 +179,18 @@ export default function Contact() {
           </svg>
         </div>
         {/* Location pin - edge right */}
-        <div className="absolute right-[3%] top-[6%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.location}>
+        <div className="absolute right-[3.5%] top-[8%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.location}>
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
-            <path d="M50,12 C34,12 20,26 20,42 C20,62 50,88 50,88 C50,88 80,62 80,42 C80,26 66,12 50,12 Z" stroke="currentColor" strokeWidth="2.5" fill="white" />
-            <circle cx="50" cy="42" r="12" stroke="currentColor" strokeWidth="2" />
-            <circle cx="50" cy="42" r="4" fill="currentColor" />
+            <ellipse cx="50" cy="86" rx="18" ry="5" stroke="currentColor" strokeWidth="1.5" strokeDasharray="3 2" />
+            <path d="M50,14 C34,14 22,26 22,40 C22,58 50,84 50,84 C50,84 78,58 78,40 C78,26 66,14 50,14 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
+            <circle cx="50" cy="40" r="11" stroke="currentColor" strokeWidth="2" />
+            <circle cx="50" cy="40" r="4" fill="currentColor" />
           </svg>
         </div>
 
         {/* ── ROW 2: MIDDLE ── */}
         {/* Envelope - edge left */}
-        <div className="absolute left-[3%] top-[42%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.email}>
+        <div className="absolute left-[3.5%] top-[42%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.email}>
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <rect x="12" y="26" width="76" height="54" rx="5" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <path d="M12,26 L50,56 L88,26" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
@@ -232,7 +233,7 @@ export default function Contact() {
           </svg>
         </div>
         {/* Calendar - edge right */}
-        <div className="absolute right-[3%] top-[40%] hidden md:block animate-float-5 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.deadline}>
+        <div className="absolute right-[3.5%] top-[40%] hidden md:block animate-float-5 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.deadline}>
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <rect x="16" y="24" width="68" height="58" rx="6" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <line x1="16" y1="42" x2="84" y2="42" stroke="currentColor" strokeWidth="2" />
@@ -248,7 +249,7 @@ export default function Contact() {
 
         {/* ── ROW 3: BOTTOM ── */}
         {/* Express Delivery Van - edge left (Procurement) */}
-        <div className="absolute left-[3%] bottom-[5%] hidden md:block animate-float-4 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.delivery}>
+        <div className="absolute left-[3.5%] bottom-[7%] hidden md:block animate-float-4 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.delivery}>
           <svg viewBox="0 0 120 80" className="w-20 h-14 text-slate-700 fill-none">
             <rect x="10" y="18" width="62" height="40" rx="4" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <path d="M72,30 L96,30 L108,44 L108,58 L72,58 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
@@ -260,7 +261,7 @@ export default function Contact() {
           </svg>
         </div>
         {/* Form 16 - inner left bottom (Accounting) */}
-        <div className="absolute left-[22%] bottom-[4%] hidden lg:block animate-float-2 opacity-[0.08]" style={{animationDelay:'2.5s'}}>
+        <div className="absolute left-[22%] bottom-[7%] hidden lg:block animate-float-2 opacity-[0.08]" style={{animationDelay:'2.5s'}}>
           <svg viewBox="0 0 100 100" className="w-12 h-12 text-slate-700 fill-none">
             <rect x="18" y="10" width="64" height="80" rx="4" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <text x="22" y="27" fontFamily="sans-serif" fontWeight="900" fontSize="9" fill="currentColor">FORM 16</text>
@@ -273,7 +274,7 @@ export default function Contact() {
           </svg>
         </div>
         {/* Customs Cleared Stamp - inner right bottom (Procurement) */}
-        <div className="absolute right-[22%] bottom-[4%] hidden lg:block animate-float-3 opacity-[0.08]" style={{animationDelay:'0.9s'}}>
+        <div className="absolute right-[22%] bottom-[7%] hidden lg:block animate-float-3 opacity-[0.08]" style={{animationDelay:'0.9s'}}>
           <svg viewBox="0 0 100 100" className="w-13 h-13 text-slate-700 fill-none">
             <circle cx="50" cy="50" r="34" stroke="currentColor" strokeWidth="2.2" strokeDasharray="5 3" fill="white" />
             <circle cx="50" cy="50" r="24" stroke="currentColor" strokeWidth="1.5" />
@@ -282,7 +283,7 @@ export default function Contact() {
           </svg>
         </div>
         {/* Safe/vault - edge right */}
-        <div className="absolute right-[3%] bottom-[5%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.safe}>
+        <div className="absolute right-[3.5%] bottom-[7%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.safe}>
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <rect x="14" y="12" width="72" height="72" rx="5" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <circle cx="50" cy="50" r="18" stroke="currentColor" strokeWidth="2" />

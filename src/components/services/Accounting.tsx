@@ -24,6 +24,10 @@ const accountingSvgI18n: Record<Language, {
   sigVerified: string;
   revenue: string;
   operatingCost: string;
+  aria1: string;
+  aria2: string;
+  aria3: string;
+  aria4: string;
 }> = {
   en: {
     debits: "Debits (Dr)",
@@ -39,7 +43,11 @@ const accountingSvgI18n: Record<Language, {
     grandTotal: "Grand Total",
     sigVerified: "✓ Digital Signature Verified",
     revenue: "Business Revenue",
-    operatingCost: "Operating Cost"
+    operatingCost: "Operating Cost",
+    aria1: "Accounting Ledger Sheet",
+    aria2: "Book Reconciliation",
+    aria3: "Compliant Invoice structure",
+    aria4: "Monthly P&L reporting charts"
   },
   hi: {
     debits: "डेबिट (Dr)",
@@ -55,7 +63,11 @@ const accountingSvgI18n: Record<Language, {
     grandTotal: "कुल योग",
     sigVerified: "✓ डिजिटल हस्ताक्षर सत्यापित",
     revenue: "व्यावसायिक आय",
-    operatingCost: "संचालन लागत"
+    operatingCost: "संचालन लागत",
+    aria1: "लेखा बही-खाता शीट",
+    aria2: "खाता मिलान",
+    aria3: "अनुपालित चालान संरचना",
+    aria4: "मासिक लाभ-हानि रिपोर्टिंग चार्ट"
   },
   kn: {
     debits: "ಡೆಬಿಟ್ (Dr)",
@@ -71,7 +83,11 @@ const accountingSvgI18n: Record<Language, {
     grandTotal: "ಒಟ್ಟು ಮೊತ್ತ",
     sigVerified: "✓ ಡಿಜಿಟಲ್ ಸಹಿ ದೃಢೀಕರಿಸಲಾಗಿದೆ",
     revenue: "ವ್ಯಾಪಾರ ಆದಾಯ",
-    operatingCost: "ಕಾರ್ಯಾಚರಣಾ ವೆಚ್ಚ"
+    operatingCost: "ಕಾರ್ಯಾಚರಣಾ ವೆಚ್ಚ",
+    aria1: "ಲೆಕ್ಕಪತ್ರ ಲೆಡ್ಜರ್ ಹಾಳೆ",
+    aria2: "ಖಾತೆ ಹೊಂದಾಣಿಕೆ",
+    aria3: "ನಿಯಮಬದ್ಧ ಇನ್‌ವಾಯ್ಸ್ ರಚನೆ",
+    aria4: "ಮಾಸಿಕ ಲಾಭ-ನಷ್ಟ ವರದಿ ಚಾರ್ಟ್‌ಗಳು"
   },
   te: {
     debits: "డెబిట్లు (Dr)",
@@ -87,7 +103,11 @@ const accountingSvgI18n: Record<Language, {
     grandTotal: "మొత్తం విలువ",
     sigVerified: "✓ డిజిటల్ సంతకం ధృవీకరించబడింది",
     revenue: "వ్యాపార ఆదాయం",
-    operatingCost: "నిర్వహణ ఖర్చు"
+    operatingCost: "నిర్వహణ ఖర్చు",
+    aria1: "అకౌంటింగ్ లెడ్జర్ షీట్",
+    aria2: "ఖాతాల సయోధ్య",
+    aria3: "నియమబద్ధమైన ఇన్వాయిస్ నిర్మాణం",
+    aria4: "నెలవారీ లాభనష్టాల రిపోర్టింగ్ చార్టులు"
   },
   mr: {
     debits: "नावे (Dr)",
@@ -103,7 +123,11 @@ const accountingSvgI18n: Record<Language, {
     grandTotal: "एकूण रक्कम",
     sigVerified: "✓ डिजिटल स्वाक्षरी प्रमाणित",
     revenue: "व्यवसाय उत्पन्न",
-    operatingCost: "संचालन खर्च"
+    operatingCost: "संचालन खर्च",
+    aria1: "लेखा खातेवही पत्रक",
+    aria2: "खाते जुळवणी",
+    aria3: "अनुपालित बीजक रचना",
+    aria4: "मासिक नफा-तोटा अहवाल चार्ट"
   },
   ta: {
     debits: "பற்று (Dr)",
@@ -119,7 +143,11 @@ const accountingSvgI18n: Record<Language, {
     grandTotal: "மொத்த தொகை",
     sigVerified: "✓ டிஜிட்டல் கையொப்பம் சரிபார்க்கப்பட்டது",
     revenue: "வணிக வருவாய்",
-    operatingCost: "செயல்பாட்டு செலவு"
+    operatingCost: "செயல்பாட்டு செலவு",
+    aria1: "கணக்கியல் பேரேடு தாள்",
+    aria2: "கணக்கு சரிபார்ப்பு",
+    aria3: "இணக்கமான இன்வாய்ஸ் அமைப்பு",
+    aria4: "மாதாந்திர லாப-நஷ்ட அறிக்கை விளக்கப்படங்கள்"
   }
 };
 
@@ -130,7 +158,7 @@ function AccountingIllustration({ lang }: { lang: Language }) {
   const slides = [
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="Accounting Ledger Sheet">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria1}>
           <rect width="440" height="220" rx="16" fill="#F8FAFC" />
           <path d="M 40 40 L 400 40" stroke="#E2E8F0" strokeWidth="1.5" />
           
@@ -166,7 +194,7 @@ function AccountingIllustration({ lang }: { lang: Language }) {
     },
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="Book Reconciliation">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria2}>
           <rect width="440" height="220" rx="16" fill="#F0F9FF" />
           
           <g transform="translate(60, 45)">
@@ -209,7 +237,7 @@ function AccountingIllustration({ lang }: { lang: Language }) {
     },
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="Compliant Invoice structure">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria3}>
           <rect width="440" height="220" rx="16" fill="#F8FAFC" />
           <g transform="translate(120, 20)">
             <rect x="0" y="0" width="200" height="180" rx="12" fill="#FFFFFF" stroke="#E2E8F0" strokeWidth="1" />
@@ -244,7 +272,7 @@ function AccountingIllustration({ lang }: { lang: Language }) {
     },
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="Monthly P&L reporting charts">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria4}>
           <rect width="440" height="220" rx="16" fill="#F5F3FF" />
           
           <g transform="translate(50, 40)">
@@ -451,7 +479,7 @@ const Accounting = () => {
                 >
                   <img 
                     src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
-                    alt="WhatsApp Contact Logo" 
+                    alt={t.common.chatWhatsapp} 
                     className="w-5 h-5 brightness-0 invert" 
                     loading="lazy"
                     width={20}

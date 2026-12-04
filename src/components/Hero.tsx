@@ -31,7 +31,7 @@ const heroDoodleTooltips: Record<Language, {
     calculations: "गणनाएं",
     gst: "GST अनुपालन",
     ledgers: "बहीखाते और लेजर",
-    taxWealth: "कर और वित्त",
+    taxWealth: "कर और संपत्ति",
     tds: "TDS अनुपालन",
     payroll: "पेरोल प्रसंस्करण",
     airFreight: "वैश्विक एयर फ्रेट",
@@ -44,7 +44,7 @@ const heroDoodleTooltips: Record<Language, {
     calculations: "ಲೆಕ್ಕಾಚಾರಗಳು",
     gst: "GST ಅನುಸರಣೆ",
     ledgers: "ಲೆಡ್ಜರ್ ಮತ್ತು ಪುಸ್ತಕಗಳು",
-    taxWealth: "ತೆರಿಗೆ ಮತ್ತು ಹಣಕಾಸು",
+    taxWealth: "ತೆರಿಗೆ ಮತ್ತು ಸಂಪತ್ತು",
     tds: "TDS ಅನುಸರಣೆ",
     payroll: "ಪೇರೋಲ್ ಪ್ರಕ್ರಿಯೆ",
     airFreight: "ಜಾಗತಿಕ ಏರ್ ಫ್ರೈಟ್",
@@ -57,7 +57,7 @@ const heroDoodleTooltips: Record<Language, {
     calculations: "లెక్కలు",
     gst: "GST పాటింపు",
     ledgers: "లెడ్జర్లు & ఖాతాలు",
-    taxWealth: "పన్ను & ఆర్థికం",
+    taxWealth: "పన్ను & సంపద",
     tds: "TDS పాటింపు",
     payroll: "పేరోల్ ప్రాసెసింగ్",
     airFreight: "గ్లోబల్ ఎయిర్ ఫ్రైట్",
@@ -70,7 +70,7 @@ const heroDoodleTooltips: Record<Language, {
     calculations: "मोजमाप आणि गणना",
     gst: "GST अनुपालन",
     ledgers: "खतावणी आणि हिशोब",
-    taxWealth: "कर आणि वित्त",
+    taxWealth: "कर आणि संपत्ती",
     tds: "TDS अनुपालन",
     payroll: "पेरोल प्रक्रिया",
     airFreight: "जागतिक एअर फ्रेट",
@@ -83,7 +83,7 @@ const heroDoodleTooltips: Record<Language, {
     calculations: "கணக்கீடுகள்",
     gst: "GST இணக்கம்",
     ledgers: "பேரேடுகள் மற்றும் கணக்குகள்",
-    taxWealth: "வரி மற்றும் நிதி",
+    taxWealth: "வரி மற்றும் செல்வம்",
     tds: "TDS இணக்கம்",
     payroll: "சம்பளப் பட்டியல்",
     airFreight: "உலகளாவிய விமான சரக்கு",
@@ -126,11 +126,11 @@ export default function Hero() {
   return (
     <section className="bg-white pt-24 md:pt-32 md:pb-12 relative overflow-hidden">
       {/* Hand-Drawn Accounting & Procurement Graphics Backdrop */}
-      <div className="absolute inset-0 pointer-events-none select-none z-0 overflow-hidden">
+      <div className="absolute inset-x-0 top-20 bottom-0 pointer-events-none select-none z-0 overflow-hidden">
         {/* Left Side Floaters (Accounting + Procurement) */}
         {/* 1. Calculator + Coins Stack (Accounting) */}
-        <div className="absolute left-[2%] sm:left-[5%] top-[16%] sm:top-[18%] block animate-float-1 opacity-20 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.calculations}>
-          <svg viewBox="0 0 100 100" className="w-10 h-10 md:w-16 md:h-16 text-slate-700 fill-none">
+        <div className="absolute left-[3%] sm:left-[5%] top-[8%] sm:top-[10%] block animate-float-1 opacity-20 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.calculations}>
+          <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-16 md:h-16 text-slate-700 fill-none">
             <path d="M25,20 C25,18 28,15 30,15 L70,15 C72,15 75,18 75,20 L75,80 C75,82 72,85 70,85 L30,85 C28,85 25,82 25,80 Z" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
             <path d="M32,25 L68,25 C70,25 70,25 70,27 L70,38 C70,40 70,40 68,40 L32,40 C30,40 30,40 30,38 L30,27 C30,25 30,25 32,25" stroke="currentColor" strokeWidth="2" />
             <circle cx="38" cy="48" r="3" fill="currentColor" />
@@ -147,7 +147,7 @@ export default function Hero() {
         </div>
 
         {/* 2. Spiral ledger book with a pencil (Accounting) */}
-        <div className="absolute left-[13%] sm:left-[18%] top-[10%] hidden md:block animate-float-3 opacity-15 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.ledgers}>
+        <div className="absolute left-[15%] sm:left-[19%] top-[5%] hidden md:block animate-float-3 opacity-15 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.ledgers}>
           <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-14 md:h-14 text-slate-700 fill-none">
             <path d="M22,25 C20,25 20,28 22,28 M22,35 C20,35 20,38 22,38 M22,45 C20,45 20,48 22,48 M22,55 C20,55 20,58 22,58 M22,65 C20,65 20,68 22,68 M22,75 C20,75 20,78 22,78" stroke="currentColor" strokeWidth="2.5" />
             <rect x="25" y="20" width="45" height="63" rx="3" stroke="currentColor" strokeWidth="2.5" fill="white" />
@@ -159,28 +159,29 @@ export default function Hero() {
         </div>
 
         {/* 3. Hand-drawn Air Freight Plane & Route (Procurement) */}
-        <div className="absolute left-[1%] sm:left-[4%] top-[47%] block animate-float-2 opacity-20 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.airFreight}>
-          <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-15 md:h-15 text-slate-700 fill-none">
-            <path d="M12,72 Q38,52 55,44" stroke="currentColor" strokeWidth="2" strokeDasharray="4 3" strokeLinecap="round" />
-            <path d="M84,22 L52,36 L34,26 L26,30 L40,44 L26,56 L18,54 L14,58 L26,64 L32,76 L36,72 L34,64 L46,50 L60,64 L64,56 L54,38 L84,22 Z" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" fill="white" />
+        <div className="absolute left-[3%] sm:left-[4.5%] top-[44%] block animate-float-2 opacity-20 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.airFreight}>
+          <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-14 md:h-14 text-slate-700 fill-none">
+            <path d="M10,88 Q18,80 23,76" stroke="currentColor" strokeWidth="2" strokeDasharray="4 3" strokeLinecap="round" />
+            <path d="M82,18 L58,36 L28,22 L23,27 L45,45 L34,56 L20,52 L16,56 L28,65 L26,74 L35,72 L44,84 L48,80 L44,66 L55,55 L73,77 L78,72 L64,42 Z" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" fill="white" />
           </svg>
         </div>
 
         {/* 4. Hand-drawn GST list Clipboard (Accounting / Tax) */}
-        <div className="absolute left-[3%] sm:left-[8%] bottom-[11%] sm:bottom-[17%] block animate-float-2 opacity-20 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.gst}>
-          <svg viewBox="0 0 100 100" className="w-10 h-10 md:w-16 md:h-16 text-slate-700 fill-none">
-            <path d="M30,15 L70,18 L65,85 L25,82 Z" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-            <text x="36" y="38" fontFamily="sans-serif" fontWeight="900" fontSize="14" fill="currentColor" transform="rotate(4 36 38)">GST</text>
-            <circle cx="38" cy="50" r="4" stroke="currentColor" strokeWidth="2" />
-            <path d="M48,50 L60,51" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-            <circle cx="37" cy="62" r="4" stroke="currentColor" strokeWidth="2" />
-            <path d="M47,62 L59,63" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-            <path d="M58,25 C60,23 64,23 66,25 C68,27 68,31 66,33 L58,39 L50,33 C48,31 48,27 50,25 C52,23 56,23 58,25 Z" stroke="currentColor" strokeWidth="1.5" />
+        <div className="absolute left-[3%] sm:left-[8%] bottom-[10%] sm:bottom-[15%] block animate-float-2 opacity-20 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.gst}>
+          <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-16 md:h-16 text-slate-700 fill-none">
+            <rect x="26" y="18" width="48" height="68" rx="5" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
+            <rect x="39" y="12" width="22" height="10" rx="2" stroke="currentColor" strokeWidth="2" fill="white" />
+            <text x="50" y="41" fontFamily="sans-serif" fontWeight="900" fontSize="13" fill="currentColor" textAnchor="middle">GST</text>
+            <line x1="34" y1="47" x2="66" y2="47" stroke="currentColor" strokeWidth="1.5" />
+            <path d="M35,58 L39,62 L46,54" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+            <line x1="51" y1="59" x2="65" y2="59" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+            <path d="M35,72 L39,76 L46,68" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+            <line x1="51" y1="73" x2="65" y2="73" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
           </svg>
         </div>
 
         {/* 5. Sealed Import Parcel Box (Procurement) */}
-        <div className="absolute left-[13%] sm:left-[20%] top-[72%] sm:top-[70%] block animate-float-3 opacity-15 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.importBox}>
+        <div className="absolute left-[14%] sm:left-[20%] bottom-[8%] sm:bottom-[10%] block animate-float-3 opacity-15 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.importBox}>
           <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-14 md:h-14 text-slate-700 fill-none">
             <path d="M18,32 L50,18 L82,32 L82,70 L50,84 L18,70 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
             <path d="M18,32 L50,46 L82,32" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
@@ -194,8 +195,8 @@ export default function Hero() {
 
         {/* Right Side Floaters (Accounting + Procurement) */}
         {/* 6. Rupee Symbol with magical stars (Accounting) */}
-        <div className="absolute right-[2%] sm:right-[6%] top-[15%] sm:top-[17%] block animate-float-2 opacity-20 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.taxWealth}>
-          <svg viewBox="0 0 100 100" className="w-10 h-10 md:w-16 md:h-16 text-slate-700 fill-none">
+        <div className="absolute right-[3%] sm:right-[6%] top-[8%] sm:top-[10%] block animate-float-2 opacity-20 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.taxWealth}>
+          <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-16 md:h-16 text-slate-700 fill-none">
             <circle cx="50" cy="50" r="32" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <text x="35" y="65" fontFamily="sans-serif" fontWeight="bold" fontSize="42" fill="currentColor" transform="rotate(-6 50 50)">₹</text>
             <path d="M15,25 L21,25 M18,22 L18,28" stroke="currentColor" strokeWidth="1.5" />
@@ -205,7 +206,7 @@ export default function Hero() {
         </div>
 
         {/* 7. Hardware IC Microchip / BOM Component (Procurement) */}
-        <div className="absolute right-[14%] sm:right-[19%] top-[10%] hidden md:block animate-float-1 opacity-15 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.hardwareBom}>
+        <div className="absolute right-[15%] sm:right-[19%] top-[5%] hidden md:block animate-float-1 opacity-15 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.hardwareBom}>
           <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-14 md:h-14 text-slate-700 fill-none">
             <rect x="28" y="28" width="44" height="44" rx="5" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <rect x="38" y="38" width="24" height="24" rx="2" stroke="currentColor" strokeWidth="1.8" />
@@ -225,8 +226,8 @@ export default function Hero() {
         </div>
 
         {/* 8. Hand-drawn Container Ship on Waves (Procurement) */}
-        <div className="absolute right-[1%] sm:right-[4%] top-[45%] block animate-float-3 opacity-20 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.seaCargo}>
-          <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-15 md:h-15 text-slate-700 fill-none">
+        <div className="absolute right-[3%] sm:right-[4.5%] top-[44%] block animate-float-3 opacity-20 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.seaCargo}>
+          <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-14 md:h-14 text-slate-700 fill-none">
             <rect x="26" y="34" width="16" height="12" stroke="currentColor" strokeWidth="2" fill="white" />
             <rect x="44" y="34" width="16" height="12" stroke="currentColor" strokeWidth="2" fill="white" />
             <rect x="35" y="22" width="16" height="12" stroke="currentColor" strokeWidth="2" fill="white" />
@@ -237,8 +238,8 @@ export default function Hero() {
         </div>
 
         {/* 9. Hand-drawn TDS checklist layout (Accounting / Tax) */}
-        <div className="absolute right-[3%] sm:right-[8%] bottom-[11%] sm:bottom-[21%] block animate-float-3 opacity-20 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.tds}>
-          <svg viewBox="0 0 100 100" className="w-10 h-10 md:w-16 md:h-16 text-slate-700 fill-none">
+        <div className="absolute right-[3%] sm:right-[8%] bottom-[10%] sm:bottom-[17%] block animate-float-3 opacity-20 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.tds}>
+          <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-16 md:h-16 text-slate-700 fill-none">
             <path d="M25,18 L65,15 C68,15 70,17 71,20 L75,80 C76,83 73,85 70,85 L30,85 C27,85 25,83 25,80 Z" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" fill="white" />
             <text x="35" y="38" fontFamily="sans-serif" fontWeight="900" fontSize="14" fill="currentColor" transform="rotate(-4 35 38)">TDS</text>
             <path d="M30,50 L34,54 L44,44" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
@@ -249,7 +250,7 @@ export default function Hero() {
         </div>
 
         {/* 10. Hand-drawn Payroll Ticket Tag (Accounting / Payroll) */}
-        <div className="absolute right-[10%] sm:right-[22%] top-[70%] sm:top-[67%] block animate-float-1 opacity-15 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.payroll}>
+        <div className="absolute right-[12%] sm:right-[22%] bottom-[8%] sm:bottom-[15%] block animate-float-1 opacity-15 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.payroll}>
           <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-14 md:h-14 text-slate-700 fill-none">
             <rect x="15" y="25" width="70" height="42" rx="4" stroke="currentColor" strokeWidth="2.5" transform="rotate(3 50 45)" fill="white" />
             <text x="24" y="50" fontFamily="sans-serif" fontWeight="bold" fontSize="11" fill="currentColor" transform="rotate(3 50 45)">PAYROLL</text>
@@ -259,7 +260,7 @@ export default function Hero() {
         </div>
 
         {/* 11. Customs Cleared Stamp Badge (Procurement) */}
-        <div className="absolute right-[14%] bottom-[5%] hidden lg:block animate-float-2 opacity-15 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.customsCleared}>
+        <div className="absolute right-[14%] bottom-[6%] hidden lg:block animate-float-2 opacity-15 hover:opacity-100 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.customsCleared}>
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <circle cx="50" cy="50" r="34" stroke="currentColor" strokeWidth="2.2" strokeDasharray="5 3" fill="white" />
             <circle cx="50" cy="50" r="24" stroke="currentColor" strokeWidth="1.5" />

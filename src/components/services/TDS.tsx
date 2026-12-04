@@ -38,6 +38,10 @@ const tdsSvgI18n: Record<Language, {
   form16aGen: string;
   certsExported: string;
   tracesFooter: string;
+  aria1: string;
+  aria2: string;
+  aria3: string;
+  aria4: string;
 }> = {
   en: {
     form24Q: "Form 24Q",
@@ -67,7 +71,11 @@ const tdsSvgI18n: Record<Language, {
     activeBadge: "Active ✓",
     form16aGen: "Form 16A PDF Generation",
     certsExported: "24 Certificates Exported",
-    tracesFooter: "✓ All TRACES certificates digitally signed & ready."
+    tracesFooter: "✓ All TRACES certificates digitally signed & ready.",
+    aria1: "PAN rate engine matching",
+    aria2: "PAN Validation ledger",
+    aria3: "TDS Challan Receipt",
+    aria4: "TRACES Certificate Extraction"
   },
   hi: {
     form24Q: "फॉर्म 24Q",
@@ -76,14 +84,14 @@ const tdsSvgI18n: Record<Language, {
     vendorDed: "गैर-वेतन विक्रेता",
     invPay: "चालान भुगतान",
     cut2Pct: "कटौती @ 2%",
-    netVendor: "शुद्ध भुगतान",
+    netVendor: "शुद्ध विक्रेता भुगतान",
     panTitle: "PAN सत्यापन और कटौतीकर्ता स्थिति",
     deducteePan: "कटौतीकर्ता PAN",
     validBadge: "मान्य ✓",
-    secMatch: "धारा मिलान",
+    secMatch: "द्विपक्षीय धारा मिलान",
     matchOk: "मिलान सही",
     penalFlag: "दंड जांच (धारा 206AA)",
-    noInvalid: "कोई अमान्य नहीं",
+    noInvalid: "कोई अमान्य प्रोफ़ाइल नहीं",
     passBadge: "पास ✓",
     panFooter: "✓ सफलतापूर्वक सत्यापित। 0 खातों पर दंड दर।",
     challanTitle: "चालान ITNS-281 पुष्टिकरण",
@@ -97,7 +105,11 @@ const tdsSvgI18n: Record<Language, {
     activeBadge: "सक्रिय ✓",
     form16aGen: "फॉर्म 16A PDF जनरेशन",
     certsExported: "24 प्रमाणपत्र निर्यात किए गए",
-    tracesFooter: "✓ सभी TRACES प्रमाणपत्र डिजिटल रूप से हस्ताक्षरित।"
+    tracesFooter: "✓ सभी TRACES प्रमाणपत्र डिजिटल रूप से हस्ताक्षरित।",
+    aria1: "PAN दर मिलान इंजन",
+    aria2: "PAN सत्यापन खाता",
+    aria3: "TDS चालान रसीद",
+    aria4: "TRACES प्रमाणपत्र निष्कर्षण"
   },
   kn: {
     form24Q: "ಫಾರ್ಮ್ 24Q",
@@ -106,16 +118,16 @@ const tdsSvgI18n: Record<Language, {
     vendorDed: "ವೇತನೇತರ ಪೂರೈಕೆದಾರ",
     invPay: "ಇನ್‌ವಾಯ್ಸ್ ಪಾವತಿ",
     cut2Pct: "ಕಡಿತ @ 2%",
-    netVendor: "ನಿವ್ವಳ ಪಾವತಿ",
-    panTitle: "PAN ದೃಢೀಕರಣ ಮತ್ತು ಸ್ಥಿತಿ",
+    netVendor: "ನಿವ್ವಳ ಪೂರೈಕೆದಾರ ಪಾವತಿ",
+    panTitle: "PAN ದೃಢೀಕರಣ ಮತ್ತು ಕಡಿತದಾರರ ಸ್ಥಿತಿ",
     deducteePan: "ಕಡಿತದಾರರ PAN",
     validBadge: "ಮಾನ್ಯ ✓",
-    secMatch: "ಸೆಕ್ಷನ್ ಹೊಂದಾಣಿಕೆ",
+    secMatch: "ದ್ವಿಪಕ್ಷೀಯ ಸೆಕ್ಷನ್ ಹೊಂದಾಣಿಕೆ",
     matchOk: "ಸರಿ ಇದೆ",
-    penalFlag: "ದಂಡ ಪರಿಶೀಲನೆ (206AA)",
-    noInvalid: "ಯಾವುದೇ ದೋಷವಿಲ್ಲ",
+    penalFlag: "ದಂಡ ಪರಿಶೀಲನೆ (ಸೆಕ್ಷನ್ 206AA)",
+    noInvalid: "ಅಮಾನ್ಯ ಪ್ರೊಫೈಲ್‌ಗಳಿಲ್ಲ",
     passBadge: "ಪಾಸ್ ✓",
-    panFooter: "✓ ಯಶಸ್ವಿಯಾಗಿ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. 0 ದಂಡ ದರಗಳು.",
+    panFooter: "✓ ಯಶಸ್ವಿಯಾಗಿ ಪರಿಶೀಲಿಸಲಾಗಿದೆ. 0 ಖಾತೆಗಳು ದಂಡ ದರಕ್ಕೆ ಗುರುತಿಸಲ್ಪಟ್ಟಿವೆ.",
     challanTitle: "ಚಲನ್ ITNS-281 ದೃಢೀಕರಣ",
     sectionDues: "ಫೈಲಿಂಗ್ ಸೆಕ್ಷನ್ ಬಾಕಿ",
     paidAmt: "ಪಾವತಿಸಿದ ಮೊತ್ತ",
@@ -123,41 +135,49 @@ const tdsSvgI18n: Record<Language, {
     nsdlFooter: "✓ ತೆರಿಗೆ ಕ್ರೆಡಿಟ್ NSDL ನೆಟ್‌ವರ್ಕ್‌ಗೆ ಜಮೆಯಾಗಿದೆ.",
     tracesTitle: "TRACES ಪೋರ್ಟಲ್ ಲಿಂಕ್",
     qPdf: "ತ್ರೈಮಾಸಿಕ PDF ಡೌನ್‌ಲೋಡ್",
-    q1Verified: "Q1 ರಿಟರ್ನ್ ದೃಢೀಕೃತ",
+    q1Verified: "Q1 ರಿಟರ್ನ್‌ಗಳು ದೃಢೀಕೃತ",
     activeBadge: "ಸಕ್ರಿಯ ✓",
     form16aGen: "ಫಾರ್ಮ್ 16A PDF ರಚನೆ",
     certsExported: "24 ಪ್ರಮಾಣಪತ್ರಗಳು ರಫ್ತಾಗಿವೆ",
-    tracesFooter: "✓ ಎಲ್ಲಾ TRACES ಪ್ರಮಾಣಪತ್ರಗಳು ಡಿಜಿಟಲ್ ಸಹಿ ಹೊಂದಿವೆ."
+    tracesFooter: "✓ ಎಲ್ಲಾ TRACES ಪ್ರಮಾಣಪತ್ರಗಳು ಡಿಜಿಟಲ್ ಸಹಿ ಹೊಂದಿವೆ.",
+    aria1: "PAN ದರ ಎಂಜಿನ್ ಹೊಂದಾಣಿಕೆ",
+    aria2: "PAN ದೃಢೀಕರಣ ಲೆಡ್ಜರ್",
+    aria3: "TDS ಚಲನ್ ರಸೀದಿ",
+    aria4: "TRACES ಪ್ರಮಾಣಪತ್ರ ಡೌನ್‌ಲೋಡ್"
   },
   te: {
     form24Q: "ఫారమ్ 24Q",
     salariedDed: "జీతం కోతలు",
     form26Q: "ఫారమ్ 26Q",
-    vendorDed: "వెండర్ చెల్లింపులు",
+    vendorDed: "జీతేతర వెండర్",
     invPay: "ఇన్వాయిస్ చెల్లింపు",
     cut2Pct: "కోత @ 2%",
-    netVendor: "నికర చెల్లింపు",
-    panTitle: "PAN ధృవీకరణ & స్థితి",
+    netVendor: "నికర వెండర్ చెల్లింపు",
+    panTitle: "PAN ధృవీకరణ & డిడక్టీ స్థితి",
     deducteePan: "డిడక్టీ PAN",
     validBadge: "చెల్లుబాటు ✓",
-    secMatch: "సెక్షన్ సరిపోలిక",
+    secMatch: "ద్వైపాక్షిక సెక్షన్ సరిపోలిక",
     matchOk: "సరిపోయింది",
-    penalFlag: "పెనాల్టీ తనిఖీ (206AA)",
-    noInvalid: "తప్పులు లేవు",
+    penalFlag: "పెనాల్టీ తనిఖీ (సెక్షన్ 206AA)",
+    noInvalid: "చెల్లని ప్రొఫైల్‌లు లేవు",
     passBadge: "పాస్ ✓",
-    panFooter: "✓ విజయవంతంగా ధృవీకరించబడింది. 0 పెనాల్టీ ఖాతాలు.",
+    panFooter: "✓ విజయవంతంగా ధృవీకరించబడింది. 0 ఖాతాలు పెనాల్టీ రేటుకు గుర్తించబడ్డాయి.",
     challanTitle: "చలాన్ ITNS-281 నిర్ధారణ",
     sectionDues: "ఫైలింగ్ సెక్షన్ బకాయిలు",
     paidAmt: "చెల్లించిన మొత్తం",
     cinLabel: "చలాన్ గుర్తింపు (CIN)",
-    nsdlFooter: "✓ పన్ను క్రెడిట్ NSDL నెట్‌వర్క్‌కు జమ అయింది.",
+    nsdlFooter: "✓ పన్ను క్రೆడిట్ NSDL నెట్‌వర్క్‌కు జమ అయింది.",
     tracesTitle: "TRACES పోర్టల్ లింక్",
     qPdf: "త్రైమాసిక PDF డౌన్‌లోడ్‌లు",
     q1Verified: "Q1 రిటర్న్‌లు ధృవీకరించబడ్డాయి",
     activeBadge: "యాక్టివ్ ✓",
     form16aGen: "ఫారమ్ 16A PDF తయారీ",
-    certsExported: "24 సర్టిఫికేట్లు సిద్ధం",
-    tracesFooter: "✓ అన్ని TRACES సర్టిఫికేట్లు డిజిటల్ సంతకంతో సిద్ధంగా ఉన్నాయి."
+    certsExported: "24 సర్టిఫికేట్లు ఎగుమతి చేయబడ్డాయి",
+    tracesFooter: "✓ అన్ని TRACES సర్టిఫికేట్లు డిజిటల్ సంతకంతో సిద్ధంగా ఉన్నాయి.",
+    aria1: "PAN రేటు ఇంజిన్ సరిపోలిక",
+    aria2: "PAN ధృవీకరణ లెడ్జర్",
+    aria3: "TDS చలాన్ రసీదు",
+    aria4: "TRACES సర్టిఫికేట్ సేకరణ"
   },
   mr: {
     form24Q: "फॉर्म 24Q",
@@ -166,18 +186,18 @@ const tdsSvgI18n: Record<Language, {
     vendorDed: "बिगर-पगारदार पुरवठादार",
     invPay: "बिल पेमेंट",
     cut2Pct: "कपात @ 2%",
-    netVendor: "निव्वळ पेमेंट",
-    panTitle: "PAN पडताळणी व स्थिती",
+    netVendor: "निव्वळ पुरवठादार पेमेंट",
+    panTitle: "PAN पडताळणी व कपातधारक स्थिती",
     deducteePan: "कपातधारक PAN",
     validBadge: "वैध ✓",
-    secMatch: "कलम जुळवणी",
+    secMatch: "द्विपक्षीय कलम जुळवणी",
     matchOk: "जुळले",
-    penalFlag: "दंड तपासणी (206AA)",
-    noInvalid: "अवैध खाते नाही",
+    penalFlag: "दंड तपासणी (कलम 206AA)",
+    noInvalid: "अवैध प्रोफाइल नाहीत",
     passBadge: "पास ✓",
     panFooter: "✓ यशस्वीरित्या प्रमाणित. 0 दंड दर खाती.",
     challanTitle: "चलन ITNS-281 पुष्टीकरण",
-    sectionDues: "कलम देयके",
+    sectionDues: "फायलिंग कलम देयके",
     paidAmt: "भरलेली रक्कम",
     cinLabel: "चलन ओळख क्रमांक (CIN)",
     nsdlFooter: "✓ कर जमा केंद्रीय NSDL नेटवर्कवर नोंदवली.",
@@ -186,24 +206,28 @@ const tdsSvgI18n: Record<Language, {
     q1Verified: "Q1 रिटर्न्स प्रमाणित",
     activeBadge: "सक्रिय ✓",
     form16aGen: "फॉर्म 16A PDF निर्मिती",
-    certsExported: "24 प्रमाणपत्रे तयार",
-    tracesFooter: "✓ सर्व TRACES प्रमाणपत्रे डिजिटल स्वाक्षरीसह तयार."
+    certsExported: "24 प्रमाणपत्रे निर्यात केली",
+    tracesFooter: "✓ सर्व TRACES प्रमाणपत्रे डिजिटल स्वाक्षरीसह तयार.",
+    aria1: "PAN दर इंजिन जुळवणी",
+    aria2: "PAN पडताळणी खातेवही",
+    aria3: "TDS चलन पावती",
+    aria4: "TRACES प्रमाणपत्र डाउनलोड"
   },
   ta: {
     form24Q: "படிவம் 24Q",
     salariedDed: "சம்பளப் பிடித்தம்",
     form26Q: "படிவம் 26Q",
-    vendorDed: "விற்பனையாளர் பிடித்தம்",
-    invPay: "பில் தொகை",
+    vendorDed: "சம்பளமற்ற விற்பனையாளர்",
+    invPay: "இன்வாய்ஸ் தொகை",
     cut2Pct: "பிடித்தம் @ 2%",
-    netVendor: "நிகர தொகை",
-    panTitle: "PAN சரிபார்ப்பு மற்றும் நிலை",
+    netVendor: "நிகர விற்பனையாளர் தொகை",
+    panTitle: "PAN சரிபார்ப்பு மற்றும் பெறுநர் நிலை",
     deducteePan: "பெறுநர் PAN",
     validBadge: "செல்லும் ✓",
-    secMatch: "பிரிவு பொருத்தம்",
+    secMatch: "இருதரப்பு பிரிவு பொருத்தம்",
     matchOk: "பொருந்தியது",
-    penalFlag: "அபராத சோதனை (206AA)",
-    noInvalid: "தவறான கணக்கு இல்லை",
+    penalFlag: "அபராத சோதனை (பிரிவு 206AA)",
+    noInvalid: "தவறான சுயவிவரங்கள் இல்லை",
     passBadge: "தேர்ச்சி ✓",
     panFooter: "✓ வெற்றிகரமாக சரிபார்க்கப்பட்டது. 0 அபராத கணக்குகள்.",
     challanTitle: "சலான் ITNS-281 உறுதிப்படுத்தல்",
@@ -216,8 +240,12 @@ const tdsSvgI18n: Record<Language, {
     q1Verified: "Q1 ரிட்டர்ன்கள் சரிபார்க்கப்பட்டன",
     activeBadge: "செயலில் ✓",
     form16aGen: "படிவம் 16A PDF உருவாக்கம்",
-    certsExported: "24 சான்றிதழ்கள் தயார்",
-    tracesFooter: "✓ அனைத்து TRACES சான்றிதழ்களும் டிஜிட்டல் கையொப்பத்துடன் தயார்."
+    certsExported: "24 சான்றிதழ்கள் ஏற்றுமதி செய்யப்பட்டன",
+    tracesFooter: "✓ அனைத்து TRACES சான்றிதழ்களும் டிஜிட்டல் கையொப்பத்துடன் தயார்.",
+    aria1: "PAN விகிதப் பொருத்தம்",
+    aria2: "PAN சரிபார்ப்புப் பேரேடு",
+    aria3: "TDS சலான் ரசீது",
+    aria4: "TRACES சான்றிதழ் பதிவிறக்கம்"
   }
 };
 
@@ -228,7 +256,7 @@ function TdsIllustration({ lang }: { lang: Language }) {
   const slides = [
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="PAN rate engine matching">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria1}>
           <rect width="440" height="220" rx="16" fill="#FFF1F2" />
           
           <g transform="translate(15, 20)">
@@ -272,7 +300,7 @@ function TdsIllustration({ lang }: { lang: Language }) {
     },
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="PAN Validation ledger">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria2}>
           <rect width="440" height="220" rx="16" fill="#F8FAFC" />
           
           <g transform="translate(45, 30)">
@@ -304,7 +332,7 @@ function TdsIllustration({ lang }: { lang: Language }) {
     },
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="TDS Challan Receipt">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria3}>
           <rect width="440" height="220" rx="16" fill="#FFF1F2" />
           
           <g transform="translate(60, 25)">
@@ -334,7 +362,7 @@ function TdsIllustration({ lang }: { lang: Language }) {
     },
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="TRACES Certificate Extraction">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria4}>
           <rect width="440" height="220" rx="16" fill="#FFF5F5" />
           
           <g transform="translate(80, 25)">

@@ -42,6 +42,10 @@ const payrollSvgI18n: Record<Language, {
   volumeLabel: string;
   secCodeLabel: string;
   dispatchFooter: string;
+  aria1: string;
+  aria2: string;
+  aria3: string;
+  aria4: string;
 }> = {
   en: {
     payslipTitle: "Salary Payslip Summary",
@@ -75,7 +79,11 @@ const payrollSvgI18n: Record<Language, {
     completedBatch: "COMPLETED (24 Cleared)",
     volumeLabel: "Processed Volume",
     secCodeLabel: "Verification Code",
-    dispatchFooter: "✓ Form 16, EPF matched & Bank salary wire completed."
+    dispatchFooter: "✓ Form 16, EPF matched & Bank salary wire completed.",
+    aria1: "Salary Breakdown slip",
+    aria2: "EPF Contributions breakdown",
+    aria3: "Professional Tax state scales",
+    aria4: "Bank Salary remittance status"
   },
   hi: {
     payslipTitle: "वेतन पर्ची सारांश",
@@ -103,19 +111,23 @@ const payrollSvgI18n: Record<Language, {
     slab3: "आय > ₹25,000",
     perMonth200: "₹200 / माह ✓",
     statesMatched: "महाराष्ट्र / कर्नाटक स्लैब मिलान",
-    fullyOk: "सत्यापित",
-    dispatchTitle: "प्रत्यक्ष वेतन भुगतान (HDFC कॉर्पोरेट)",
+    fullyOk: "पूरी तरह सही",
+    dispatchTitle: "प्रत्यक्ष वेतन भुगतान खाता (HDFC कॉर्पोरेट)",
     batchLabel: "भुगतान बैच",
-    completedBatch: "पूर्ण (24 वेतन स्वीकृत)",
+    completedBatch: "पूर्ण (24 स्वीकृत)",
     volumeLabel: "कुल संसाधित राशि",
     secCodeLabel: "सत्यापन कोड",
-    dispatchFooter: "✓ फॉर्म 16, EPF मिलान और बैंक वेतन हस्तांतरण पूर्ण।"
+    dispatchFooter: "✓ फॉर्म 16, EPF मिलान और बैंक वेतन हस्तांतरण पूर्ण।",
+    aria1: "वेतन विवरण पर्ची",
+    aria2: "EPF योगदान विवरण",
+    aria3: "व्यावसायिक कर राज्य स्लैब",
+    aria4: "बैंक वेतन भुगतान स्थिति"
   },
   kn: {
     payslipTitle: "ವೇತನ ಪತ್ರದ ಸಾರಾಂಶ",
     grossEarnings: "ಒಟ್ಟು ಗಳಿಕೆ (Basic + HRA)",
     empPf: "ಉದ್ಯೋಗಿ PF ಕೊಡುಗೆ (12%)",
-    ptSlab: "ವೃತ್ತಿಪರ ತೆರಿಗೆ (PT)",
+    ptSlab: "ವೃತ್ತಿಪರ ತೆರಿಗೆ (PT ಸ್ಲ್ಯಾಬ್)",
     tdsSec192: "ಶಾಸನಬದ್ಧ TDS (ಸೆಕ್ಷನ್ 192)",
     netSalary: "ನಿವ್ವಳ ವಿತರಿಸಿದ ವೇತನ",
     epfTitle: "EPF (ಭವಿಷ್ಯ ನಿಧಿ)",
@@ -129,7 +141,7 @@ const payrollSvgI18n: Record<Language, {
     erContrib: "ಉದ್ಯೋಗದಾತ ಪಾಲು",
     esiStatus: "ESI ಚಲನ್ ಸ್ಥಿತಿ",
     processed: "ಪ್ರಕ್ರಿಯೆ ಪೂರ್ಣ ✓",
-    ptTitle: "ರಾಜ್ಯ PT ಸ್ಲ್ಯಾಬ್‌ಗಳು (ಮಾಸಿಕ)",
+    ptTitle: "ರಾಜ್ಯ PT ಸ್ಲ್ಯಾಬ್‌ಗಳು (ಮಾಸಿಕ ಗಳಿಕೆ)",
     slab1: "ಗಳಿಕೆ ≤ ₹15,000",
     nilExempt: "ಶೂನ್ಯ (ವಿನಾಯಿತಿ)",
     slab2: "ಗಳಿಕೆ ₹15,001 - ₹25,000",
@@ -138,12 +150,16 @@ const payrollSvgI18n: Record<Language, {
     perMonth200: "₹200 / ತಿಂಗಳು ✓",
     statesMatched: "ಮಹಾರಾಷ್ಟ್ರ / ಕರ್ನಾಟಕ ಸ್ಲ್ಯಾಬ್ ಹೊಂದಾಣಿಕೆ",
     fullyOk: "ಸಂಪೂರ್ಣ ಸರಿ",
-    dispatchTitle: "ನೇರ ವೇತನ ರವಾನೆ (HDFC ಕಾರ್ಪೊರೇಟ್)",
+    dispatchTitle: "ನೇರ ರವಾನೆ ಲೆಡ್ಜರ್ (HDFC ಕಾರ್ಪೊರೇಟ್)",
     batchLabel: "ಪಾವತಿ ಬ್ಯಾಚ್",
-    completedBatch: "ಪೂರ್ಣಗೊಂಡಿದೆ (24 ವೇತನ)",
-    volumeLabel: "ಒಟ್ಟು ಮೊತ್ತ",
+    completedBatch: "ಪೂರ್ಣಗೊಂಡಿದೆ (24 ಕ್ಲಿಯರ್ ಆಗಿದೆ)",
+    volumeLabel: "ಪ್ರಕ್ರಿಯೆಗೊಳಿಸಿದ ಮೊತ್ತ",
     secCodeLabel: "ದೃಢೀಕರಣ ಕೋಡ್",
-    dispatchFooter: "✓ ಫಾರ್ಮ್ 16, EPF ಹೊಂದಾಣಿಕೆ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾವತಿ ಪೂರ್ಣ."
+    dispatchFooter: "✓ ಫಾರ್ಮ್ 16, EPF ಹೊಂದಾಣಿಕೆ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾವತಿ ಪೂರ್ಣ.",
+    aria1: "ವೇತನ ವಿವರ ಪತ್ರ",
+    aria2: "EPF ಕೊಡುಗೆಗಳ ವಿವರ",
+    aria3: "ವೃತ್ತಿಪರ ತೆರಿಗೆ ರಾಜ್ಯ ಶ್ರೇಣಿಗಳು",
+    aria4: "ಬ್ಯಾಂಕ್ ವೇತನ ರವಾನೆ ಸ್ಥಿತಿ"
   },
   te: {
     payslipTitle: "జీతం పేస్లిప్ సారాంశం",
@@ -163,7 +179,7 @@ const payrollSvgI18n: Record<Language, {
     erContrib: "సంస్థ వాటా",
     esiStatus: "ESI చలాన్ స్థితి",
     processed: "పూర్తయింది ✓",
-    ptTitle: "రాష్ట్ర PT శ్లాబ్‌లు (నెలవారీ)",
+    ptTitle: "రాష్ట్ర PT శ్లాబ్‌లు (నెలవారీ ఆదాయం)",
     slab1: "ఆదాయం ≤ ₹15,000",
     nilExempt: "సున్నా (మినహాయింపు)",
     slab2: "ఆదాయం ₹15,001 - ₹25,000",
@@ -172,12 +188,16 @@ const payrollSvgI18n: Record<Language, {
     perMonth200: "₹200 / నెల ✓",
     statesMatched: "మహారాష్ట్ర / కర్ణాటక శ్లాబ్ సరిపోలింది",
     fullyOk: "పూర్తిగా సరే",
-    dispatchTitle: "నేరుగా జీతం చెల్లింపు (HDFC కార్పొరేట్)",
+    dispatchTitle: "నేరుగా చెల్లింపు లెడ్జర్ (HDFC కార్పొరేట్)",
     batchLabel: "చెల్లింపు బ్యాచ్",
-    completedBatch: "పూర్తి (24 జీతాలు)",
-    volumeLabel: "మొత్తం విలువ",
+    completedBatch: "పూర్తయింది (24 క్లియర్ అయ్యాయి)",
+    volumeLabel: "ప్రాసెస్ చేసిన మొత్తం",
     secCodeLabel: "ధృవీకరణ కోడ్",
-    dispatchFooter: "✓ ఫారమ్ 16, EPF సరిపోలిక & బ్యాంక్ బదిలీ పూర్తయింది."
+    dispatchFooter: "✓ ఫారమ్ 16, EPF సరిపోలిక & బ్యాంక్ బదిలీ పూర్తయింది.",
+    aria1: "జీతం వివరాల స్లిప్",
+    aria2: "EPF సహకార వివరాలు",
+    aria3: "వృత్తి పన్ను రాష్ట్ర శ్రేణులు",
+    aria4: "బ్యాంక్ జీతం చెల్లింపు స్థితి"
   },
   mr: {
     payslipTitle: "पगार पावती सारांश",
@@ -206,18 +226,22 @@ const payrollSvgI18n: Record<Language, {
     perMonth200: "₹200 / महिना ✓",
     statesMatched: "महाराष्ट्र / कर्नाटक स्लॅब जुळलेले",
     fullyOk: "पूर्णपणे योग्य",
-    dispatchTitle: "थेट पगार वितरण (HDFC कॉर्पोरेट)",
+    dispatchTitle: "थेट वितरण खातेवही (HDFC कॉर्पोरेट)",
     batchLabel: "वितरण बॅच",
     completedBatch: "पूर्ण (24 पगार मंजूर)",
-    volumeLabel: "एकूण रक्कम",
+    volumeLabel: "प्रक्रिया केलेली रक्कम",
     secCodeLabel: "पडताळणी कोड",
-    dispatchFooter: "✓ फॉर्म 16, EPF जुळवणी व बँक पगार हस्तांतरण पूर्ण."
+    dispatchFooter: "✓ फॉर्म 16, EPF जुळवणी व बँक पगार हस्तांतरण पूर्ण.",
+    aria1: "पगार तपशील पावती",
+    aria2: "EPF योगदान तपशील",
+    aria3: "व्यवसाय कर राज्य स्तर",
+    aria4: "बँक पगार वितरण स्थिती"
   },
   ta: {
     payslipTitle: "சம்பள சீட்டு சுருக்கம்",
     grossEarnings: "மொத்த வருமானம் (Basic + HRA)",
     empPf: "ஊழியர் PF பங்களிப்பு (12%)",
-    ptSlab: "தொழில் வரி (PT)",
+    ptSlab: "தொழில் வரி (PT அடுக்கு)",
     tdsSec192: "சட்டரீதியான TDS (பிரிவு 192)",
     netSalary: "நிகர கைக்கு வரும் சம்பளம்",
     epfTitle: "EPF (வருங்கால வைப்பு நிதி)",
@@ -231,21 +255,25 @@ const payrollSvgI18n: Record<Language, {
     erContrib: "நிறுவன பங்கு",
     esiStatus: "ESI சலான் நிலை",
     processed: "செயலாக்கப்பட்டது ✓",
-    ptTitle: "மாநில PT அடுக்குகள் (மாதாந்திரம்)",
+    ptTitle: "மாநில PT அடுக்குகள் (மாதாந்திர வருமானம்)",
     slab1: "வருமானம் ≤ ₹15,000",
     nilExempt: "இல்லை (விலக்கு)",
     slab2: "வருமானம் ₹15,001 - ₹25,000",
     perMonth150: "₹150 / மாதம்",
     slab3: "வருமானம் > ₹25,000",
     perMonth200: "₹200 / மாதம் ✓",
-    statesMatched: "மகாராஷ்டிரா / கர்நாடகா அடுக்குகள்",
-    fullyOk: "சரிபார்க்கப்பட்டது",
-    dispatchTitle: "நேரடி சம்பள பரிமாற்றம் (HDFC)",
+    statesMatched: "மகாராஷ்டிரா / கர்நாடகா அடுக்குகள் பொருந்தின",
+    fullyOk: "முழுவதும் சரி",
+    dispatchTitle: "நேரடி பரிமாற்றப் பேரேடு (HDFC கார்ப்பரேட்)",
     batchLabel: "பரிமாற்ற தொகுதி",
-    completedBatch: "முடிந்தது (24 சம்பளம்)",
-    volumeLabel: "மொத்த தொகை",
+    completedBatch: "முடிந்தது (24 தீர்க்கப்பட்டது)",
+    volumeLabel: "செயலாக்கப்பட்ட தொகை",
     secCodeLabel: "சரிபார்ப்பு குறியீடு",
-    dispatchFooter: "✓ படிவம் 16, EPF சரிபார்ப்பு & வங்கி பரிமாற்றம் முடிந்தது."
+    dispatchFooter: "✓ படிவம் 16, EPF சரிபார்ப்பு & வங்கி பரிமாற்றம் முடிந்தது.",
+    aria1: "சம்பள விவரச் சீட்டு",
+    aria2: "EPF பங்களிப்பு விவரம்",
+    aria3: "தொழில் வரி மாநில அளவுகள்",
+    aria4: "வங்கி சம்பள பரிமாற்ற நிலை"
   }
 };
 
@@ -256,7 +284,7 @@ function PayrollIllustration({ lang }: { lang: Language }) {
   const slides = [
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="Salary Breakdown slip">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria1}>
           <rect width="440" height="220" rx="16" fill="#ECFDF5" />
           
           <g transform="translate(15, 15)">
@@ -290,7 +318,7 @@ function PayrollIllustration({ lang }: { lang: Language }) {
     },
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="EPF Contributions breakdown">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria2}>
           <rect width="440" height="220" rx="16" fill="#F8FAFC" />
           
           <g transform="translate(40, 30)">
@@ -340,7 +368,7 @@ function PayrollIllustration({ lang }: { lang: Language }) {
     },
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="Professional Tax state scales">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria3}>
           <rect width="440" height="220" rx="16" fill="#F0FDF4" />
           
           <g transform="translate(60, 35)">
@@ -369,7 +397,7 @@ function PayrollIllustration({ lang }: { lang: Language }) {
     },
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="Bank Salary remittance status">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria4}>
           <rect width="440" height="220" rx="16" fill="#F0FDF4" />
           
           <g transform="translate(50, 30)">

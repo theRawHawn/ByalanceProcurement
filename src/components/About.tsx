@@ -82,11 +82,11 @@ const aboutLocalTranslations = {
       },
       {
         alt: "वैध जीएसटी टैक्स इनवॉइस के साथ डोरस्टेप डिलीवरी",
-        caption: "100% ITC क्लेम के लिए वैध GST टैक्स इनवॉइस के साथ पूरे भारत में सुरक्षित डोरस्टेप डिलीवरी।"
+        caption: "100% ITC क्लेम के लिए वैध GST टैक्स इनवॉइस के साथ पूरे भारत में बीमित डोरस्टेप डिलीवरी।"
       },
       {
         alt: "लेखा और बहीखाता सेवाएँ",
-        caption: "सटीक बहीखाता पद्धति, बैलेंस शीट फाइनलाइजेशन, और विशेषज्ञ वित्तीय परामर्श।"
+        caption: "एंड-टू-एंड बहीखाता पद्धति, बैलेंस शीट फाइनलाइजेशन, और वित्तीय मॉडलिंग परामर्श।"
       },
       {
         alt: "वस्तु एवं सेवा कर (GST) अनुपालन",
@@ -122,7 +122,7 @@ const aboutLocalTranslations = {
       },
       {
         alt: "ಜಾಗತಿಕ ಹಾರ್ಡ್‌ವೇರ್ ಸೋರ್ಸಿಂಗ್ ಮತ್ತು ಪೂರೈಕೆದಾರರ ಪರಿಶೀಲನೆ",
-        caption: "ಭಾರತೀಯ ಹಾರ್ಡ್‌ವೇರ್ ತಂಡಗಳಿಗೆ ಎಂಡ್-ಟು-ಎಂಡ್ ಜಾಗತಿಕ ಸೋರ್ಸಿಂಗ್, ಪೂರೈಕೆದಾರರ ಪರಿಶೀಲನೆ ಮತ್ತು ಪಾರದರ್ಶಕ INR ಕೋಟ್‌ಗಳು."
+        caption: "ಭಾರತೀಯ ಹಾರ್ಡ್‌ವೇರ್ ತಂಡಗಳಿಗೆ ಎಂಡ್-ಟು-ಎಂಡ್ ಜಾಗತಿಕ ಸೋರ್ಸಿಂಗ್, ಪೂರೈಕೆದಾರರ ಪರಿಶೀಲನೆ ಮತ್ತು ಪಾರದರ್ಶಕ INR ಲ್ಯಾಂಡೆಡ್ ಕೋಟ್‌ಗಳು."
       },
       {
         alt: "ಆಮದು ಕಸ್ಟಮ್ಸ್ ಕ್ಲಿಯರೆನ್ಸ್ ಮತ್ತು HSN ದಾಖಲೆ",
@@ -130,11 +130,11 @@ const aboutLocalTranslations = {
       },
       {
         alt: "ಮಾನ್ಯ GST ತೆರಿಗೆ ಇನ್‌ವಾಯ್ಸ್‌ನೊಂದಿಗೆ ಮನೆಬಾಗಿಲಿಗೆ ವಿತರಣೆ",
-        caption: "100% ITC ಕ್ಲೈಮ್‌ಗಾಗಿ ಮಾನ್ಯ GST ತೆರಿಗೆ ಇನ್‌ವಾಯ್ಸ್‌ನೊಂದಿಗೆ ಭಾರತದಾದ್ಯಂತ ಸುರಕ್ಷಿತ ವಿತರಣೆ."
+        caption: "100% ITC ಕ್ಲೈಮ್‌ಗಾಗಿ ಮಾನ್ಯ GST ತೆರಿಗೆ ಇನ್‌ವಾಯ್ಸ್‌ನೊಂದಿಗೆ ಭಾರತದಾದ್ಯಂತ ವಿಮಾ ಸುರಕ್ಷಿತ ಮನೆಬಾಗಿಲಿಗೆ ವಿತರಣೆ."
       },
       {
         alt: "ಲೆಕ್ಕಪತ್ರ ನಿರ್ವಹಣೆ ಹಾಗೂ ಬುಕ್ಕೀಪಿಂಗ್ ಸೇವೆಗಳು",
-        caption: "ಕೊನೆಯಿಂದ ಕೊನೆಯವರೆಗಿನ ಬುಕ್‌ಕೀಪಿಂಗ್, ಬ್ಯಾಲೆನ್ಸ್ ಶೀಟ್ ಅಂತಿಮಗೊಳಿಸುವಿಕೆ ಮತ್ತು ತಜ್ಞ ಹಣಕಾಸು ಸಲಹೆ."
+        caption: "ಕೊನೆಯಿಂದ ಕೊನೆಯವರೆಗಿನ ಬುಕ್‌ಕೀಪಿಂಗ್, ಬ್ಯಾಲೆನ್ಸ್ ಶೀಟ್ ಅಂತಿಮಗೊಳಿಸುವಿಕೆ ಮತ್ತು ಹಣಕಾಸು ಮಾಡೆಲಿಂಗ್ ಸಲಹೆ."
       },
       {
         alt: "ಸರಕು ಮತ್ತು ಸೇವಾ ತೆರಿಗೆ (GST) ಪಾಲನೆ",
@@ -178,11 +178,11 @@ const aboutLocalTranslations = {
       },
       {
         alt: "చెల్లుబాటు అయ్యే GST టాక్స్ ఇన్వాయిస్‌తో డోర్‌స్టెప్ డెలివరీ",
-        caption: "100% ITC క్లెయిమ్‌ల కోసం చెల్లుబాటు అయ్యే GST టాక్స్ ఇన్వాయిస్‌తో భారతదేశవ్యాప్తంగా డోర్‌స్టెప్ డెలివరీ."
+        caption: "100% ITC క్లెయిమ్‌ల కోసం చెల్లుబాటు అయ్యే GST టాక్స్ ఇన్వాయిస్‌తో భారతదేశవ్యాప్తంగా బీమాతో కూడిన డోర్‌స్టెప్ డెలివరీ."
       },
       {
         alt: "అకౌంటింగ్ మరియు బుక్ కీపింగ్ సేవలు",
-        caption: "ఎండ్-టు-ఎండ్ బుక్ కీపింగ్, బ్యాలెన్స్ షీట్ ఫైనలైజేషన్ మరియు నిపుణుల సలహాలు."
+        caption: "ఎండ్-టు-ఎండ్ బుక్ కీపింగ్, బ్యాలెన్స్ షీట్ ఫైనలైజేషన్ మరియు ఫైనాన్షియల్ మోడలింగ్ కన్సల్టేషన్."
       },
       {
         alt: "వస్తువులు మరియు సేవల పన్ను (GST) కంప్లైన్స్",
@@ -226,7 +226,7 @@ const aboutLocalTranslations = {
       },
       {
         alt: "वैध GST टॅक्स इनव्हॉइससह घरपोच डिलिव्हरी",
-        caption: "१००% ITC क्लेमसाठी वैध GST टॅक्स इनव्हॉइससह भारतभर विमाकृत घरपोच डिलिव्हरी."
+        caption: "100% ITC क्लेमसाठी वैध GST टॅक्स इनव्हॉइससह भारतभर विमाकृत घरपोच डिलिव्हरी."
       },
       {
         alt: "लेखा आणि बहीखाते सेवा",
@@ -234,7 +234,7 @@ const aboutLocalTranslations = {
       },
       {
         alt: "वस्तू आणि सेवा कर (GST) अनुपालन",
-        caption: "त्रासमुक्त जीएसटी नोंदणी, बाजूने रिटर्न फायलिंग आणि धोरणात्मक कर सल्ला."
+        caption: "त्रासमुक्त जीएसटी नोंदणी, बहु-राज्य रिटर्न फायलिंग आणि धोरणात्मक कर सल्ला."
       },
       {
         alt: "उगमस्थानी कर कपात (TDS) अनुपालन",
@@ -274,11 +274,11 @@ const aboutLocalTranslations = {
       },
       {
         alt: "செல்லுபடியாகும் GST வரி இன்வாய்ஸுடன் வீட்டு விநியோகம்",
-        caption: "100% ITC சலுகைக்கு செல்லுபடியாகும் GST வரி இன்வாய்ஸுடன் இந்தியா முழுவதும் பாதுகாப்பான வீட்டு விநியோகம்."
+        caption: "100% ITC சலுகைக்கு இணக்கமான GST வரி இன்வாய்ஸ்களுடன் இந்தியா முழுவதும் காப்பீடு செய்யப்பட்ட வீட்டு விநியோகம்."
       },
       {
         alt: "கணக்குப்பதிவு மற்றும் புத்தக மேலாண்மை சேவைகள்",
-        caption: "முழுமையான புத்தக மேலாண்மை, இருப்புநிலைக் குறிப்பு இறுதி செய்தல் மற்றும் நிபுணத்துவ நிதி ஆலோசனைகள்."
+        caption: "முழுமையான கணக்குப்பதிவு, இருப்புநிலைக் குறிப்பு இறுதி செய்தல் மற்றும் நிதி மாதிரியாக்கல் ஆலோசனைகள்."
       },
       {
         alt: "சரக்கு மற்றும் சேவை வரி (GST) இணக்கம்",
@@ -388,7 +388,7 @@ export default function About() {
 
         {/* ── ROW 1: TOP ── */}
         {/* Trophy - edge left */}
-        <div className="absolute left-[3%] top-[6%] hidden md:block animate-float-2 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={localTranslation.tooltips.excellence}>
+        <div className="absolute left-[3.5%] top-[7%] hidden md:block animate-float-2 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={localTranslation.tooltips.excellence}>
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <path d="M34,18 L66,18 L66,50 C66,66 50,74 50,74 C50,74 34,66 34,50 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
             <path d="M34,30 L20,30 L20,46 C20,54 27,57 34,55" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
@@ -398,7 +398,7 @@ export default function About() {
           </svg>
         </div>
         {/* Rupee coin - inner left top */}
-        <div className="absolute left-[22%] top-[4%] hidden lg:block animate-float-4 opacity-[0.08]" style={{animationDelay:'1.4s'}}>
+        <div className="absolute left-[22%] top-[7%] hidden lg:block animate-float-4 opacity-[0.08]" style={{animationDelay:'1.4s'}}>
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <circle cx="50" cy="50" r="38" stroke="currentColor" strokeWidth="2.5" />
             <circle cx="50" cy="50" r="29" stroke="currentColor" strokeWidth="1.5" />
@@ -406,18 +406,18 @@ export default function About() {
           </svg>
         </div>
         {/* Bill of Entry / Import Folder - center top (Procurement) */}
-        <div className="absolute left-[43%] top-[3%] hidden lg:block animate-float-3 opacity-[0.07]" style={{animationDelay:'0.6s'}}>
+        <div className="absolute left-[43%] top-[6%] hidden lg:block animate-float-3 opacity-[0.07]" style={{animationDelay:'0.6s'}}>
           <svg viewBox="0 0 90 110" className="w-12 h-16 text-slate-700 fill-none">
             <path d="M12,18 L40,18 L48,26 L78,26 L78,94 L12,94 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
-            <rect x="22" y="40" width="46" height="14" rx="2" stroke="currentColor" strokeWidth="1.5" />
-            <text x="45" y="50" fontFamily="sans-serif" fontWeight="900" fontSize="8" fill="currentColor" textAnchor="middle">IMPORT BOE</text>
+            <rect x="18" y="40" width="54" height="14" rx="2" stroke="currentColor" strokeWidth="1.5" />
+            <text x="45" y="49.5" fontFamily="sans-serif" fontWeight="900" fontSize="7" fill="currentColor" textAnchor="middle">IMPORT BOE</text>
             <line x1="22" y1="64" x2="68" y2="64" stroke="currentColor" strokeWidth="1.5" />
             <line x1="22" y1="74" x2="62" y2="74" stroke="currentColor" strokeWidth="1.5" />
             <line x1="22" y1="84" x2="54" y2="84" stroke="currentColor" strokeWidth="1.5" />
           </svg>
         </div>
         {/* Container Cargo Ship - inner right top (Procurement) */}
-        <div className="absolute right-[20%] top-[5%] hidden lg:block animate-float-5 opacity-[0.08]" style={{animationDelay:'2.1s'}}>
+        <div className="absolute right-[20%] top-[7%] hidden lg:block animate-float-5 opacity-[0.08]" style={{animationDelay:'2.1s'}}>
           <svg viewBox="0 0 120 80" className="w-16 h-11 text-slate-700 fill-none">
             <rect x="28" y="24" width="18" height="12" stroke="currentColor" strokeWidth="2" fill="white" />
             <rect x="50" y="24" width="18" height="12" stroke="currentColor" strokeWidth="2" fill="white" />
@@ -428,7 +428,7 @@ export default function About() {
           </svg>
         </div>
         {/* Target bullseye - edge right */}
-        <div className="absolute right-[3%] top-[7%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={localTranslation.tooltips.mission}>
+        <div className="absolute right-[3.5%] top-[7%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={localTranslation.tooltips.mission}>
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <circle cx="50" cy="50" r="34" stroke="currentColor" strokeWidth="2" />
             <circle cx="50" cy="50" r="22" stroke="currentColor" strokeWidth="2" />
@@ -463,8 +463,8 @@ export default function About() {
         {/* Air Freight Cargo Plane - center mid (Procurement) */}
         <div className="absolute left-[43%] top-[45%] hidden lg:block animate-float-4 opacity-[0.08] rotate-3" style={{animationDelay:'0.9s'}}>
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
-            <path d="M12,72 Q38,52 55,44" stroke="currentColor" strokeWidth="2" strokeDasharray="4 3" strokeLinecap="round" />
-            <path d="M84,22 L52,36 L34,26 L26,30 L40,44 L26,56 L18,54 L14,58 L26,64 L32,76 L36,72 L34,64 L46,50 L60,64 L64,56 L54,38 L84,22 Z" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" fill="white" />
+            <path d="M10,88 Q18,80 23,76" stroke="currentColor" strokeWidth="2" strokeDasharray="4 3" strokeLinecap="round" />
+            <path d="M82,18 L58,36 L28,22 L23,27 L45,45 L34,56 L20,52 L16,56 L28,65 L26,74 L35,72 L44,84 L48,80 L44,66 L55,55 L73,77 L78,72 L64,42 Z" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" fill="white" />
           </svg>
         </div>
         {/* Pie chart - inner right mid */}
@@ -479,7 +479,7 @@ export default function About() {
           </svg>
         </div>
         {/* Office building - edge right */}
-        <div className="absolute right-[3%] top-[40%] hidden md:block animate-float-5 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={localTranslation.tooltips.established}>
+        <div className="absolute right-[3.5%] top-[40%] hidden md:block animate-float-5 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={localTranslation.tooltips.established}>
           <svg viewBox="0 0 100 100" className="w-14 h-14 text-slate-700 fill-none">
             <rect x="22" y="18" width="56" height="70" rx="2" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <line x1="22" y1="34" x2="78" y2="34" stroke="currentColor" strokeWidth="1.5" />
@@ -494,7 +494,7 @@ export default function About() {
 
         {/* ── ROW 3: BOTTOM ── */}
         {/* Piggy bank - edge left */}
-        <div className="absolute left-[3%] bottom-[6%] hidden md:block animate-float-4 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={localTranslation.tooltips.save}>
+        <div className="absolute left-[3.5%] bottom-[7%] hidden md:block animate-float-4 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={localTranslation.tooltips.save}>
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <ellipse cx="44" cy="58" rx="28" ry="22" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <circle cx="68" cy="52" r="13" stroke="currentColor" strokeWidth="2" fill="white" />
@@ -512,7 +512,7 @@ export default function About() {
           </svg>
         </div>
         {/* Sealed Import Parcel Box - inner left bottom (Procurement) */}
-        <div className="absolute left-[21%] bottom-[5%] hidden lg:block animate-float-2 opacity-[0.08] -rotate-3" style={{animationDelay:'2.4s'}}>
+        <div className="absolute left-[21%] bottom-[7%] hidden lg:block animate-float-2 opacity-[0.08] -rotate-3" style={{animationDelay:'2.4s'}}>
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <path d="M18,32 L50,18 L82,32 L82,70 L50,84 L18,70 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
             <path d="M18,32 L50,46 L82,32" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
@@ -524,7 +524,7 @@ export default function About() {
           </svg>
         </div>
         {/* Hardware IC Microchip - inner right bottom (Procurement) */}
-        <div className="absolute right-[21%] bottom-[5%] hidden lg:block animate-float-3 opacity-[0.08]" style={{animationDelay:'1.1s'}}>
+        <div className="absolute right-[21%] bottom-[7%] hidden lg:block animate-float-3 opacity-[0.08]" style={{animationDelay:'1.1s'}}>
           <svg viewBox="0 0 100 100" className="w-12 h-12 text-slate-700 fill-none">
             <rect x="28" y="28" width="44" height="44" rx="5" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <rect x="38" y="38" width="24" height="24" rx="2" stroke="currentColor" strokeWidth="1.8" />
@@ -543,7 +543,7 @@ export default function About() {
           </svg>
         </div>
         {/* Safe/vault - edge right */}
-        <div className="absolute right-[3%] bottom-[7%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={localTranslation.tooltips.safe}>
+        <div className="absolute right-[3.5%] bottom-[7%] hidden md:block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={localTranslation.tooltips.safe}>
           <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
             <rect x="14" y="12" width="72" height="72" rx="5" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <circle cx="50" cy="50" r="18" stroke="currentColor" strokeWidth="2" />

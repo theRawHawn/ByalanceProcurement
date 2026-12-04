@@ -73,14 +73,14 @@ export default function Features() {
 
         {/* ── ROW 1: TOP ── */}
         {/* Shield - edge left (Compliance) */}
-        <div className="absolute left-[2%] sm:left-[3%] top-[4%] sm:top-[6%] block animate-float-2 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.security}>
+        <div className="absolute left-[3.5%] top-[7%] block animate-float-2 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.security}>
           <svg viewBox="0 0 100 100" className="w-10 h-10 md:w-16 md:h-16 text-slate-700 fill-none">
             <path d="M50,14 L80,27 L80,56 C80,71 65,82 50,88 C35,82 20,71 20,56 L20,27 Z" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" fill="white" />
             <path d="M35,51 L44,60 L65,39" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
         {/* Rupee Coin - inner left top (Accounting) */}
-        <div className="absolute left-[22%] top-[4%] hidden sm:block animate-float-4 opacity-[0.08]" style={{animationDelay:'1.2s'}}>
+        <div className="absolute left-[22%] top-[7%] hidden sm:block animate-float-4 opacity-[0.08]" style={{animationDelay:'1.2s'}}>
           <svg viewBox="0 0 100 100" className="w-10 h-10 md:w-14 md:h-14 text-slate-700 fill-none">
             <circle cx="50" cy="50" r="38" stroke="currentColor" strokeWidth="2.5" />
             <circle cx="50" cy="50" r="29" stroke="currentColor" strokeWidth="1.5" />
@@ -88,7 +88,7 @@ export default function Features() {
           </svg>
         </div>
         {/* Container Cargo Ship - center top (Procurement) */}
-        <div className="absolute left-[44%] top-[3%] hidden sm:block animate-float-3 opacity-[0.08] -rotate-3" style={{animationDelay:'0.8s'}}>
+        <div className="absolute left-[44%] top-[6%] hidden sm:block animate-float-3 opacity-[0.08] -rotate-3" style={{animationDelay:'0.8s'}}>
           <svg viewBox="0 0 120 80" className="w-16 h-11 md:w-24 md:h-16 text-slate-700 fill-none">
             <rect x="28" y="24" width="18" height="12" stroke="currentColor" strokeWidth="2" fill="white" />
             <rect x="50" y="24" width="18" height="12" stroke="currentColor" strokeWidth="2" fill="white" />
@@ -99,7 +99,7 @@ export default function Features() {
           </svg>
         </div>
         {/* Bar chart - inner right top (Accounting) */}
-        <div className="absolute right-[20%] top-[5%] hidden sm:block animate-float-5 opacity-[0.08]" style={{animationDelay:'2s'}}>
+        <div className="absolute right-[20%] top-[7%] hidden sm:block animate-float-5 opacity-[0.08]" style={{animationDelay:'2s'}}>
           <svg viewBox="0 0 100 100" className="w-10 h-10 md:w-14 md:h-14 text-slate-700 fill-none">
             <line x1="18" y1="82" x2="82" y2="82" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
             <line x1="18" y1="18" x2="18" y2="82" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
@@ -110,7 +110,7 @@ export default function Features() {
           </svg>
         </div>
         {/* Globe - edge right (Global Procurement & Multilingual) */}
-        <div className="absolute right-[2%] sm:right-[3%] top-[5%] sm:top-[7%] block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.global}>
+        <div className="absolute right-[3.5%] top-[7%] block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.global}>
           <svg viewBox="0 0 100 100" className="w-10 h-10 md:w-16 md:h-16 text-slate-700 fill-none">
             <circle cx="50" cy="50" r="32" stroke="currentColor" strokeWidth="2.5" />
             <ellipse cx="50" cy="50" rx="14" ry="32" stroke="currentColor" strokeWidth="1.5" />
@@ -122,7 +122,7 @@ export default function Features() {
 
         {/* ── ROW 2: MIDDLE ── */}
         {/* Sealed Import Parcel Box - edge left (Procurement) */}
-        <div className="absolute left-[2%] sm:left-[3%] top-[39%] sm:top-[40%] block animate-float-3 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.importBox}>
+        <div className="absolute left-[3.5%] top-[40%] block animate-float-3 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.importBox}>
           <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-14 md:h-14 text-slate-700 fill-none">
             <path d="M18,32 L50,18 L82,32 L82,70 L50,84 L18,70 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
             <path d="M18,32 L50,46 L82,32" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />
@@ -172,7 +172,7 @@ export default function Features() {
           </svg>
         </div>
         {/* Magnifying glass over BOM / Audit sheet - edge right mid */}
-        <div className="absolute right-[2%] sm:right-[3%] top-[37%] sm:top-[38%] block animate-float-5 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.reviews}>
+        <div className="absolute right-[3.5%] top-[38%] block animate-float-5 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.reviews}>
           <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-14 md:h-14 text-slate-700 fill-none">
             <rect x="18" y="18" width="46" height="58" rx="4" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <line x1="28" y1="34" x2="54" y2="34" stroke="currentColor" strokeWidth="1.5" />
@@ -185,7 +185,7 @@ export default function Features() {
 
         {/* ── ROW 3: BOTTOM ── */}
         {/* Lightbulb - edge left */}
-        <div className="absolute left-[2%] sm:left-[3%] bottom-[4%] sm:bottom-[6%] block animate-float-4 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.solutions}>
+        <div className="absolute left-[3.5%] bottom-[7%] block animate-float-4 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.solutions}>
           <svg viewBox="0 0 100 100" className="w-9 h-9 md:w-14 md:h-14 text-slate-700 fill-none">
             <path d="M50,14 C36,14 26,24 26,38 C26,48 32,56 40,60 L40,68 L60,68 L60,60 C68,56 74,48 74,38 C74,24 64,14 50,14 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
             <line x1="40" y1="74" x2="60" y2="74" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
@@ -195,26 +195,27 @@ export default function Features() {
           </svg>
         </div>
         {/* Cheque - inner left bottom (Accounting) */}
-        <div className="absolute left-[22%] bottom-[5%] hidden sm:block animate-float-2 opacity-[0.08] -rotate-3" style={{animationDelay:'2.2s'}}>
+        <div className="absolute left-[22%] bottom-[7%] hidden sm:block animate-float-2 opacity-[0.08] -rotate-3" style={{animationDelay:'2.2s'}}>
           <svg viewBox="0 0 130 78" className="w-20 h-12 md:w-28 md:h-16 text-slate-700 fill-none">
             <rect x="3" y="3" width="124" height="72" rx="3" stroke="currentColor" strokeWidth="2.5" fill="white" />
             <line x1="3" y1="20" x2="127" y2="20" stroke="currentColor" strokeWidth="1.5" />
-            <text x="12" y="15" fontFamily="sans-serif" fontWeight="700" fontSize="8" fill="currentColor">ACCOUNT PAYEE CHEQUE</text>
-            <line x1="12" y1="36" x2="115" y2="36" stroke="currentColor" strokeWidth="1.5" />
-            <line x1="12" y1="50" x2="92" y2="50" stroke="currentColor" strokeWidth="1.5" />
-            <text x="12" y="67" fontFamily="sans-serif" fontSize="9" fill="currentColor">₹ ___________________</text>
-            <path d="M96,62 C99,58 104,58 108,62 C112,66 116,66 120,62" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+            <text x="12" y="15" fontFamily="sans-serif" fontWeight="700" fontSize="7.5" fill="currentColor">ACCOUNT PAYEE CHEQUE</text>
+            <line x1="12" y1="34" x2="115" y2="34" stroke="currentColor" strokeWidth="1.5" />
+            <line x1="12" y1="47" x2="90" y2="47" stroke="currentColor" strokeWidth="1.5" />
+            <text x="12" y="64" fontFamily="sans-serif" fontWeight="700" fontSize="9" fill="currentColor">₹</text>
+            <line x1="22" y1="64" x2="84" y2="64" stroke="currentColor" strokeWidth="1.5" />
+            <path d="M94,61 C97,56 102,56 106,61 C110,65 114,65 118,60" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
           </svg>
         </div>
         {/* Air Cargo Jet - inner right bottom (Procurement) */}
-        <div className="absolute right-[20%] bottom-[5%] hidden sm:block animate-float-3 opacity-[0.08] rotate-6" style={{animationDelay:'1s'}}>
+        <div className="absolute right-[20%] bottom-[7%] hidden sm:block animate-float-3 opacity-[0.08] rotate-6" style={{animationDelay:'1s'}}>
           <svg viewBox="0 0 100 100" className="w-12 h-12 md:w-16 md:h-16 text-slate-700 fill-none">
-            <path d="M12,72 Q38,52 55,44" stroke="currentColor" strokeWidth="2" strokeDasharray="4 3" strokeLinecap="round" />
-            <path d="M84,22 L52,36 L34,26 L26,30 L40,44 L26,56 L18,54 L14,58 L26,64 L32,76 L36,72 L34,64 L46,50 L60,64 L64,56 L54,38 L84,22 Z" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" fill="white" />
+            <path d="M10,88 Q18,80 23,76" stroke="currentColor" strokeWidth="2" strokeDasharray="4 3" strokeLinecap="round" />
+            <path d="M82,18 L58,36 L28,22 L23,27 L45,45 L34,56 L20,52 L16,56 L28,65 L26,74 L35,72 L44,84 L48,80 L44,66 L55,55 L73,77 L78,72 L64,42 Z" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" fill="white" />
           </svg>
         </div>
         {/* Bank Building - edge right (Accounting) */}
-        <div className="absolute right-[2%] sm:right-[3%] bottom-[5%] sm:bottom-[7%] block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.bank}>
+        <div className="absolute right-[3.5%] bottom-[7%] block animate-float-1 opacity-[0.13] hover:opacity-[0.35] transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.bank}>
           <svg viewBox="0 0 100 100" className="w-10 h-10 md:w-16 md:h-16 text-slate-700 fill-none">
             <path d="M8,36 L50,10 L92,36 Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" fill="white" />
             <rect x="14" y="36" width="72" height="48" stroke="currentColor" strokeWidth="2" fill="white" />

@@ -110,12 +110,12 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
     desc: "सटीक सेंसर और इलेक्ट्रॉनिक घटकों से लेकर उन्नत रोबोटिक्स, STEM लर्निंग किट, मशीनरी पार्ट्स और ड्रोन हार्डवेयर तक, Byalance 100% अनुपालन वाले सामान सीधे आपकी भारतीय सुविधा तक पहुंचाता है।",
     complianceBadge: "सख्त अनुपालन गारंटी",
     complianceTitle: "केवल 100% कानूनी एवं अधिकृत वस्तुएं",
-    complianceDesc: "Byalance विदेश व्यापार महानिदेशालय (DGFT), केंद्रीय अप्रत्यक्ष कर एवं सीमा शुल्क बोर्ड (CBIC), और भारतीय कस्टम्स ICEGATE नियमों के कानूनी दायरे में काम करता है। हम किसी भी प्रतिबंधित या अवैध वस्तु का आयात नहीं करते।",
+    complianceDesc: "Byalance विदेश व्यापार महानिदेशालय (DGFT), केंद्रीय अप्रत्यक्ष कर एवं सीमा शुल्क बोर्ड (CBIC), और भारतीय कस्टम्स ICEGATE नियमों के कानूनी दायरे में काम करता है। हम किसी भी प्रतिबंधित, नकली या निषिद्ध वस्तु का आयात नहीं करते।",
     compliancePoints: [
       "सटीक 8-अंकीय HSN वर्गीकरण",
-      "आधिकारिक बिल ऑफ एंट्री (Bill of Entry)",
+      "आपके नाम/हमारी संस्था के नाम पर आधिकारिक बिल ऑफ एंट्री",
       "विदेशी विक्रेता का वैध मूल इनवॉइस",
-      "100% इनपुट टैक्स क्रेडिट (ITC) हेतु GST इनवॉइस"
+      "100% इनपुट टैक्स क्रेडिट (ITC) हेतु GST टैक्स इनवॉइस"
     ],
     ctaQuestion: "क्या आपके पास सत्यापित करने के लिए कोई विशेष पार्ट नंबर है?",
     ctaButton: "आयात पात्रता की जांच करें",
@@ -178,12 +178,12 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
     desc: "ನಿಖರವಾದ ಸಂವೇದಕಗಳು ಮತ್ತು ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಘಟಕಗಳಿಂದ ಹಿಡಿದು ಸುಧಾರಿತ ರೋಬೋಟಿಕ್ಸ್, STEM ಲರ್ನಿಂಗ್ ಕಿಟ್‌ಗಳು, ಯಂತ್ರೋಪಕರಣಗಳ ಬಿಡಿಭಾಗಗಳು ಮತ್ತು ಡ್ರೋನ್ ಹಾರ್ಡ್‌ವೇರ್‌ವರೆಗೆ, Byalance 100% ನಿಯಮಬದ್ಧ ವಸ್ತುಗಳನ್ನು ನೇರವಾಗಿ ನಿಮ್ಮ ಭಾರತೀಯ ಕೇಂದ್ರಕ್ಕೆ ಆಮದು ಮಾಡುತ್ತದೆ.",
     complianceBadge: "ಕಟ್ಟುನಿಟ್ಟಾದ ಅನುಸರಣೆ ಭರವಸೆ",
     complianceTitle: "100% ಕಾನೂನುಬದ್ಧ ಮತ್ತು ಅಧಿಕೃತ ವಸ್ತುಗಳು ಮಾತ್ರ",
-    complianceDesc: "Byalance ವಿದೇಶಿ ವ್ಯಾಪಾರ ಮಹಾನಿರ್ದೇಶನಾಲಯ (DGFT), ಕೇಂದ್ರೀಯ ಪರೋಕ್ಷ ತೆರಿಗೆಗಳು ಮತ್ತು ಕಸ್ಟಮ್ಸ್ ಮಂಡಳಿ (CBIC) ಮತ್ತು ಭಾರತೀಯ ಕಸ್ಟಮ್ಸ್ ICEGATE ನಿಯಮಗಳ ಅಡಿಯಲ್ಲಿ ಸಂಪೂರ್ಣವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ನಾವು ಯಾವುದೇ ನಿರ್ಬಂಧಿತ ಅಥವಾ ನಿಷೇಧಿತ ವಸ್ತುಗಳನ್ನು ಆಮದು ಮಾಡಿಕೊಳ್ಳುವುದಿಲ್ಲ.",
+    complianceDesc: "Byalance ವಿದೇಶಿ ವ್ಯಾಪಾರ ಮಹಾನಿರ್ದೇಶನಾಲಯ (DGFT), ಕೇಂದ್ರೀಯ ಪರೋಕ್ಷ ತೆರಿಗೆಗಳು ಮತ್ತು ಕಸ್ಟಮ್ಸ್ ಮಂಡಳಿ (CBIC) ಮತ್ತು ಭಾರತೀಯ ಕಸ್ಟಮ್ಸ್ ICEGATE ನಿಯಮಗಳ ಅಡಿಯಲ್ಲಿ ಸಂಪೂರ್ಣವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ನಾವು ಯಾವುದೇ ನಿರ್ಬಂಧಿತ, ನಕಲಿ ಅಥವಾ ನಿಷೇಧಿತ ವಸ್ತುಗಳನ್ನು ಆಮದು ಮಾಡಿಕೊಳ್ಳುವುದಿಲ್ಲ.",
     compliancePoints: [
       "ನಿಖರವಾದ 8-ಅಂಕಿಯ HSN ವರ್ಗೀಕರಣ",
-      "ಅಧಿಕೃತ ಬಿಲ್ ಆಫ್ ಎಂಟ್ರಿ (Bill of Entry)",
+      "ನಿಮ್ಮ ಹೆಸರಿನಲ್ಲಿ/ನಮ್ಮ ಸಂಸ್ಥೆಯ ಹೆಸರಿನಲ್ಲಿ ಅಧಿಕೃತ ಬಿಲ್ ಆಫ್ ಎಂಟ್ರಿ",
       "ವಿದೇಶಿ ಪೂರೈಕೆದಾರರ ಅಧಿಕೃತ ಮೂಲ ಇನ್‌ವಾಯ್ಸ್",
-      "100% ಇನ್‌ಪುಟ್ ಟ್ಯಾಕ್ಸ್ ಕ್ರೆಡಿಟ್ (ITC) ಪಡೆಯಲು GST ಇನ್‌ವಾಯ್ಸ್"
+      "100% ಇನ್‌ಪುಟ್ ಟ್ಯಾಕ್ಸ್ ಕ್ರೆಡಿಟ್ (ITC) ಪಡೆಯಲು GST ತೆರಿಗೆ ಇನ್‌ವಾಯ್ಸ್"
     ],
     ctaQuestion: "ಪರಿಶೀಲಿಸಲು ನಿರ್ದಿಷ್ಟ ಘಟಕ ಅಥವಾ ಭಾಗ ಸಂಖ್ಯೆ (Part Number) ಇದೆಯೇ?",
     ctaButton: "ಆಮದು ಸಾಧ್ಯತೆಯನ್ನು ಪರಿಶೀಲಿಸಿ",
@@ -207,21 +207,21 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
         icon: GraduationCap,
         title: 'STEM ಕಿಟ್‌ಗಳು',
         subtitle: 'ಶೈಕ್ಷಣಿಕ ಮತ್ತು ಪ್ರೊಟೊಟೈಪಿಂಗ್ ಕಲಿಕಾ ಸೆಟ್‌ಗಳು',
-        examples: 'DIY ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಕಿಟ್‌ಗಳು, ರೋಬೋಟಿಕ್ಸ್ ಸ್ಟಾರ್ಟರ್ ಸೆಟ್‌ಗಳು, ಸೆನ್ಸರ್ ಪ್ರಯೋಗ ಮಾಡ್ಯೂಲ್‌ಗಳು, ಶಾಲೆಗಳು ಮತ್ತು ಲ್ಯಾಬ್‌ಗಳಿಗೆ ಕೋಡಿಂಗ್ ಕಿಟ್‌ಗಳು.',
+        examples: 'DIY ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಕಿಟ್‌ಗಳು, ರೋಬೋಟಿಕ್ಸ್ ಸ್ಟಾರ್ಟರ್ ಸೆಟ್‌ಗಳು, ಸೆನ್ಸರ್ ಪ್ರಯೋಗ ಮಾಡ್ಯೂಲ್‌ಗಳು, ಶಾಲೆಗಳು, ಲ್ಯಾಬ್‌ಗಳು ಮತ್ತು ಮೇಕರ್‌ಗಳಿಗೆ ವಿಜ್ಞಾನ ಮತ್ತು ಕೋಡಿಂಗ್ ಕಿಟ್‌ಗಳು.',
         tag: 'ಕಸ್ಟಮ್ಸ್ ಕ್ಲಿಯರೆನ್ಸ್ ಮತ್ತು GST ಇನ್‌ವಾಯ್ಸ್‌ನೊಂದಿಗೆ'
       },
       {
         icon: Cog,
         title: 'ಯಂತ್ರೋಪಕರಣಗಳು ಮತ್ತು ಬಿಡಿಭಾಗಗಳು',
         subtitle: 'ಕೈಗಾರಿಕಾ ಮೆಕ್ಯಾನಿಕಲ್ ಮತ್ತು ಆಟೊಮೇಷನ್ ಸ್ಪೇರ್‌ಗಳು',
-        examples: 'CNC-ಮೆಷಿನ್ಡ್ ಭಾಗಗಳು, ಸರ್ವೋ ಮತ್ತು ಸ್ಟೆಪ್ಪರ್ ಮೋಟಾರ್‌ಗಳು, ಲೀನಿಯರ್ ಮೋಷನ್ ಗೈಡ್‌ಗಳು, ನ್ಯೂಮ್ಯಾಟಿಕ್/ಹೈಡ್ರಾಲಿಕ್ ಫಿಟ್ಟಿಂಗ್‌ಗಳು.',
+        examples: 'CNC-ಮೆಷಿನ್ಡ್ ಭಾಗಗಳು, ಸರ್ವೋ ಮತ್ತು ಸ್ಟೆಪ್ಪರ್ ಮೋಟಾರ್‌ಗಳು, ಲೀನಿಯರ್ ಮೋಷನ್ ಗೈಡ್‌ಗಳು, ನ್ಯೂಮ್ಯಾಟಿಕ್/ಹೈಡ್ರಾಲಿಕ್ ಫಿಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಟ್ರಾನ್ಸ್‌ಮಿಷನ್ ಸ್ಪೇರ್‌ಗಳು.',
         tag: 'ಕಸ್ಟಮ್ಸ್ ಕ್ಲಿಯರೆನ್ಸ್ ಮತ್ತು GST ಇನ್‌ವಾಯ್ಸ್‌ನೊಂದಿಗೆ'
       },
       {
         icon: Bot,
         title: 'ರೋಬೋಟಿಕ್ಸ್ ಮತ್ತು AI ಉತ್ಪನ್ನಗಳು',
         subtitle: 'ಬುದ್ಧಿವಂತ ವ್ಯವಸ್ಥೆಗಳು ಮತ್ತು ಎಡ್ಜ್ ಕಂಪ್ಯೂಟ್',
-        examples: 'ರೋಬೋಟಿಕ್ ಆರ್ಮ್ಸ್, AI ವಿಷನ್ ಆಕ್ಸಿಲರೇಟರ್ ಬೋರ್ಡ್‌ಗಳು, ಎಡ್ಜ್ AI ಕಂಪ್ಯೂಟಿಂಗ್ ಕಿಟ್‌ಗಳು, ರೋಬೋಟಿಕ್ ಗ್ರಿಪ್ಪರ್‌ಗಳು ಮತ್ತು ಮೊಬೈಲ್ ರೋಬೋಟ್ ಕಿಟ್‌ಗಳು.',
+        examples: 'ರೋಬೋಟಿಕ್ ಆರ್ಮ್ಸ್, AI ವಿಷನ್ ಆಕ್ಸಿಲರೇಟರ್ ಬೋರ್ಡ್‌ಗಳು, ಎಡ್ಜ್ AI ಕಂಪ್ಯೂಟಿಂಗ್ ಕಿಟ್‌ಗಳು, ರೋಬೋಟಿಕ್ ಗ್ರಿಪ್ಪರ್‌ಗಳು ಮತ್ತು ಸ್ವಾಯತ್ತ ಮೊಬೈಲ್ ಕಿಟ್‌ಗಳು.',
         tag: 'ಕಸ್ಟಮ್ಸ್ ಕ್ಲಿಯರೆನ್ಸ್ ಮತ್ತು GST ಇನ್‌ವಾಯ್ಸ್‌ನೊಂದಿಗೆ'
       },
       {
@@ -246,12 +246,12 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
     desc: "ఖచ్చితమైన సెన్సార్లు మరియు ఎలక్ట్రానిక్ కాంపోనెంట్ల నుండి అధునాతన రోబోటిక్స్, STEM లెర్నింగ్ కిట్లు, మెషినరీ విడిభాగాలు మరియు డ్రోన్ హార్డ్‌వేర్ వరకు, Byalance 100% నిబంధనలకు లోబడి మీ భారతీయ సౌకర్యానికి నేరుగా దిగుమతి చేస్తుంది.",
     complianceBadge: "ఖచ్చితమైన నిబంధనల హామీ",
     complianceTitle: "100% చట్టబద్ధమైన మరియు అధీకృత వస్తువులు మాత్రమే",
-    complianceDesc: "Byalance డైరెక్టరేట్ జనరల్ ఆఫ్ ఫారిన్ ట్రేడ్ (DGFT), సెంట్రల్ బోర్డ్ ఆఫ్ ఇన్‌డైరెక్ట్ టాక్సెస్ & కస్టమ్స్ (CBIC), మరియు ఇండియన్ కస్టమ్స్ ICEGATE నిబంధనల పరిధిలో మాత్రమే పనిచేస్తుంది. మేము నిషేధిత లేదా పరిమిత వస్తువులను దిగుమతి చేయము.",
+    complianceDesc: "Byalance డైరెక్టరేట్ జనరల్ ఆఫ్ ఫారిన్ ట్రేడ్ (DGFT), సెంట్రల్ బోర్డ్ ఆఫ్ ఇన్‌డైరెక్ట్ టాక్సెస్ & కస్టమ్స్ (CBIC), మరియు ఇండియన్ కస్టమ్స్ ICEGATE నిబంధనల పరిధిలో మాత్రమే పనిచేస్తుంది. మేము నిషేధిత, నకిలీ లేదా పరిమిత వస్తువులను దిగుమతి చేయము.",
     compliancePoints: [
       "ఖచ్చితమైన 8-అంకెల HSN వర్గీకరణ",
-      "అధికారిక బిల్ ఆఫ్ ఎంట్రీ (Bill of Entry)",
+      "మీ పేరు / మా సంస్థ పేరుతో అధికారిక బిల్ ఆఫ్ ఎంట్రీ (Bill of Entry)",
       "విదేశీ విక్రేత యొక్క చట్టబద్ధమైన అసలు ఇన్వాయిస్",
-      "100% ఇన్‌పుట్ టాక్స్ క్రెడిట్ (ITC) కోసం GST ఇన్వాయిస్"
+      "100% ఇన్‌పుట్ టాక్స్ క్రెడిట్ (ITC) కోసం GST టాక్స్ ఇన్వాయిస్"
     ],
     ctaQuestion: "పరిశీలించడానికి ఏదైనా నిర్దిష్ట భాగం లేదా పార్ట్ నంబర్ ఉందా?",
     ctaButton: "దిగుమతి సాధ్యతను ధృవీకరించండి",
@@ -275,7 +275,7 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
         icon: GraduationCap,
         title: 'STEM కిట్లు',
         subtitle: 'విద్యా మరియు ప్రోటోటైపింగ్ లెర్నింగ్ సెట్లు',
-        examples: 'DIY ఎలక్ట్రానిక్స్ కిట్లు, రోబోటిక్స్ స్టార్టర్ సెట్లు, సెన్సార్ ప్రయోగ మాడ్యూల్స్, పాఠశాలలు & ల్యాబ్‌ల కోసం కోడింగ్ కిట్లు.',
+        examples: 'DIY ఎలక్ట్రానిక్స్ కిట్లు, రోబోటిక్స్ స్టార్టర్ సెట్లు, సెన్సార్ ప్రయోగ మాడ్యూల్స్, పాఠశాలలు, ల్యాబ్‌లు & మేకర్స్ కోసం సైన్స్ & కోడింగ్ కిట్లు.',
         tag: 'కస్టమ్స్ క్లియరెన్స్ & GST ఇన్వాయిస్‌తో'
       },
       {
@@ -302,7 +302,7 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
       {
         icon: Plane,
         title: 'డ్రోన్లు మరియు UAV భాగాలు',
-        subtitle: 'ఫ్లైట్ హార్డ్‌వేర్ మరియు ఏవియానిక్స్',
+        subtitle: 'నిబంధనలకు అనుగుణమైన ఫ్లైట్ హార్డ్‌వేర్ మరియు ఏవియానిక్స్',
         examples: 'ఫ్లైట్ కంట్రోలర్లు, బ్రష్‌లెస్ మోటార్లు, ఎలక్ట్రానిక్ స్పీడ్ కంట్రోలర్లు (ESCs), కార్బన్ ఫైబర్ ఫ్రేమ్‌లు మరియు టెలిమెట్రీ సిస్టమ్స్.',
         tag: 'కస్టమ్స్ క్లియరెన్స్ & GST ఇన్వాయిస్‌తో'
       }
@@ -314,12 +314,12 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
     desc: "अचूक सेन्सर्स आणि इलेक्ट्रॉनिक घटकांपासून ते प्रगत रोबोटिक्स, STEM लर्निंग किट्स, मशिनरी सुटे भाग आणि ड्रोन हार्डवेअरपर्यंत, Byalance 100% नियमांचे पालन करून वस्तू थेट तुमच्या भारतीय केंद्रात आयात करते.",
     complianceBadge: "कठोर अनुपालन हमी",
     complianceTitle: "केवळ 100% कायदेशीर आणि अधिकृत वस्तू",
-    complianceDesc: "Byalance डायरेक्टरेट जनरल ऑफ फॉरेन ट्रेड (DGFT), सेंट्रल बोर्ड ऑफ इनडायरेक्ट टॅक्सेस अँड कस्टम्स (CBIC) आणि भारतीय कस्टम्स ICEGATE नियमांच्या कायदेशीर चौकटीत पूर्णपणे कार्य करते. आम्ही कोणत्याही प्रतिबंधित वस्तूंची आयात करत नाही.",
+    complianceDesc: "Byalance डायरेक्टरेट जनरल ऑफ फॉरेन ट्रेड (DGFT), सेंट्रल बोर्ड ऑफ इनडायरेक्ट टॅक्सेस अँड कस्टम्स (CBIC) आणि भारतीय कस्टम्स ICEGATE नियमांच्या कायदेशीर चौकटीत पूर्णपणे कार्य करते. आम्ही कोणत्याही प्रतिबंधित, बनावट किंवा निषिद्ध वस्तूंची आयात करत नाही.",
     compliancePoints: [
       "अचूक 8-अंकी HSN वर्गीकरण",
-      "अधिकृत बिल ऑफ एंट्री (Bill of Entry)",
+      "तुमच्या नावाने/आमच्या संस्थेच्या नावाने अधिकृत बिल ऑफ एंट्री",
       "विदेशी पुरवठादाराचे वैध मूळ इनव्हॉइस",
-      "100% इनपुट टॅक्स क्रेडिट (ITC) मिळवण्यासाठी GST इनव्हॉइस"
+      "100% इनपुट टॅक्स क्रेडिट (ITC) मिळवण्यासाठी GST टॅक्स इनव्हॉइस"
     ],
     ctaQuestion: "तपासण्यासाठी तुमच्याकडे काही विशिष्ट पार्ट नंबर किंवा घटक आहे का?",
     ctaButton: "आयात व्यवहार्यता तपासा",
@@ -343,7 +343,7 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
         icon: GraduationCap,
         title: 'STEM किट्स',
         subtitle: 'शैक्षणिक आणि प्रोटोटायपिंग लर्निंग सेट्स',
-        examples: 'DIY इलेक्ट्रॉनिक्स किट्स, रोबोटिक्स स्टार्टर सेट्स, सेन्सर प्रयोग मॉड्यूल्स, शाळा आणि लॅब्ससाठी कोडिंग किट्स.',
+        examples: 'DIY इलेक्ट्रॉनिक्स किट्स, रोबोटिक्स स्टार्टर सेट्स, सेन्सर प्रयोग मॉड्यूल्स, शाळा, लॅब्स आणि मेकर्ससाठी विज्ञान व कोडिंग किट्स.',
         tag: 'कस्टम्स क्लिअरन्स व GST इनव्हॉइससह'
       },
       {
@@ -364,13 +364,13 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
         icon: Wrench,
         title: 'हार्डवेअर टूल्स',
         subtitle: 'टेस्टिंग, असेंब्ली आणि कॅलिब्रेशन उपकरणे',
-        examples: 'डिजिटल ऑसिलोस्कोप्स, मल्टीमीटर्स, प्रिसिजन सोल्डरिंग रिवर्क स्टेशन्स, कॅलिब्रेशन उपकरणे आणि वर्कशॉप टूल्स.',
+        examples: 'डिजिटल ऑसिलोस्कोप्स, मल्टीमीटर्स, प्रिसिजन सोल्डरिंग रिवर्क स्टेशन्स, कॅलिब्रेशन उपकरणे आणि विशेष वर्कशॉप टूल्स.',
         tag: 'कस्टम्स क्लिअरन्स व GST इनव्हॉइससह'
       },
       {
         icon: Plane,
         title: 'ड्रोन्स आणि UAV घटक',
-        subtitle: 'फ्लाइट हार्डवेअर आणि एव्हिऑनिक्स',
+        subtitle: 'नियमांचे पालन करणारे फ्लाइट हार्डवेअर आणि एव्हिऑनिक्स',
         examples: 'फ्लाइट कंट्रोलर्स, ब्रशलेस मोटर्स, इलेक्ट्रॉनिक स्पीड कंट्रोलर्स (ESCs), कार्बन फायबर फ्रेम्स आणि टेलिमेट्री सिस्टीम्स.',
         tag: 'कस्टम्स क्लिअरन्स व GST इनव्हॉइससह'
       }
@@ -382,12 +382,12 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
     desc: "துல்லியமான சென்சார்கள் மற்றும் எலக்ட்ரானிக் உதிரிபாகங்கள் முதல் மேம்பட்ட ரோபாட்டிக்ஸ், STEM கற்றல் கிட்கள், இயந்திர பாகங்கள் மற்றும் ட்ரோன் வன்பொருள் வரை, Byalance 100% விதிமுறைகளுக்கு உட்பட்டு உங்கள் இந்திய மையத்திற்கு நேரடியாக இறக்குமதி செய்கிறது.",
     complianceBadge: "கடுமையான இணக்க உத்தரவாதம்",
     complianceTitle: "100% சட்டப்பூர்வ மற்றும் அங்கீகரிக்கப்பட்ட பொருட்கள் மட்டுமே",
-    complianceDesc: "Byalance வெளிநாட்டு வர்த்தக இயக்குநரகம் (DGFT), மறைமுக வரிகள் மற்றும் சுங்க வாரியம் (CBIC) மற்றும் இந்திய சுங்க ICEGATE விதிகளின் சட்ட வரம்பிற்குள் மட்டுமே செயல்படுகிறது. நாங்கள் தடைசெய்யப்பட்ட அல்லது கட்டுப்படுத்தப்பட்ட பொருட்களை இறக்குமதி செய்வதில்லை.",
+    complianceDesc: "Byalance வெளிநாட்டு வர்த்தக இயக்குநரகம் (DGFT), மறைமுக வரிகள் மற்றும் சுங்க வாரியம் (CBIC) மற்றும் இந்திய சுங்க ICEGATE விதிகளின் சட்ட வரம்பிற்குள் மட்டுமே செயல்படுகிறது. நாங்கள் தடைசெய்யப்பட்ட, போலி அல்லது கட்டுப்படுத்தப்பட்ட பொருட்களை இறக்குமதி செய்வதில்லை.",
     compliancePoints: [
       "துல்லியமான 8-இலக்க HSN வகைப்பாடு",
-      "அதிகாரப்பூர்வ பில் ஆஃப் என்ட்ரி (Bill of Entry)",
-      "வெளிநாட்டு விற்பனையாளரின் அசல் இன்வாய்ஸ்",
-      "100% உள்ளீட்டு வரிச் சலுகை (ITC) பெற GST இன்வாய்ஸ்"
+      "உங்கள் பெயர் / எங்கள் நிறுவனத்தின் பெயரில் அதிகாரப்பூர்வ பில் ஆஃப் என்ட்ரி",
+      "வெளிநாட்டு விற்பனையாளரின் சட்டப்பூர்வமான அசல் இன்வாய்ஸ்",
+      "100% உள்ளீட்டு வரிச் சலுகை (ITC) பெற GST வரி இன்வாய்ஸ்"
     ],
     ctaQuestion: "சரிபார்க்க ஏதேனும் குறிப்பிட்ட பாகம் அல்லது பகுதி எண் (Part Number) உள்ளதா?",
     ctaButton: "இறக்குமதி சாத்தியத்தை சரிபார்க்கவும்",
@@ -411,14 +411,14 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
         icon: GraduationCap,
         title: 'STEM கிட்கள்',
         subtitle: 'கல்வி மற்றும் முன்மாதிரி கற்றல் தொகுப்புகள்',
-        examples: 'DIY எலக்ட்ரானிக்ஸ் கிட்கள், ரோபாட்டிக்ஸ் ஸ்டார்ட்டர் செட்கள், சென்சார் பரிசோதனை தொகுதிகள், பள்ளிகள் மற்றும் ஆய்வகங்களுக்கான கோடிங் கிட்கள்.',
+        examples: 'DIY எலக்ட்ரானிக்ஸ் கிட்கள், ரோபாட்டிக்ஸ் ஸ்டார்ட்டர் செட்கள், சென்சார் பரிசோதனை தொகுதிகள், பள்ளிகள், ஆய்வகங்கள் & படைப்பாளர்களுக்கான அறிவியல் & கோடிங் கிட்கள்.',
         tag: 'சுங்க அனுமதி & GST இன்வாய்ஸுடன்'
       },
       {
         icon: Cog,
         title: 'இயந்திரங்கள் மற்றும் உதிரிபாகங்கள்',
         subtitle: 'தொழில்துறை மெக்கானிக்கல் & ஆட்டோமேஷன் உதிரிபாகங்கள்',
-        examples: 'CNC-இயந்திர பாகங்கள், சர்வோ & ஸ்டெப்பர் மோட்டார்கள், லீனியர் மோஷன் வழிகாட்டிகள், நியூமேடிக்/ஹைட்ராலிக் பொருத்துதல்கள்.',
+        examples: 'CNC-இயந்திர பாகங்கள், சர்வோ & ஸ்டெப்பர் மோட்டார்கள், லீனியர் மோஷன் வழிகாட்டிகள், நியூமேடிக்/ஹைட்ராலிக் பொருத்துதல்கள் மற்றும் டிரான்ஸ்மிஷன் உதிரிபாகங்கள்.',
         tag: 'சுங்க அனுமதி & GST இன்வாய்ஸுடன்'
       },
       {
@@ -432,17 +432,61 @@ const importCategoriesI18n: Record<Language, ImportCategoriesI18n> = {
         icon: Wrench,
         title: 'வன்பொருள் கருவிகள்',
         subtitle: 'சோதனை, அசெம்பிளி மற்றும் அளவுத்திருத்த கருவிகள்',
-        examples: 'டிஜிட்டல் அலைக்காட்டிகள் (Oscilloscopes), மல்டிமீட்டர்கள், துல்லியமான சாலிடரிங் நிலையங்கள், அளவுத்திருத்த சாதனங்கள்.',
+        examples: 'டிஜிட்டல் அலைக்காட்டிகள் (Oscilloscopes), மல்டிமீட்டர்கள், துல்லியமான சாலிடரிங் ரீவொர்க் நிலையங்கள், அளவுத்திருத்த சாதனங்கள் மற்றும் சிறப்பு வொர்க்ஷாப் கருவிகள்.',
         tag: 'சுங்க அனுமதி & GST இன்வாய்ஸுடன்'
       },
       {
         icon: Plane,
         title: 'ட்ரோன்கள் மற்றும் UAV பாகங்கள்',
-        subtitle: 'விமான வன்பொருள் மற்றும் ஏவியோனிக்ஸ்',
-        examples: 'விமானக் கட்டுப்பாட்டாளர்கள் (Flight Controllers), பிரஷ்லெஸ் மோட்டார்கள், எலக்ட்ரானிக் வேகக் கட்டுப்பாட்டாளர்கள் (ESCs), கார்பன் ஃபைபர் பிரேம்கள்.',
+        subtitle: 'விதிமுறைகளுக்கு உட்பட்ட விமான வன்பொருள் மற்றும் ஏவியோனிக்ஸ்',
+        examples: 'விமானக் கட்டுப்பாட்டாளர்கள் (Flight Controllers), பிரஷ்லெஸ் மோட்டார்கள், எலக்ட்ரானிக் வேகக் கட்டுப்பாட்டாளர்கள் (ESCs), கார்பன் ஃபைபர் பிரேம்கள் மற்றும் டெலிமெட்ரி அமைப்புகள்.',
         tag: 'சுங்க அனுமதி & GST இன்வாய்ஸுடன்'
       }
     ]
+  }
+};
+
+const importDoodleTooltips: Record<Language, {
+  drone: string;
+  robotics: string;
+  pcb: string;
+  caliper: string;
+}> = {
+  en: {
+    drone: "UAV Flight Controllers & Drone Components",
+    robotics: "Robotic Actuators & Industrial Automation",
+    pcb: "Custom PCBs & Edge Compute Boards",
+    caliper: "Precision R&D Lab & Calibration Tools"
+  },
+  hi: {
+    drone: "UAV फ़्लाइट कंट्रोलर और ड्रोन पुर्जे",
+    robotics: "रोबोटिक एक्ट्यूएटर और औद्योगिक ऑटोमेशन",
+    pcb: "कस्टम PCB और एज कंप्यूट बोर्ड",
+    caliper: "सटीक R&D लैब व कैलिब्रेशन उपकरण"
+  },
+  kn: {
+    drone: "UAV ಫ್ಲೈಟ್ ಕಂಟ್ರೋಲರ್ ಮತ್ತು ಡ್ರೋನ್ ಭಾಗಗಳು",
+    robotics: "ರೋಬೋಟಿಕ್ ಆಕ್ಚುಯೇಟರ್ ಮತ್ತು ಆಟೋಮೇಷನ್",
+    pcb: "ಕಸ್ಟಮ್ PCB ಮತ್ತು ಎಡ್ಜ್ ಕಂಪ್ಯೂಟ್ ಬೋರ್ಡ್‌ಗಳು",
+    caliper: "ನಿಖರ R&D ಲ್ಯಾಬ್ ಮತ್ತು ಕ್ಯಾಲಿಬ್ರೇಶನ್ ಉಪಕರಣಗಳು"
+  },
+  te: {
+    drone: "UAV ఫ్లైట్ కంట్రోలర్లు & డ్రోన్ భాగాలు",
+    robotics: "రోబోటిక్ యాక్యుయేటర్లు & ఇండస్ట్రియల్ ఆటోమేషన్",
+    pcb: "కస్టమ్ PCBలు & ఎడ్జ్ కంప్యూట్ బోర్డులు",
+    caliper: "ఖచ్చితమైన R&D ల్యాబ్ & కాలిబ్రేషన్ టూల్స్"
+  },
+  mr: {
+    drone: "UAV फ्लाइट कंट्रोलर्स आणि ड्रोन भाग",
+    robotics: "रोबोटिक ॲक्च्युएटर्स आणि ऑटोमेशन",
+    pcb: "कस्टम PCB आणि एज कंप्यूट बोर्ड्स",
+    caliper: "अचूक R&D लॅब आणि कॅलिब्रेशन साधने"
+  },
+  ta: {
+    drone: "UAV விமானக் கட்டுப்பாட்டாளர்கள் & ட்ரோன் பாகங்கள்",
+    robotics: "ரோபோடிக் ஆக்சுவேட்டர்கள் & ஆட்டோமேஷன்",
+    pcb: "தனிப்பயன் PCBகள் & எட்ஜ் கம்ப்யூட் போர்டுகள்",
+    caliper: "துல்லியமான R&D ஆய்வக & அளவுத்திருத்த கருவிகள்"
   }
 };
 
@@ -450,10 +494,92 @@ export default function ImportCategories() {
   const { language } = useLanguage();
   const currentLang = (language as Language) in importCategoriesI18n ? (language as Language) : 'en';
   const t = importCategoriesI18n[currentLang];
+  const tips = importDoodleTooltips[currentLang];
 
   return (
-    <section className="py-16 md:py-24 bg-slate-50 border-b border-slate-200" id="import-categories">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-16 md:py-24 bg-slate-50 border-b border-slate-200 relative overflow-hidden" id="import-categories">
+      {/* Unique Hardware & Engineering Edge Doodles */}
+      <div className="absolute inset-0 pointer-events-none select-none z-0 overflow-hidden">
+        {/* Top-Left: Quadcopter Drone / UAV */}
+        <div className="hidden lg:block absolute left-[2.5%] top-[7%] animate-float-2 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.drone}>
+          <svg viewBox="0 0 110 100" className="w-16 h-15 text-slate-700 fill-none">
+            <line x1="28" y1="26" x2="82" y2="74" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
+            <line x1="82" y1="26" x2="28" y2="74" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" />
+            <rect x="44" y="40" width="22" height="20" rx="5" stroke="currentColor" strokeWidth="2.2" fill="white" />
+            <circle cx="55" cy="50" r="4" fill="currentColor" />
+            <circle cx="28" cy="26" r="14" stroke="currentColor" strokeWidth="1.8" strokeDasharray="4 2" fill="white" />
+            <circle cx="82" cy="26" r="14" stroke="currentColor" strokeWidth="1.8" strokeDasharray="4 2" fill="white" />
+            <circle cx="28" cy="74" r="14" stroke="currentColor" strokeWidth="1.8" strokeDasharray="4 2" fill="white" />
+            <circle cx="82" cy="74" r="14" stroke="currentColor" strokeWidth="1.8" strokeDasharray="4 2" fill="white" />
+            <circle cx="28" cy="26" r="3" fill="currentColor" />
+            <circle cx="82" cy="26" r="3" fill="currentColor" />
+            <circle cx="28" cy="74" r="3" fill="currentColor" />
+            <circle cx="82" cy="74" r="3" fill="currentColor" />
+          </svg>
+        </div>
+
+        {/* Top-Right: Articulated Robotic Arm */}
+        <div className="hidden lg:block absolute right-[2.5%] top-[7%] animate-float-1 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.robotics}>
+          <svg viewBox="0 0 100 100" className="w-16 h-16 text-slate-700 fill-none">
+            <rect x="18" y="80" width="44" height="10" rx="3" stroke="currentColor" strokeWidth="2.4" fill="white" />
+            <path d="M32,80 L32,68 C32,64 48,64 48,68 L48,80" stroke="currentColor" strokeWidth="2.2" fill="white" />
+            <line x1="40" y1="68" x2="26" y2="38" stroke="currentColor" strokeWidth="4" strokeLinecap="round" />
+            <circle cx="40" cy="68" r="5" stroke="currentColor" strokeWidth="2" fill="white" />
+            <line x1="26" y1="38" x2="62" y2="24" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" />
+            <circle cx="26" cy="38" r="5" stroke="currentColor" strokeWidth="2" fill="white" />
+            <circle cx="64" cy="24" r="4.5" stroke="currentColor" strokeWidth="2" fill="white" />
+            {/* Servo Claw Gripper */}
+            <path d="M68,21 L82,16 L86,22" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M68,27 L82,32 L86,26" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </div>
+
+        {/* Bottom-Left: Printed Circuit Board (PCB) with Traces & Gold Edge Connector */}
+        <div className="hidden lg:block absolute left-[2.5%] bottom-[7%] animate-float-3 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.pcb}>
+          <svg viewBox="0 0 110 90" className="w-18 h-14 text-slate-700 fill-none">
+            <rect x="12" y="14" width="86" height="56" rx="5" stroke="currentColor" strokeWidth="2.4" fill="white" />
+            {/* Mounting holes */}
+            <circle cx="20" cy="22" r="3" stroke="currentColor" strokeWidth="1.6" />
+            <circle cx="90" cy="22" r="3" stroke="currentColor" strokeWidth="1.6" />
+            <circle cx="20" cy="62" r="3" stroke="currentColor" strokeWidth="1.6" />
+            <circle cx="90" cy="62" r="3" stroke="currentColor" strokeWidth="1.6" />
+            {/* Copper routing traces & via pads */}
+            <path d="M32,24 L48,24 L58,36 L78,36" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M32,44 L44,44 L54,54 L78,54" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+            <circle cx="32" cy="24" r="2.5" fill="currentColor" />
+            <circle cx="78" cy="36" r="2.5" fill="currentColor" />
+            <circle cx="32" cy="44" r="2.5" fill="currentColor" />
+            <circle cx="78" cy="54" r="2.5" fill="currentColor" />
+            {/* Gold Edge Connector Fingers */}
+            <rect x="34" y="70" width="42" height="10" rx="2" stroke="currentColor" strokeWidth="2" fill="white" />
+            <line x1="41" y1="70" x2="41" y2="80" stroke="currentColor" strokeWidth="1.6" />
+            <line x1="48" y1="70" x2="48" y2="80" stroke="currentColor" strokeWidth="1.6" />
+            <line x1="55" y1="70" x2="55" y2="80" stroke="currentColor" strokeWidth="1.6" />
+            <line x1="62" y1="70" x2="62" y2="80" stroke="currentColor" strokeWidth="1.6" />
+            <line x1="69" y1="70" x2="69" y2="80" stroke="currentColor" strokeWidth="1.6" />
+          </svg>
+        </div>
+
+        {/* Bottom-Right: Precision Vernier Caliper */}
+        <div className="hidden lg:block absolute right-[2.5%] bottom-[7%] animate-float-4 opacity-[0.14] hover:opacity-75 transition-opacity duration-300 pointer-events-auto cursor-pointer" title={tips.caliper}>
+          <svg viewBox="0 0 110 90" className="w-18 h-14 text-slate-700 fill-none">
+            {/* Fixed jaw & main scale beam */}
+            <path d="M16,18 L24,18 L24,62 L14,48 L14,22 Z" stroke="currentColor" strokeWidth="2.2" strokeLinejoin="round" fill="white" />
+            <rect x="24" y="28" width="76" height="14" rx="2" stroke="currentColor" strokeWidth="2.2" fill="white" />
+            {/* Vernier slider carriage & moving jaw */}
+            <path d="M44,24 L64,24 L64,46 L52,46 L44,62 L40,56 L40,46 Z" stroke="currentColor" strokeWidth="2.2" strokeLinejoin="round" fill="white" />
+            {/* Scale tick marks */}
+            <line x1="70" y1="28" x2="70" y2="34" stroke="currentColor" strokeWidth="1.5" />
+            <line x1="77" y1="28" x2="77" y2="36" stroke="currentColor" strokeWidth="1.5" />
+            <line x1="84" y1="28" x2="84" y2="34" stroke="currentColor" strokeWidth="1.5" />
+            <line x1="91" y1="28" x2="91" y2="36" stroke="currentColor" strokeWidth="1.5" />
+            {/* Thumb wheel */}
+            <circle cx="62" cy="49" r="3.5" stroke="currentColor" strokeWidth="1.6" fill="white" />
+          </svg>
+        </div>
+      </div>
+
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* SECTION HEADER */}
         <div className="text-center max-w-3xl mx-auto mb-14">

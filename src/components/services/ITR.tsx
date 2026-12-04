@@ -40,6 +40,10 @@ const itrSvgI18n: Record<Language, {
   eFilingDate: string;
   ackNo: string;
   verifiedOtp: string;
+  aria1: string;
+  aria2: string;
+  aria3: string;
+  aria4: string;
 }> = {
   en: {
     oldRegime: "Old Regime",
@@ -71,7 +75,11 @@ const itrSvgI18n: Record<Language, {
     ayLabel: "Assessment Year (AY)",
     eFilingDate: "e-Filing Date & Time",
     ackNo: "Acknowledgment No.",
-    verifiedOtp: "✓ Verified via Aadhaar OTP (EVC Code Generated)"
+    verifiedOtp: "✓ Verified via Aadhaar OTP (EVC Code Generated)",
+    aria1: "Old vs New Regime Selection",
+    aria2: "Income Source Breakdown",
+    aria3: "AIS verification matching",
+    aria4: "ITR Filing success receipt"
   },
   hi: {
     oldRegime: "पुरानी कर व्यवस्था",
@@ -81,10 +89,10 @@ const itrSvgI18n: Record<Language, {
     estTax: "अनुमानित देय कर",
     newRegime: "नई कर व्यवस्था",
     claims: "कटौती (80C, 80D)",
-    disallowed: "₹0 (लागू नहीं)",
+    disallowed: "₹0 (अस्वीकृत)",
     stdDeduction: "मानक कटौती",
     progSlabs: "प्रगतिशील स्लैब",
-    lowerSlabs: "कम कर दरें",
+    lowerSlabs: "कम कर स्लैब",
     saveBadge: "₹28.6K बचत!",
     earningsBreakdown: "आय का विवरण",
     salariedIncome: "💼 वेतन आय",
@@ -94,7 +102,7 @@ const itrSvgI18n: Record<Language, {
     form26as: "फॉर्म 26AS रिकॉर्ड",
     tdsEmployer: "TDS (नियोक्ता)",
     tdsBank: "TDS (HDFC बैंक)",
-    tdsRent: "TDS (किराया)",
+    tdsRent: "TDS (किराया ब्रोकर)",
     aisTitle: "वार्षिक विवरण (AIS)",
     salaryMatch: "वेतन मिलान",
     fdMatch: "FD ब्याज मिलान",
@@ -103,7 +111,11 @@ const itrSvgI18n: Record<Language, {
     ayLabel: "निर्धारण वर्ष (AY)",
     eFilingDate: "ई-फाइलिंग तिथि व समय",
     ackNo: "पावती संख्या",
-    verifiedOtp: "✓ आधार OTP द्वारा सत्यापित (EVC जनरेट)"
+    verifiedOtp: "✓ आधार OTP द्वारा सत्यापित (EVC कोड जनरेट हुआ)",
+    aria1: "पुरानी बनाम नई कर व्यवस्था चयन",
+    aria2: "आय स्रोत विवरण",
+    aria3: "AIS सत्यापन मिलान",
+    aria4: "ITR फाइलिंग सफलता रसीद"
   },
   kn: {
     oldRegime: "ಹಳೆಯ ತೆರಿಗೆ ಪದ್ಧತಿ",
@@ -113,10 +125,10 @@ const itrSvgI18n: Record<Language, {
     estTax: "ಅಂದಾಜು ತೆರಿಗೆ ಪಾವತಿ",
     newRegime: "ಹೊಸ ತೆರಿಗೆ ಪದ್ಧತಿ",
     claims: "ಕ್ಲೈಮ್‌ಗಳು (80C, 80D)",
-    disallowed: "₹0 (ಅನ್ವಯವಿಲ್ಲ)",
+    disallowed: "₹0 (ಅನುಮತಿ ಇಲ್ಲ)",
     stdDeduction: "ಸ್ಟ್ಯಾಂಡರ್ಡ್ ಕಡಿತ",
     progSlabs: "ಪ್ರಗತಿಪರ ಸ್ಲ್ಯಾಬ್‌ಗಳು",
-    lowerSlabs: "ಕಡಿಮೆ ತೆರಿಗೆ ದರ",
+    lowerSlabs: "ಕಡಿಮೆ ತೆರಿಗೆ ಸ್ಲ್ಯಾಬ್‌ಗಳು",
     saveBadge: "₹28.6K ಉಳಿತಾಯ!",
     earningsBreakdown: "ಆದಾಯದ ವಿವರ",
     salariedIncome: "💼 ವೇತನ ಆದಾಯ",
@@ -126,16 +138,20 @@ const itrSvgI18n: Record<Language, {
     form26as: "ಫಾರ್ಮ್ 26AS ದಾಖಲೆಗಳು",
     tdsEmployer: "TDS (ಉದ್ಯೋಗದಾತ)",
     tdsBank: "TDS (HDFC ಬ್ಯಾಂಕ್)",
-    tdsRent: "TDS (ಬಾಡಿಗೆ)",
+    tdsRent: "TDS (ಬಾಡಿಗೆ ಬ್ರೋಕರ್)",
     aisTitle: "ವಾರ್ಷಿಕ ಹೇಳಿಕೆ (AIS)",
     salaryMatch: "ವೇತನ ಹೊಂದಾಣಿಕೆ",
     fdMatch: "FD ಬಡ್ಡಿ ಹೊಂದಾಣಿಕೆ",
-    rentMatch: "ಬಾಡಿಗೆ ಹೊಂದಾಣಿಕೆ",
+    rentMatch: "ಪಡೆದ ಬಾಡಿಗೆ ಹೊಂದಾಣಿಕೆ",
     itrVTitle: "ಆದಾಯ ತೆರಿಗೆ ಸ್ವೀಕೃತಿ (ITR-V)",
     ayLabel: "ಮೌಲ್ಯಮಾಪನ ವರ್ಷ (AY)",
-    eFilingDate: "ಇ-ಫೈಲಿಂಗ್ ದಿನಾಂಕ",
+    eFilingDate: "ಇ-ಫೈಲಿಂಗ್ ದಿನಾಂಕ ಮತ್ತು ಸಮಯ",
     ackNo: "ಸ್ವೀಕೃತಿ ಸಂಖ್ಯೆ",
-    verifiedOtp: "✓ ಆಧಾರ್ OTP ಮೂಲಕ ದೃಢೀಕರಿಸಲಾಗಿದೆ"
+    verifiedOtp: "✓ ಆಧಾರ್ OTP ಮೂಲಕ ದೃಢೀಕರಿಸಲಾಗಿದೆ (EVC ಕೋಡ್ ರಚಿಸಲಾಗಿದೆ)",
+    aria1: "ಹಳೆಯ ಮತ್ತು ಹೊಸ ತೆರಿಗೆ ಪದ್ಧತಿ ಆಯ್ಕೆ",
+    aria2: "ಆದಾಯದ ಮೂಲ ವಿವರ",
+    aria3: "AIS ಪರಿಶೀಲನೆ ಹೊಂದಾಣಿಕೆ",
+    aria4: "ITR ಫೈಲಿಂಗ್ ಯಶಸ್ವಿ ರಸೀದಿ"
   },
   te: {
     oldRegime: "పాత పన్ను విధానం",
@@ -148,26 +164,30 @@ const itrSvgI18n: Record<Language, {
     disallowed: "₹0 (అనుమతి లేదు)",
     stdDeduction: "స్టాండర్డ్ డిడక్షన్",
     progSlabs: "ప్రోగ్రెసివ్ శ్లాబ్‌లు",
-    lowerSlabs: "తక్కువ పన్ను రేట్లు",
+    lowerSlabs: "తక్కువ పన్ను శ్లాబ్‌లు",
     saveBadge: "₹28.6K ఆదా!",
     earningsBreakdown: "ఆదాయ వివరాలు",
     salariedIncome: "💼 జీతం ఆదాయం",
-    capitalGains: "📈 క్యాపిటల్ గెయిన్స్",
+    capitalGains: "📈 క్యాపిటల్ గెయిన్స్ (STCG)",
     interestDiv: "💰 వడ్డీ & డివిడెండ్లు",
     grossIncome: "మొత్తం ఆదాయం",
     form26as: "ఫారమ్ 26AS రికార్డులు",
     tdsEmployer: "TDS (యజమాని)",
     tdsBank: "TDS (HDFC బ్యాంక్)",
-    tdsRent: "TDS (అద్దె)",
+    tdsRent: "TDS (అద్దె బ్రోకర్)",
     aisTitle: "వార్షిక నివేదిక (AIS)",
     salaryMatch: "జీతం సరిపోలిక",
     fdMatch: "FD వడ్డీ సరిపోలిక",
-    rentMatch: "అద్దె సరిపోలిక",
+    rentMatch: "అందుకున్న అద్దె సరిపోలిక",
     itrVTitle: "ఆదాయపు పన్ను రసీదు (ITR-V)",
     ayLabel: "అసెస్‌మెంట్ సంవత్సరం (AY)",
-    eFilingDate: "ఇ-ఫైలింగ్ తేదీ",
+    eFilingDate: "ఇ-ఫైలింగ్ తేదీ & సమయం",
     ackNo: "రసీదు సంఖ్య",
-    verifiedOtp: "✓ ఆధార్ OTP ద్వారా ధృవీకరించబడింది"
+    verifiedOtp: "✓ ఆధార్ OTP ద్వారా ధృవీకరించబడింది (EVC కోడ్ జనరేట్ అయింది)",
+    aria1: "పాత వర్సెస్ కొత్త పన్ను విధానం ఎంపిక",
+    aria2: "ఆదాయ వనరుల వివరాలు",
+    aria3: "AIS ధృవీకరణ సరిపోలిక",
+    aria4: "ITR ఫైలింగ్ విజయవంతమైన రసీదు"
   },
   mr: {
     oldRegime: "जुनी कर प्रणाली",
@@ -177,10 +197,10 @@ const itrSvgI18n: Record<Language, {
     estTax: "अंदाजे देय कर",
     newRegime: "नवीन कर प्रणाली",
     claims: "दावे (80C, 80D)",
-    disallowed: "₹0 (लागू नाही)",
+    disallowed: "₹0 (परवानगी नाही)",
     stdDeduction: "स्टँडर्ड डिडक्शन",
     progSlabs: "प्रगतीशील स्लॅब",
-    lowerSlabs: "कमी कर दर",
+    lowerSlabs: "कमी कर स्लॅब",
     saveBadge: "₹28.6K बचत!",
     earningsBreakdown: "उत्पन्नाचा तपशील",
     salariedIncome: "💼 पगार उत्पन्न",
@@ -190,16 +210,20 @@ const itrSvgI18n: Record<Language, {
     form26as: "फॉर्म 26AS नोंदी",
     tdsEmployer: "TDS (नियोक्ता)",
     tdsBank: "TDS (HDFC बँक)",
-    tdsRent: "TDS (भाडे)",
+    tdsRent: "TDS (भाडे ब्रोकर)",
     aisTitle: "वार्षिक विवरण (AIS)",
     salaryMatch: "पगार जुळवणी",
     fdMatch: "FD व्याज जुळवणी",
-    rentMatch: "भाडे जुळवणी",
+    rentMatch: "मिळालेले भाडे जुळवणी",
     itrVTitle: "आयकर पोचपावती (ITR-V)",
     ayLabel: "निर्धारण वर्ष (AY)",
     eFilingDate: "ई-फायलिंग तारीख व वेळ",
     ackNo: "पोचपावती क्रमांक",
-    verifiedOtp: "✓ आधार OTP द्वारे प्रमाणित (EVC तयार)"
+    verifiedOtp: "✓ आधार OTP द्वारे प्रमाणित (EVC कोड तयार झाला)",
+    aria1: "जुनी विरुद्ध नवीन कर प्रणाली निवड",
+    aria2: "उत्पन्नाच्या स्रोताचा तपशील",
+    aria3: "AIS पडताळणी जुळवणी",
+    aria4: "ITR फायलिंग यशस्वी पावती"
   },
   ta: {
     oldRegime: "பழைய வரி முறை",
@@ -211,27 +235,31 @@ const itrSvgI18n: Record<Language, {
     claims: "விலக்குகள் (80C, 80D)",
     disallowed: "₹0 (அனுமதி இல்லை)",
     stdDeduction: "நிலையான கழிவு",
-    progSlabs: "வரி அடுக்குகள்",
-    lowerSlabs: "குறைந்த வரி விகிதம்",
+    progSlabs: "படிப்படியான வரி அடுக்குகள்",
+    lowerSlabs: "குறைந்த வரி அடுக்குகள்",
     saveBadge: "₹28.6K சேமிப்பு!",
     earningsBreakdown: "வருமான விவரம்",
     salariedIncome: "💼 சம்பள வருமானம்",
-    capitalGains: "📈 மூலதன ஆதாயம்",
+    capitalGains: "📈 மூலதன ஆதாயம் (STCG)",
     interestDiv: "💰 வட்டி & ஈவுத்தொகை",
     grossIncome: "மொத்த வருமானம்",
     form26as: "படிவம் 26AS பதிவுகள்",
     tdsEmployer: "TDS (நிறுவனம்)",
     tdsBank: "TDS (HDFC வங்கி)",
-    tdsRent: "TDS (வாடகை)",
+    tdsRent: "TDS (வாடகை புரோக்கர்)",
     aisTitle: "ஆண்டு அறிக்கை (AIS)",
     salaryMatch: "சம்பளம் சரிபார்ப்பு",
     fdMatch: "FD வட்டி சரிபார்ப்பு",
-    rentMatch: "வாடகை சரிபார்ப்பு",
+    rentMatch: "பெற்ற வாடகை சரிபார்ப்பு",
     itrVTitle: "வருமான வரி ஒப்புகை (ITR-V)",
     ayLabel: "மதிப்பீட்டு ஆண்டு (AY)",
-    eFilingDate: "மின்-தாக்கல் தேதி",
+    eFilingDate: "மின்-தாக்கல் தேதி & நேரம்",
     ackNo: "ஒப்புகை எண்",
-    verifiedOtp: "✓ ஆதார் OTP மூலம் சரிபார்க்கப்பட்டது"
+    verifiedOtp: "✓ ஆதார் OTP மூலம் சரிபார்க்கப்பட்டது (EVC குறியீடு உருவாக்கப்பட்டது)",
+    aria1: "பழைய மற்றும் புதிய வரி முறை தேர்வு",
+    aria2: "வருமான ஆதார விவரம்",
+    aria3: "AIS சரிபார்ப்பு பொருத்தம்",
+    aria4: "ITR தாக்கல் வெற்றி ரசீது"
   }
 };
 
@@ -242,7 +270,7 @@ function ItrIllustration({ lang }: { lang: Language }) {
   const slides = [
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="Old vs New Regime Selection">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria1}>
           <rect width="440" height="220" rx="16" fill="#FBF9FF" />
 
           <g transform="translate(15, 20)">
@@ -296,7 +324,7 @@ function ItrIllustration({ lang }: { lang: Language }) {
     },
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="Income Source Breakdown">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria2}>
           <rect width="440" height="220" rx="16" fill="#F8FAFC" />
           
           <g transform="translate(30, 30)">
@@ -335,7 +363,7 @@ function ItrIllustration({ lang }: { lang: Language }) {
     },
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="AIS verification matching">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria3}>
           <rect width="440" height="220" rx="16" fill="#F0FDF4" />
           
           <g transform="translate(30, 35)">
@@ -381,7 +409,7 @@ function ItrIllustration({ lang }: { lang: Language }) {
     },
     {
       svg: (
-        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label="ITR Filing success receipt">
+        <svg viewBox="0 0 440 220" className="w-full h-auto select-none" xmlns="http://www.w3.org/2000/svg" aria-label={svgText.aria4}>
           <rect width="440" height="220" rx="16" fill="#F5F3FF" />
           
           <g transform="translate(70, 25)">
