@@ -24,6 +24,7 @@ import OrganizationSchema from './components/OrganizationSchema';
 import WebSiteSchema from './components/WebSiteSchema';
 import SiteNavigationSchema from './components/SiteNavigationSchema';
 import ToolCompatibility from './components/ToolCompatibility';
+import Pricing from './components/Pricing';
 
 import Accounting from './components/services/Accounting';
 import GST from './components/services/GST';
@@ -80,6 +81,7 @@ const LandingPage = () => {
         <Services />
         <Process />
         <ToolCompatibility />
+        <Pricing />
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
           <FAQSchema faqs={faqsToRender} title={faqTitle} />
         </div>

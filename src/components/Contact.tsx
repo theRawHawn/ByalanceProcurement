@@ -367,17 +367,17 @@ export default function Contact() {
 
               <div className="space-y-2">
                 <label className="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400 ml-1">{t.contact.name} *</label>
-                <input type="text" name="name" value={formData.name} onChange={handleChange} className="w-full px-6 py-4 bg-slate-50 border border-slate-100 rounded-2xl focus:ring-2 focus:ring-indigo-600 focus:bg-white transition-all outline-none font-medium text-slate-900" placeholder={t.common.enterName} required />
+                <input type="text" name="name" value={formData.name} onChange={handleChange} maxLength={120} className="w-full px-6 py-4 bg-slate-50 border border-slate-100 rounded-2xl focus:ring-2 focus:ring-indigo-600 focus:bg-white transition-all outline-none font-medium text-slate-900" placeholder={t.common.enterName} required />
               </div>
 
               <div className="grid sm:grid-cols-2 gap-6">
                 <div className="space-y-2">
                   <label className="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400 ml-1">{t.common.mobileNumber} *</label>
-                  <input type="tel" name="mobile" value={formData.mobile} onChange={handleChange} className="w-full px-6 py-4 bg-slate-50 border border-slate-100 rounded-2xl focus:ring-2 focus:ring-indigo-600 focus:bg-white transition-all outline-none font-medium text-slate-900" placeholder={t.common.enterMobile} required />
+                  <input type="tel" name="mobile" value={formData.mobile} onChange={handleChange} minLength={6} maxLength={25} className="w-full px-6 py-4 bg-slate-50 border border-slate-100 rounded-2xl focus:ring-2 focus:ring-indigo-600 focus:bg-white transition-all outline-none font-medium text-slate-900" placeholder={t.common.enterMobile} required />
                 </div>
                 <div className="space-y-2">
                   <label className="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400 ml-1">{t.contact.emailLabel} *</label>
-                  <input type="email" name="email" value={formData.email} onChange={handleChange} className="w-full px-6 py-4 bg-slate-50 border border-slate-100 rounded-2xl focus:ring-2 focus:ring-indigo-600 focus:bg-white transition-all outline-none font-medium text-slate-900" placeholder={t.common.enterEmail} required />
+                  <input type="email" name="email" value={formData.email} onChange={handleChange} maxLength={254} className="w-full px-6 py-4 bg-slate-50 border border-slate-100 rounded-2xl focus:ring-2 focus:ring-indigo-600 focus:bg-white transition-all outline-none font-medium text-slate-900" placeholder={t.common.enterEmail} required />
                 </div>
               </div>
 
@@ -398,7 +398,7 @@ export default function Contact() {
 
               <div className="space-y-2">
                 <label className="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400 ml-1">{t.contact.message}</label>
-                <textarea name="message" value={formData.message} onChange={handleChange} rows={4} className="w-full px-6 py-4 bg-slate-50 border border-slate-100 rounded-2xl focus:ring-2 focus:ring-indigo-600 focus:bg-white transition-all outline-none resize-none font-medium text-slate-900" placeholder={t.common.accountingNeeds}></textarea>
+                <textarea name="message" value={formData.message} onChange={handleChange} rows={4} maxLength={2000} className="w-full px-6 py-4 bg-slate-50 border border-slate-100 rounded-2xl focus:ring-2 focus:ring-indigo-600 focus:bg-white transition-all outline-none resize-none font-medium text-slate-900" placeholder={t.common.accountingNeeds}></textarea>
               </div>
 
               <div

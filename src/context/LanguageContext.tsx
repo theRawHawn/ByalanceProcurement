@@ -17,6 +17,7 @@ export const translations = {
       home: 'Home',
       about: 'About',
       services: 'Services',
+      pricing: 'Pricing',
       contact: 'Contact',
       procureOverview: 'Overview',
       procureWhatWeImport: 'What We Import',
@@ -35,6 +36,10 @@ export const translations = {
       description: 'End-to-end Global Procurement & Import Compliance backed by accounting, tax, payroll, and EOR compliance.',
       bookConsultation: 'Book Free Consultation',
       whatsappNow: 'WhatsApp Now',
+    },
+    sections: {
+      pricing: 'Simple, Transparent Pricing',
+      pricingSubtitle: 'Choose the plan that fits your business needs. Simple, clear, and effective.',
     },
     about: {
       badge: 'Operational Excellence',
@@ -251,6 +256,37 @@ export const translations = {
         { title: 'End-to-End Compliance', text: 'Complete import and statutory compliance from supplier sourcing and Bill of Entry to GST tax invoices.' },
         { title: 'Startup & MSME Friendly', text: 'Flexible sourcing from single R&D prototypes to recurring commercial shipments. Scale with confidence.' }
       ]
+    },
+    pricing: {
+      title: 'Transparent Pricing',
+      description: 'Choose the plan that fits your business needs. Simple, clear, and effective.',
+      starter: 'Starter Plan',
+      starterPrice: '₹1,999 – ₹6,999',
+      perMonth: '/month',
+      starterFeatures: ['GSTR-1 & GSTR-3B Filing', 'Bookkeeping', 'Sales & Purchase Entries', 'Monthly GST Summary & Liability Report'],
+      recommended: 'Recommended',
+      growth: 'Growth Plan',
+      growthPrice: '₹7,499 – ₹14,999',
+      growthFeatures: ['GST Returns & Compliance', 'TDS Returns & Filing', 'Full Accounting & Bookkeeping', 'Bank Reconciliation', 'Financial Reports (P&L, Balance Sheet)'],
+      pro: 'Pro Plan',
+      proPrice: '₹15,499 – ₹20,000+',
+      proFeatures: ['GST & TDS Complete Management', 'Payroll Processing', 'Complete Accounting Services', 'Advanced Financial Reports', 'Priority Support'],
+      notIdeal: 'Not an Ideal Pricing?',
+      notIdealDesc: "Need a custom solution? Let's discuss your specific requirements.",
+      plans: [
+        { name: 'Starter Plan', price: '₹1,999 – ₹6,999', period: '/month', features: ['GST Returns', 'Basic Bookkeeping', 'Sales & Purchase Entries', 'Monthly Financial Reports'] },
+        { name: 'Growth Plan', price: '₹7,499 – ₹14,999', period: '/month', features: ['GST Returns & Compliance', 'TDS Returns & Filing', 'Full Accounting & Bookkeeping', 'Bank Reconciliation', 'Financial Reports (P&L, Balance Sheet)'] },
+        { name: 'Pro Plan', price: '₹15,499 – ₹20,000+', period: '/month', features: ['GST & TDS Complete Management', 'Payroll Processing', 'Complete Accounting Services', 'Advanced Financial Reports', 'Priority Support'] }
+      ],
+      button: 'Choose Plan',
+      customButton: 'Contact Us',
+    },
+    cta: {
+      choosePlan: 'Choose',
+      chooseStarter: 'Choose Starter',
+      chooseGrowth: 'Choose Growth',
+      choosePro: 'Choose Pro',
+      contactCustom: 'Contact for Custom Pricing',
     },
     contact: {
       badge: 'Expert Consultation',
@@ -517,6 +553,7 @@ export const translations = {
       home: 'होम',
       about: 'हमारे बारे में',
       services: 'सेवाएं',
+      pricing: 'मूल्य निर्धारण',
       contact: 'संपर्क',
       procureOverview: 'अवलोकन',
       procureWhatWeImport: 'हम क्या आयात करते हैं',
@@ -535,6 +572,10 @@ export const translations = {
       description: 'अकाउंटिंग, टैक्स, पेरोल और EOR अनुपालन के साथ एंड-टू-एंड ग्लोबल प्रोक्योरमेंट और इम्पोर्ट अनुपालन।',
       bookConsultation: 'नि:शुल्क परामर्श बुक करें',
       whatsappNow: 'व्हाट्सएप करें',
+    },
+    sections: {
+      pricing: 'साधारण, पारदर्शी मूल्य निर्धारण',
+      pricingSubtitle: 'अपने व्यवसाय की जरूरतों के अनुसार योजना चुनें। सरल, स्पष्ट और प्रभावी।',
     },
     about: {
       badge: 'परिचालन उत्कृष्टता',
@@ -751,6 +792,37 @@ export const translations = {
         { title: 'शुरू से अंत तक अनुपालन', text: 'सप्लायर सोर्सिंग और बिल ऑफ एंट्री से लेकर जीएसटी टैक्स चालान तक पूर्ण आयात और वैधानिक अनुपालन प्रबंधन।' },
         { title: 'स्टार्टअप और MSME अनुकूल', text: 'सिंगल R&D प्रोटोटाइप से लेकर नियमित व्यावसायिक शिपमेंट तक लचीली सोर्सिंग। आत्मविश्वास के साथ बढ़ें।' }
       ]
+    },
+    pricing: {
+      title: 'पारदर्शी मूल्य निर्धारण',
+      description: 'वह योजना चुनें जो आपके व्यवसाय की आवश्यकताओं के अनुरूप हो। सरल, स्पष्ट और प्रभावी।',
+      starter: 'स्टार्टर प्लान',
+      starterPrice: '₹1,999 – ₹6,999',
+      perMonth: '/महीना',
+      starterFeatures: ['जीएसटी रिटर्न', 'बेसिक बुककीपिंग', 'बिक्री और खरीद प्रविष्टियां', 'मासिक वित्तीय रिपोर्ट'],
+      recommended: 'अनुशंसित',
+      growth: 'ग्रोथ प्लान',
+      growthPrice: '₹7,499 – ₹14,999',
+      growthFeatures: ['जीएसटी रिटर्न और अनुपालन', 'टीडीएस रिटर्न और फाइलिंग', 'पूर्ण अकॉउंटिंग और बुककीपिंग', 'बैंक समाधान', 'वित्तीय रिपोर्ट (P&L, बैलेंस शीट)'],
+      pro: 'प्रो प्लान',
+      proPrice: '₹15,499 – ₹20,000+',
+      proFeatures: ['जीएसटी और टीडीएस पूर्ण प्रबंधन', 'पेरोल प्रोसेसिंग', 'पूर्ण अकॉउंटिंग सेवाएं', 'उन्नत वित्तीय रिपोर्ट', 'प्राथमिकता सहायता'],
+      notIdeal: 'आदर्श मूल्य निर्धारण नहीं?',
+      notIdealDesc: "एक कस्टम समाधान की आवश्यकता है? आइए अपनी विशिष्ट आवश्यकताओं पर चर्चा करें।",
+      plans: [
+        { name: 'स्टार्टर प्लान', price: '₹1,999 – ₹6,999', period: '/महीना', features: ['जीएसटी रिटर्न', 'बेसिक बुककीपिंग', 'बिक्री और खरीद प्रविष्टियां', 'मासिक वित्तीय रिपोर्ट'] },
+        { name: 'ग्रोथ प्लान', price: '₹7,499 – ₹14,999', period: '/महीना', features: ['जीएसटी रिटर्न और अनुपालन', 'टीडीएस रिटर्न और फाइलिंग', 'पूर्ण अकॉउंटिंग और बुककीपिंग', 'बैंक समाधान', 'वित्तीय रिपोर्ट (P&L, बैलेंस शीट)'] },
+        { name: 'प्रो प्लान', price: '₹15,499 – ₹20,000+', period: '/महीना', features: ['जीएसटी और टीडीएस पूर्ण प्रबंधन', 'पेरोल प्रोसेसिंग', 'पूर्ण अकॉउंटिंग सेवाएं', 'उन्नत वित्तीय रिपोर्ट', 'प्राथमिकता सहायता'] }
+      ],
+      button: 'योजना चुनें',
+      customButton: 'संपर्क करें',
+    },
+    cta: {
+      choosePlan: 'चुनें',
+      chooseStarter: 'स्टार्टर चुनें',
+      chooseGrowth: 'ग्रोथ चुनें',
+      choosePro: 'प्रो चुनें',
+      contactCustom: 'कस्टम मूल्य निर्धारण के लिए संपर्क करें',
     },
     contact: {
       badge: 'विशेषज्ञ परामर्श',
@@ -1017,6 +1089,7 @@ export const translations = {
       home: 'ಮುಖಪುಟ',
       about: 'ನಮ್ಮ ಬಗ್ಗೆ',
       services: 'ಸೇವೆಗಳು',
+      pricing: 'ದರ ಪಟ್ಟಿ',
       contact: 'ಸಂಪರ್ಕಿಸಿ',
       procureOverview: 'ಅವಲೋಕನ',
       procureWhatWeImport: 'ನಾವು ಏನು ಆಮದು ಮಾಡುತ್ತೇವೆ',
@@ -1035,6 +1108,10 @@ export const translations = {
       description: 'ಅಕೌಂಟಿಂಗ್, ತೆರಿಗೆ, ಪೇರೋಲ್ ಮತ್ತು EOR ಅನುಸರಣೆಯ ಬೆಂಬಲದೊಂದಿಗೆ ಎಂಡ್-ಟು-ಎಂಡ್ ಜಾಗತಿಕ ಖರೀದಿ ಮತ್ತು ಆಮದು ಅನುಸರಣೆ.',
       bookConsultation: 'ಉಚಿತ ಸಮಾಲೋಚನೆ ಪಡೆಯಿರಿ',
       whatsappNow: 'ಈಗಲೇ ವಾಟ್ಸಾಪ್ ಮಾಡಿ',
+    },
+    sections: {
+      pricing: 'ಸರಳ, ಪಾರದರ್ಶಕ ದರ ಪಟ್ಟಿ',
+      pricingSubtitle: 'ನಿಮ್ಮ ವ್ಯವಹಾರದ ಅಗತ್ಯಗಳಿಗೆ ಸರಿಹೊಂದುವ ಯೋಜನೆಯನ್ನು ಆರಿಸಿ. ಸರಳ, ಸ್ಪಷ್ಟ ಮತ್ತು ಪರಿಣಾಮಕಾರಿ.',
     },
     about: {
       badge: 'ಕಾರ್ಯಾಚರಣೆಯ ಶ್ರೇಷ್ಠತೆ',
@@ -1251,6 +1328,37 @@ export const translations = {
         { title: 'ಸಂಪೂರ್ಣ ನಿಯಮಗಳ ಪಾಲನೆ', text: 'ಪೂರೈಕೆದಾರರ ಸೋರ್ಸಿಂಗ್ ಮತ್ತು ಬಿಲ್ ಆಫ್ ಎಂಟ್ರಿಯಿಂದ ಜಿಎಸ್‌ಟಿ ತೆರಿಗೆ ಇನ್‌ವಾಯ್ಸ್‌ವರೆಗೆ ಸಂಪೂರ್ಣ ಆಮದು ಮತ್ತು ಶಾಸನಬದ್ಧ ಅನುಸರಣೆ.' },
         { title: 'ಸ್ಟಾರ್ಟ್‌ಅಪ್ ಮತ್ತು MSME ಸ್ನೇಹಿ', text: 'ಒಂದು R&D ಪ್ರೊಟೊಟೈಪ್‌ನಿಂದ ನಿಯಮಿತ ವಾಣಿಜ್ಯ ಸಾಗಣೆಯವರೆಗೆ ಸುಲಭ ಖರೀದಿ. ಆತ್ಮವಿಶ್ವಾಸದಿಂದ ಬೆಳೆಯಿರಿ.' }
       ]
+    },
+    pricing: {
+      title: 'ಪಾರದರ್ಶಕ ದರಗಳು',
+      description: 'ನಿಮ್ಮ ವ್ಯವಹಾರದ ಅಗತ್ಯಗಳಿಗೆ ಸರಿಹೊಂದುವ ಯೋಜನೆಯನ್ನು ಆರಿಸಿ. ಸರಳ, ಸ್ಪಷ್ಟ ಮತ್ತು ಪರಿಣಾಮಕಾರಿ.',
+      starter: 'ಸ್ಟಾರ್ಟರ್ ಪ್ಲಾನ್',
+      starterPrice: '₹1,999 – ₹6,999',
+      perMonth: '/ತಿಂಗಳು',
+      starterFeatures: ['ಜಿಎಸ್‌ಟಿ ರಿಟರ್ನ್ಸ್‌', 'ಮೂಲ ಲೆಕ್ಕಪತ್ರ ನಿರ್ವಹಣೆ', 'ಮಾರಾಟ ಮತ್ತು ಖರೀದಿ ದಾಖಲೆಗಳು', 'ಮಾಸಿಕ ಜಿಎಸ್‌ಟಿ ಸಾರಾಂಶ ಮತ್ತು ಹೊಣೆಗಾರಿಕೆ ವರದಿ'],
+      recommended: 'ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ',
+      growth: 'ಗ್ರೋತ್ ಪ್ಲಾನ್',
+      growthPrice: '₹7,499 – ₹14,999',
+      growthFeatures: ['ಜಿಎಸ್‌ಟಿ ರಿಟರ್ನ್ಸ್‌ ಮತ್ತು ಕಂಪ್ಲೈಯನ್ಸ್', 'ಟಿಡಿಎಸ್ ರಿಟರ್ನ್ಸ್‌ ಮತ್ತು ಫೈಲಿಂಗ್', 'ಪೂರ್ಣ ಅಕೌಂಟಿಂಗ್ ಮತ್ತು ಬುಕ್ಕೀಪಿಂಗ್', 'ಬ್ಯಾಂಕ್ ಸಮನ್ವಯ', 'ಹಣಕಾಸು ವರದಿಗಳು (P&L, ಬ್ಯಾಲೆನ್ಸ್ ಶೀಟ್)'],
+      pro: 'ಪ್ರೊ ಪ್ಲಾನ್',
+      proPrice: '₹15,499 – ₹20,000+',
+      proFeatures: ['ಜಿಎಸ್‌ಟಿ ಮತ್ತು ಟಿಡಿಎಸ್ ಪೂರ್ಣ ನಿರ್ವಹಣೆ', 'ಪೇರೋಲ್ ಪ್ರಕ್ರಿಯೆ', 'ಸಂಪೂರ್ಣ ಅಕೌಂಟಿಂಗ್ ಸೇವೆಗಳು', 'ಸುಧಾರಿತ ಹಣಕಾಸು ವರದಿಗಳು', 'ಆದ್ಯತೆಯ ಬೆಂಬಲ'],
+      notIdeal: 'ಸೂಕ್ತ ಬೆಲೆ ಅಲ್ಲವೇ?',
+      notIdealDesc: 'ಕಸ್ಟಮ್ ಪರಿಹಾರ ಬೇಕೇ? ನಿಮ್ಮ ನಿರ್ದಿಷ್ಟ ಅವಶ್ಯಕತೆಗಳನ್ನು ಚರ್ಚಿಸೋಣ.',
+      plans: [
+        { name: 'ಸ್ಟಾರ್ಟರ್ ಪ್ಲಾನ್', price: '₹1,999 – ₹6,999', period: '/ತಿಂಗಳು', features: ['ಜಿಎಸ್‌ಟಿ ರಿಟರ್ನ್ಸ್‌', 'ಬೇಸಿಕ್ ಬುಕ್ಕೀಪಿಂಗ್', 'ಸೇಲ್ಸ್ ಮತ್ತು ಪರ್ಚೇಸ್ ಎಂಟ್ರಿಗಳು', 'ಮಾಸಿಕ ಹಣಕಾಸು ವರದಿಗಳು'] },
+        { name: 'ಗ್ರೋತ್ ಪ್ಲಾನ್', price: '₹7,499 – ₹14,999', period: '/ತಿಂಗಳು', features: ['ಜಿಎಸ್‌ಟಿ ರಿಟರ್ನ್ಸ್‌ ಮತ್ತು ಕಂಪ್ಲೈಯನ್ಸ್', 'ಟಿಡಿಎಸ್ ರಿಟರ್ನ್ಸ್‌ ಮತ್ತು ಫೈಲಿಂಗ್', 'ಪೂರ್ಣ ಅಕೌಂಟಿಂಗ್ ಮತ್ತು ಬುಕ್ಕೀಪಿಂಗ್', 'ಬ್ಯಾಂಕ್ ಸಮನ್ವಯ', 'ಹಣಕಾಸು ವರದಿಗಳು (P&L, ಬ್ಯಾಲೆನ್ಸ್ ಶೀಟ್)'] },
+        { name: 'ಪ್ರೊ ಪ್ಲಾನ್', price: '₹15,499 – ₹20,000+', period: '/ತಿಂಗಳು', features: ['ಜಿಎಸ್‌ಟಿ ಮತ್ತು ಟಿಡಿಎಸ್ ಪೂರ್ಣ ನಿರ್ವಹಣೆ', 'ಪೇರೋಲ್ ಪ್ರಕ್ರಿಯೆ', 'ಸಂಪೂರ್ಣ ಅಕೌಂಟಿಂಗ್ ಸೇವೆಗಳು', 'ಸುಧಾರಿತ ಹಣಕಾಸು ವರದಿಗಳು', 'ಆದ್ಯತೆಯ ಬೆಂಬಲ'] }
+      ],
+      button: 'ಯೋಜನೆಯನ್ನು ಆರಿಸಿ',
+      customButton: 'ಸಂಪರ್ಕಿಸಿ',
+    },
+    cta: {
+      choosePlan: 'ಆರಿಸಿ',
+      chooseStarter: 'ಸ್ಟಾರ್ಟರ್ ಆಯ್ಕೆಮಾಡಿ',
+      chooseGrowth: 'ಗ್ರೋತ್ ಆಯ್ಕೆಮಾಡಿ',
+      choosePro: 'ಪ್ರೊ ಆಯ್ಕೆಮಾಡಿ',
+      contactCustom: 'ಕಸ್ಟಮ್ ಬೆಲೆಗಾಗಿ ಸಂಪರ್ಕಿಸಿ',
     },
     contact: {
       badge: 'ತಜ್ಞರ ಸಮಾಲೋಚನೆ',
@@ -1517,6 +1625,7 @@ export const translations = {
       home: 'హోమ్',
       about: 'మా గురించి',
       services: 'సేవలు',
+      pricing: 'ధరలు',
       contact: 'సంప్రదించండి',
       procureOverview: 'అవలోకనం',
       procureWhatWeImport: 'మేము ఏమి దిగుమతి చేస్తాము',
@@ -1535,6 +1644,10 @@ export const translations = {
       description: 'అకౌంటింగ్, ట్యాక్స్, పేరోల్ మరియు EOR సమ్మతి మద్దతుతో ఎండ్-టు-ఎండ్ గ్లోబల్ ప్రొక్యూర్మెంట్ & దిగుమతి సమ్మతి.',
       bookConsultation: 'ఉచిత సంప్రదింపు బుక్ చేయండి',
       whatsappNow: 'వాట్సాప్ చేయండి',
+    },
+    sections: {
+      pricing: 'సాధారణ, పారదర్శక ధరలు',
+      pricingSubtitle: 'మీ వ్యాపార అవసరాలకు సరిపోయే ప్లాన్‌ను ఎంచుకోండి. సరళమైనది, స్పష్టమైనది మరియు సమర్థవంతమైనది.',
     },
     about: {
       badge: 'ఆపరేషనల్ ఎక్సలెన్స్',
@@ -1751,6 +1864,37 @@ export const translations = {
         { title: 'సంపూర్ణ నిబంధనల పాలన', text: 'సప్లయర్ సోర్సింగ్ మరియు బిల్ ఆఫ్ ఎంట్రీ నుండి GST టాక్స్ ఇన్వాయిస్ వరకు సంపూర్ణ దిగుమతి మరియు చట్టబద్ధమైన నిర్వహణ.' },
         { title: 'స్టార్టప్ & MSME అనుకూలం', text: 'ఒక్క R&D ప్రోటోటైప్ నుండి నిరంతర వాణిజ్య షిప్‌మెంట్‌ల వరకు సౌకర్యవంతమైన కొనుగోలు సేవలు. నమ్మకంగా వృద్ధి చెందండి.' }
       ]
+    },
+    pricing: {
+      title: 'పారదర్శక ధరలు',
+      description: 'మీ వ్యాపార అవసరాలకు సరిపోయే ప్లాన్‌ను ఎంచుకోండి. సరళమైనది, స్పష్టమైనది మరియు సమర్థవంతమైనది.',
+      starter: 'స్టార్టర్ ప్లాన్',
+      starterPrice: '₹1,999 – ₹6,999',
+      perMonth: '/నెల',
+      starterFeatures: ['జీఎస్టీ రిటర్న్స్', 'బేసిక్ బుక్ కీపింగ్', 'సేల్స్ & పర్చేజ్ ఎంట్రీలు', 'నెలవారీ ఆర్థిక నివేదికలు'],
+      recommended: 'సిఫార్సు చేయబడింది',
+      growth: 'గ్రోత్ ప్లాన్',
+      growthPrice: '₹7,499 – ₹14,999',
+      growthFeatures: ['జీఎస్టీ రిటర్న్స్ & కంప్లైయన్స్', 'టీడీఎస్ రిటర్న్స్ & ఫైలింగ్', 'పూర్తి అకౌంటింగ్ & బుక్ కీపింగ్', 'బ్యాంక్ రికన్సిలియేషన్', 'ఆర్థిక నివేదికలు (P&L, బ్యాలెన్స్ షీట్)'],
+      pro: 'ప్రో ప్లాన్',
+      proPrice: '₹15,499 – ₹20,000+',
+      proFeatures: ['జీఎస్టీ & టీడీఎస్ పూర్తి నిర్వహణ', 'పేరోల్ ప్రాసెసింగ్', 'పూర్తి అకౌంటింగ్ సేవలు', 'అడ్వాన్స్‌డ్ ఆర్థిక నివేదికలు', 'ప్రాధాన్యత మద్దతు'],
+      notIdeal: 'సరైన ధర కాదా?',
+      notIdealDesc: 'కస్టమ్ పరిష్కారం కావాలా? మీ నిర్దిష్ట అవసరాలను చర్చిద్దాం.',
+      plans: [
+        { name: 'స్టార్టర్ ప్లాన్', price: '₹1,999 – ₹6,999', period: '/నెల', features: ['జీఎస్టీ రిటర్న్స్', 'బేసిక్ బుక్ కీపింగ్', 'సేల్స్ & పర్చేజ్ ఎంట్రీలు', 'నెలవారీ ఆర్థిక నివేదికలు'] },
+        { name: 'గ్రోత్ ప్లాన్', price: '₹7,499 – ₹14,999', period: '/నెల', features: ['జీఎస్టీ రిటర్న్స్ & కంప్లైయన్స్', 'టీడీఎస్ రిటర్న్స్ & ఫైలింగ్', 'పూర్తి అకౌంటింగ్ & బుక్ కీపింగ్', 'బ్యాంక్ రికన్సిలియేషన్', 'ఆర్థిక నివేదికలు (P&L, బ్యాలెన్స్ షీట్)'] },
+        { name: 'ప్రో ప్లాన్', price: '₹15,499 – ₹20,000+', period: '/నెల', features: ['జీఎస్టీ & టీడీఎస్ పూర్తి నిర్వహణ', 'పేరోల్ ప్రాసెసింగ్', 'పూర్తి అకౌంటింగ్ సేవలు', 'అడ్వాన్స్‌డ్ ఆర్థిక నివేదికలు', 'ప్రాధాన్యత మద్దతు'] }
+      ],
+      button: 'ప్లాన్‌ను ఎంచుకోండి',
+      customButton: 'సంప్రదించండి',
+    },
+    cta: {
+      choosePlan: 'ఎంచుకోండి',
+      chooseStarter: 'స్టార్టర్ ఎంచుకోండి',
+      chooseGrowth: 'గ్రోత్ ఎంచుకోండి',
+      choosePro: 'ప్రో ఎంచుకోండి',
+      contactCustom: 'కస్టమ్ ధర కోసం సంప్రదించండి',
     },
     contact: {
       badge: 'నిపుణుల సంప్రదింపులు',
@@ -2017,6 +2161,7 @@ export const translations = {
       home: 'होम',
       about: 'आमच्याबद्दल',
       services: 'सेवा',
+      pricing: 'दर',
       contact: 'संपर्क',
       procureOverview: 'आढावा',
       procureWhatWeImport: 'आम्ही काय आयात करतो',
@@ -2035,6 +2180,10 @@ export const translations = {
       description: 'अकाउंटिंग, टॅक्स, पेरोल आणि EOR अनुपालनाच्या पाठबळासह एंड-टू-एंड ग्लोबल प्रोक्युअरमेंट आणि इम्पोर्ट अनुपालन.',
       bookConsultation: 'मोफत सल्ला घ्या',
       whatsappNow: 'व्हॉट्सॲप करा',
+    },
+    sections: {
+      pricing: 'सोपे, पारदर्शक दर',
+      pricingSubtitle: 'तुमच्या व्यवसायाच्या गरजा पूर्ण करणारी योजना निवडा. साधी, स्पष्ट आणि प्रभावी.',
     },
     about: {
       badge: 'परिचालन उत्कृष्टता',
@@ -2251,6 +2400,37 @@ export const translations = {
         { title: 'एंड-टू-एंड अनुपालन', text: 'पुरवठादार सोर्सिंग आणि बिल ऑफ एंट्रीपासून जीएसटी टॅक्स इनव्हॉइसपर्यंत पूर्ण आयात व वैधानिक अनुपालन.' },
         { title: 'स्टार्टअप आणि MSME अनुकूल', text: 'एकल R&D प्रोटोटाइपपासून नियमित व्यावसायिक शिपमेंटपर्यंत लवचिक सोर्सिंग. आत्मविश्वासाने वाढा.' }
       ]
+    },
+    pricing: {
+      title: 'पारदर्शक दर',
+      description: 'तुमच्या व्यवसायाच्या गरजा पूर्ण करणारी योजना निवडा. साधी, स्पष्ट आणि प्रभावी.',
+      starter: 'स्टार्टर प्लान',
+      starterPrice: '₹1,999 – ₹6,999',
+      perMonth: '/महिना',
+      starterFeatures: ['जीएसटी रिटर्न', 'बेसिक बुककीपिंग', 'विक्री आणि खरेदी प्रविष्ट्या', 'मासिक आर्थिक अहवाल'],
+      recommended: 'शिफारस केलेले',
+      growth: 'ग्रोथ प्लान',
+      growthPrice: '₹7,499 – ₹14,999',
+      growthFeatures: ['जीएसटी रिटर्न आणि अनुपालन', 'टीडीएस रिटर्न आणि फाइलिंग', 'पूर्ण अकाउंटिंग आणि बुककीपिंग', 'बँक समाधान', 'आर्थिक अहवाल (P&L, बॅलेन्स शीट)'],
+      pro: 'प्रो प्लान',
+      proPrice: '₹15,499 – ₹20,000+',
+      proFeatures: ['जीएसटी आणि टीडीएस पूर्ण व्यवस्थापन', 'पेरोल प्रक्रिया', 'पूर्ण अकाउंटिंग सेवा', 'प्रगत आर्थिक अहवाल', 'प्राधान्य समर्थन'],
+      notIdeal: 'आदर्श मूल्य निर्धारण नाही?',
+      notIdealDesc: "सानुकूल समाधान हवे आहे का? तुमच्या विशिष्ट गरजांवर चर्चा करूया.",
+      plans: [
+        { name: 'स्टार्टर प्लान', price: '₹1,999 – ₹6,999', period: '/महिना', features: ['जीएसटी रिटर्न', 'बेसिक बुककीपिंग', 'विक्री आणि खरेदी प्रविष्ट्या', 'मासिक आर्थिक अहवाल'] },
+        { name: 'ग्रोथ प्लान', price: '₹7,499 – ₹14,999', period: '/महिना', features: ['जीएसटी रिटर्न आणि अनुपालन', 'टीडीएस रिटर्न आणि फाइलिंग', 'पूर्ण अकाउंटिंग आणि बुककीपिंग', 'बँक समाधान', 'आर्थिक अहवाल (P&L, बॅलेन्स शीट)'] },
+        { name: 'प्रो प्लान', price: '₹15,499 – ₹20,000+', period: '/महिना', features: ['जीएसटी आणि टीडीएस पूर्ण व्यवस्थापन', 'पेरोल प्रक्रिया', 'पूर्ण अकाउंटिंग सेवा', 'प्रगत आर्थिक अहवाल', 'प्राधान्य समर्थन'] }
+      ],
+      button: 'योजना निवडा',
+      customButton: 'संपर्क साधा',
+    },
+    cta: {
+      choosePlan: 'निवडा',
+      chooseStarter: 'स्टार्टर निवडा',
+      chooseGrowth: 'ग्रोथ निवडा',
+      choosePro: 'प्रो निवडा',
+      contactCustom: 'सानुकूल दरासाठी संपर्क साधा',
     },
     contact: {
       badge: 'तज्ञ सल्ला',
@@ -2517,6 +2697,7 @@ export const translations = {
       home: 'முகப்பு',
       about: 'எங்களைப் பற்றி',
       services: 'சேவைகள்',
+      pricing: 'விலை',
       contact: 'தொடர்பு',
       procureOverview: 'கண்ணோட்டம்',
       procureWhatWeImport: 'நாம் இறக்குமதி செய்பவை',
@@ -2535,6 +2716,10 @@ export const translations = {
       description: 'கணக்கியல், வரி, பேரோல் மற்றும் EOR இணக்கத்தின் ஆதரவுடன் முழுமையான உலகளாவிய கொள்முதல் மற்றும் இறக்குமதி இணக்கம்.',
       bookConsultation: 'இலவச ஆலோசனை பெறவும்',
       whatsappNow: 'வாட்ஸ்அப் செய்யவும்',
+    },
+    sections: {
+      pricing: 'எளிமையான, வெளிப்படையான விலை',
+      pricingSubtitle: 'உங்கள் வணிகத் தேவைகளுக்குப் பொருந்தும் திட்டத்தைத் தேர்ந்தெடுக்கவும். எளிமையானது, தெளிவானது மற்றும் பயனுள்ளது.',
     },
     about: {
       badge: 'செயல்பாட்டு சிறப்பு',
@@ -2751,6 +2936,37 @@ export const translations = {
         { title: 'முழுமையான இணக்கம்', text: 'விநியோகஸ்தர் ஆதாரம் மற்றும் பில் ஆஃப் என்ட்ரி முதல் ஜிஎஸ்டி வரி இன்வாய்ஸ் வரை முழுமையான இறக்குமதி மற்றும் சட்ட இணக்க மேலாண்மை.' },
         { title: 'ஸ்டார்ட்அப் மற்றும் MSME ஏற்றது', text: 'ஒரு R&D மாதிரியிலிருந்து வழக்கமான வணிக ஏற்றுமதி வரை நெகிழ்வான கொள்முதல். நம்பிக்கையுடன் வளருங்கள்.' }
       ]
+    },
+    pricing: {
+      title: 'வெளிப்படையான விலை',
+      description: 'உங்கள் வணிகத் தேவைகளுக்குப் பொருந்தும் திட்டத்தைத் தேர்ந்தெடுக்கவும். எளிமையானது, தெளிவானது மற்றும் பயனுள்ளது.',
+      starter: 'ஸ்டார்ட்டர் திட்டம்',
+      starterPrice: '₹1,999 – ₹6,999',
+      perMonth: '/மாதம்',
+      starterFeatures: ['ஜிஎஸ்டி கணக்குகள்', 'அடிப்படை கணக்குப்பதிவு', 'விற்பனை மற்றும் கொள்முதல் பதிவுகள்', 'மாதாந்திர நிதி அறிக்கைகள்'],
+      recommended: 'பரிந்துரைக்கப்படுகிறது',
+      growth: 'வளர்ச்சித் திட்டம்',
+      growthPrice: '₹7,499 – ₹14,999',
+      growthFeatures: ['ஜிஎஸ்டி கணக்குகள் மற்றும் இணக்கம்', 'டிடிஎஸ் கணக்குகள் மற்றும் தாக்கல்', 'முழுமையான கணக்கியல் மற்றும் கணக்குப்பதிவு', 'வங்கி கணக்கு சரிபார்ப்பு', 'நிதி அறிக்கைகள் (P&L, இருப்புநிலை)'],
+      pro: 'புரோ திட்டம்',
+      proPrice: '₹15,499 – ₹20,000+',
+      proFeatures: ['ஜிஎஸ்டி மற்றும் டிடிஎஸ் முழுமையான மேலாண்மை', 'ஊதியச் செயலாக்கம்', 'முழுமையான கணக்கியல் சேவைகள்', 'மேம்பட்ட நிதி அறிக்கைகள்', 'முன்னுரிமை ஆதரவு'],
+      notIdeal: 'சிறந்த விலை இல்லையா?',
+      notIdealDesc: 'தனிப்பயனாக்கப்பட்ட தீர்வு வேண்டுமா? உங்கள் குறிப்பிட்ட தேவைகளைப் பற்றி விவாதிப்போம்.',
+      plans: [
+        { name: 'ஸ்டார்ட்டர் திட்டம்', price: '₹1,999 – ₹6,999', period: '/மாதம்', features: ['ஜிஎஸ்டி கணக்குகள்', 'அடிப்படை கணக்குப்பதிவு', 'விற்பனை மற்றும் கொள்முதல் பதிவுகள்', 'மாதாந்திர நிதி அறிக்கைகள்'] },
+        { name: 'வளர்ச்சித் திட்டம்', price: '₹7,499 – ₹14,999', period: '/மாதம்', features: ['ஜிஎஸ்டி கணக்குகள் மற்றும் இணக்கம்', 'டிடிஎஸ் கணக்குகள் மற்றும் தாக்கல்', 'முழுமையான கணக்கியல் மற்றும் கணக்குப்பதிவு', 'வங்கி கணக்கு சரிபார்ப்பு', 'நிதி அறிக்கைகள் (P&L, இருப்புநிலை)'] },
+        { name: 'புரோ திட்டம்', price: '₹15,499 – ₹20,000+', period: '/மாதம்', features: ['ஜிஎஸ்டி மற்றும் டிடிஎஸ் முழுமையான மேலாண்மை', 'ஊதியச் செயலாக்கம்', 'முழுமையான கணக்கியல் சேவைகள்', 'மேம்பட்ட நிதி அறிக்கைகள்', 'முன்னுரிமை ஆதரவு'] }
+      ],
+      button: 'திட்டத்தைத் தேர்ந்தெடு',
+      customButton: 'தொடர்பு கொள்ளவும்',
+    },
+    cta: {
+      choosePlan: 'தேர்ந்தெடு',
+      chooseStarter: 'ஸ்டார்ட்டர் தேர்ந்தெடு',
+      chooseGrowth: 'வளர்ச்சி தேர்ந்தெடு',
+      choosePro: 'புரோ தேர்ந்தெடு',
+      contactCustom: 'தனிப்பயன் விலைக்காக தொடர்பு கொள்ளவும்',
     },
     contact: {
       badge: 'நிபுணர் ஆலோசனை',

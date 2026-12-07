@@ -11,8 +11,16 @@ let cachedSheetName: { sheetId: string; name: string } | null = null;
 
 const ALLOWED_ORIGINS = new Set([
   "https://byalance.in",
+  "https://www.byalance.in",
   "https://procure.byalance.in",
+  "https://byalance.pages.dev",
 ]);
+
+function isAllowedOrigin(origin: string): boolean {
+  if (!origin) return false;
+  if (ALLOWED_ORIGINS.has(origin)) return true;
+  return /^https:\/\/[a-z0-9-]+\.byalance\.pages\.dev$/i.test(origin);
+}
 
 // Escapes Sheets formula characters (=, +, -, @) to prevent formula injects
 function sanitizeForFormulaInjection(val: string): string {
@@ -29,15 +37,17 @@ function sanitizeForFormulaInjection(val: string): string {
 }
 
 // ─── CORS headers ────────────────────────────────────────────────────────────
-function corsHeaders(request?: Request) {
+function corsHeaders(request?: Request): Record<string, string> {
   const origin = request?.headers.get("Origin") || "";
-  const allowOrigin = ALLOWED_ORIGINS.has(origin) ? origin : "https://byalance.in";
-  return {
-    "Access-Control-Allow-Origin": allowOrigin,
+  const headers: Record<string, string> = {
     "Access-Control-Allow-Methods": "POST, OPTIONS",
     "Access-Control-Allow-Headers": "Content-Type",
     "Vary": "Origin",
   };
+  if (isAllowedOrigin(origin)) {
+    headers["Access-Control-Allow-Origin"] = origin;
+  }
+  return headers;
 }
 
 function jsonResponse(status: number, body: object, request?: Request) {
